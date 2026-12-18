@@ -71,8 +71,8 @@ function initHeroEffects() {
 
   if (typewriterEl) {
     const phrases = [
-      'Web Developer', 'Full-Stack Engineer', 'Frontend & Backend',
-      'Performance Focused', 'Clean Code Advocate'
+      'Full-Stack Engineer', 'Product Owner', 'React & TypeScript',
+      'Secure APIs', 'CI/CD & Performance'
     ];
 
     let pIdx = 0, cIdx = 0, deleting = false;

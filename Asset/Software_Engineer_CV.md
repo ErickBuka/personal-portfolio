@@ -1,4 +1,4 @@
-## *Full-Stack Web Developer & Software Engineer*
+## *Full-Stack Software Engineer & Technical Owner*
 
 \+254 708 273 716  |  Erickobuka@gmail.com  |  Nairobi, Kenya
 
@@ -6,37 +6,41 @@
 
 # **PROFESSIONAL SUMMARY**
 
-Self-taught full-stack web developer and software engineer with a strong background in technical operations, data systems, and workflow automation. I build responsive websites, custom business platforms, and internal tools using PHP, JavaScript, MySQL, and modern web practices. I care about performance, maintainability, accessibility, and measurable business outcomes.
+Full-stack software engineer with end-to-end product ownership. I design, build, secure, deploy and maintain production web platforms — from React 19 and TypeScript interfaces through Node.js/Express APIs, Firebase data, automated quality gates, technical SEO and analytics. I take responsibility for the system in production, not just the code handoff.
 
 # **CORE TECHNICAL COMPETENCIES**
 
 ## **Software Engineering & Web Technologies**
-* Full-Stack Development: JavaScript (ES6+), PHP 8.2 (OOP), HTML5, CSS3, responsive UI
-* Backend & Data: MySQL schema design, query optimization, custom REST APIs, authentication
-* Systems Programming: C (memory management, pointers, file I/O, data structures)
-* Tooling & DevOps: Git/GitHub, Linux, Bash, Nginx, deployment workflows
-* Frontend: Core Web Vitals, accessibility, Figma-to-code implementation
+* Frontend: React 19, TypeScript, Tailwind CSS, responsive and accessible UI
+* Backend: Node.js, Express 5, REST APIs, validation, authentication
+* Data: Firebase, Firestore, persistent data stores, CMS content models
+* Security: CSRF protection, secure cookies, rate limiting, security testing
+* Architecture: Modular backend, shared pricing engine, server rendering, prerendering
 
 ## **Engineering Practices**
-* Database design, normalization, and performance tuning
-* Process automation and workflow digitization
-* Technical QA, data validation, and error handling
-* Agile collaboration and technical documentation
+* CI/CD with GitHub Actions, automated tests, linting and type checking
+* Deployment and rollback via cPanel and Cloudflare
+* Performance budgets, asset optimization and code splitting
+* Technical SEO: structured data, sitemaps, canonical routing
+* Analytics: GA4, Google Search Console, conversion tracking
+* Technical documentation: architecture, deployment, security and operating guides
 
 # **PROFESSIONAL EXPERIENCE**
 
-**Lead Full-Stack Developer – Kijani Shades, Nairobi**
+**Full-Stack Software Engineer & Technical Owner – Kijani Shades, Nairobi**
 *2024–Present*
-* Build and maintain a custom business platform (PHP/JS) that automates quotation, lead routing, and customer enquiry workflows.
-* Reduced page load time by 40% through frontend and database optimization, improving lead conversion.
-* Designed responsive, accessible interfaces and used Microsoft Clarity analytics to iterate on user experience.
-* Own the full development lifecycle — requirements, implementation, deployment, and monitoring.
+* Sole developer and technical owner of a production commerce platform for a custom shade solutions business, built with React 19, TypeScript, Node.js, Express 5, Tailwind CSS, Firebase and Firestore.
+* Built an interactive product configurator and a shared pricing engine supporting multiple materials, specifications and structural options.
+* Engineered secure REST APIs and lead workflows with validation, authentication, CSRF protection, secure cookies, rate limiting and notification failover.
+* Implemented CI/CD with GitHub Actions, automated quality gates and deployment rollback via cPanel/Cloudflare; maintained 245 passing automated tests in the latest observed validation run.
+* Built search-optimized rendering and analytics infrastructure across 66 audited URLs, including structured data, canonical routing, sitemaps, prerendering, GA4 and Search Console.
+* Own quoting, lead capture, CMS, administration, deployment, maintenance and technical documentation.
 
 **Technical Operations & Systems Manager – Instarect LTD, Nairobi**
 *2020–2024*
 * Automated internal data workflows and validation rules, cutting turnaround time by 30%.
 * Built systematic verification processes that reduced errors by 40% and removed operational bottlenecks.
-* Mentored 8+ team members on technical standards, software tools, and best practices.
+* Mentored 8+ team members on technical standards, software tools and best practices.
 
 **Technical Operations Manager – Astra Design Build LTD, Nairobi**
 *2018–2020*
@@ -57,13 +61,14 @@ Self-taught full-stack web developer and software engineer with a strong backgro
 # **EDUCATION & TECHNICAL TRAINING**
 
 **Self-Directed Software Engineering Curriculum**
-Systems programming in C, algorithms and data structures, full-stack web development, Linux/Bash, Git, and deployment workflows.
+React, TypeScript, Node.js, full-stack web development, systems programming in C, algorithms and data structures, Linux/Bash, Git and deployment workflows.
 
 **Additional Training**
 Graphic Design fundamentals for UI and interface work.
 
 # **KEY COMPETENCIES**
 
-* Full-Stack Web Development • REST APIs • Database Design • Workflow Automation
-* Performance Optimization • Accessibility • Technical QA • Git & DevOps
-* Problem Solving • Technical Documentation • Cross-Functional Collaboration
+* Full-Stack Web Development • React & TypeScript • Node.js & Express • REST APIs
+* Firebase & Firestore • Secure APIs • Automated Tests • CI/CD & Rollback
+* Technical SEO • Analytics • Performance Budgets • Accessibility
+* Problem Solving • Technical Documentation • End-to-End Product Ownership

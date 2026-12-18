@@ -1,7 +1,7 @@
 {
   "name": "eric-obuka-portfolio",
   "version": "1.0.0",
-  "description": "Static web development portfolio showcasing full-stack projects and frontend work",
+  "description": "Portfolio of a full-stack software engineer with end-to-end product ownership across React, TypeScript, Node.js and Firebase platforms",
   "main": "scripts.js",
   "scripts": {
     "dev": "http-server -p 8000 -o",
@@ -16,10 +16,11 @@
   },
   "keywords": [
     "portfolio",
-    "web-development",
     "full-stack",
-    "frontend",
-    "responsive"
+    "react",
+    "typescript",
+    "nodejs",
+    "firebase"
   ],
   "author": "Eric Obuka",
   "license": "MIT",

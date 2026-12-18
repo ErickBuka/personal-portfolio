@@ -1,6 +1,6 @@
 # Personal Portfolio Website
 
-A static web development portfolio for Eric Obuka — full-stack projects, case studies, and engineering notes.
+A static portfolio for Eric Obuka, a full-stack software engineer with end-to-end product ownership — React/TypeScript/Node platforms, case studies, and engineering notes.
 
 ## Overview
 

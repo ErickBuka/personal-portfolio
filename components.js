@@ -80,7 +80,7 @@ const Components = {
               <div class="section-label">04 — Contact</div>
               <h2 class="section-title">Let's build <span>together</span></h2>
               <p class="section-subtitle">
-                Open to remote full-stack and web development roles — currently available for new work.
+                Open to remote Full-Stack Software Engineer and Product Engineer roles — currently available for new work.
               </p>
 
               <div class="contact-cta-row">

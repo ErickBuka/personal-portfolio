@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Engineering Notes | Eric Obuka</title>
-  <meta name="description" content="Short engineering notes on web performance, PHP data design, and systems programming from Eric Obuka.">
+  <meta name="description" content="Short engineering notes on React performance, TypeScript pricing design, secure APIs, and systems programming from Eric Obuka.">
   <meta name="theme-color" content="#080c10">
   <link rel="icon" href="Asset/logo.png" type="image/png">
   <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/notes.html">
@@ -30,43 +30,45 @@
 
     <div class="container notes-list">
       <article id="performance" class="note-card reveal">
-        <div class="note-meta"><span>01</span><span>Web performance</span><span>6 min read</span></div>
-        <h2>How I cut page load time by 40%</h2>
+        <div class="note-meta"><span>01</span><span>React performance</span><span>6 min read</span></div>
+        <h2>Keeping a React commerce site fast without guessing</h2>
         <p>
-          The instinct is to reach for a framework or a CDN. The actual win came from measuring first.
-          Microsoft Clarity showed people abandoning the enquiry flow before it finished, and the
-          browser network panel showed why: full-size images and a script that blocked first paint.
+          It's tempting to blame the framework or reach for a CDN first. On Kijani Shades I set
+          performance budgets, then measured bundle size, route rendering and asset weight before
+          changing code. The configurator is powerful, but it should not be downloaded by every visitor.
         </p>
         <p>
-          I fixed the boring things in order. Images got explicit dimensions and lazy loading below
-          the fold. Render-blocking JavaScript moved to <code>defer</code>. The slowest MySQL queries
-          got indexes on the columns the enquiry filter actually uses. Then I removed a third-party
-          widget that cost more than it returned.
+          I used code splitting to keep heavy configuration logic off pages that don't need it,
+          optimized images and static assets with explicit dimensions and lazy loading, and
+          prerendered routes that didn't require a client-only shell. Express responses and Firestore
+          reads were kept out of the critical path where possible, and GA4 helped confirm that the
+          faster paths were the ones people actually used.
         </p>
         <p>
-          The result was roughly a 40% reduction in load time and a shorter path to enquiry. The lesson
-          wasn't about any single trick — it was that <strong>measurement tells you which boring thing
-          matters</strong>. I now treat a performance claim without a before/after number as a guess.
+          The result is a release process where performance is a gate rather than a retrospective
+          cleanup. The lesson: <strong>a budget plus a measured build beats a vague claim about speed</strong>.
+          I treat any performance number without a before/after measurement as a guess.
         </p>
       </article>
 
       <article id="quote-engine" class="note-card reveal">
-        <div class="note-meta"><span>02</span><span>PHP / data design</span><span>5 min read</span></div>
-        <h2>Designing a quote engine without over-engineering it</h2>
+        <div class="note-meta"><span>02</span><span>TypeScript / pricing design</span><span>5 min read</span></div>
+        <h2>Designing a shared pricing engine without over-engineering it</h2>
         <p>
-          A quote flow looks simple until pricing, product options, and lead routing meet. My rule was
-          to keep state explicit: a request arrives, it is validated, it becomes a lead record, and a
-          notification goes out. No hidden global state, no "clever" shortcuts in the controller.
+          A quote flow looks simple until materials, dimensions, specifications and structural options
+          meet. My rule was to keep the rules in one typed, testable module: the configurator preview and
+          the final quotation call the same function, so a customer and the operations team see one price.
         </p>
         <p>
-          The schema mattered more than the framework. Products, enquiries, and quote state got their
-          own tables with foreign keys and indexes on the fields we filtered by. Prices are derived
-          from product data rather than copied into the request, so a client can't submit its own total.
-          Every write goes through prepared statements.
+          Inputs are explicit and validated at the Express boundary. Pricing data lives in the catalogue,
+          so the browser never submits a trusted total. The engine derives area pricing and option
+          add-ons from server-side data, persists the result in Firestore, and triggers notification
+          failover when the first delivery path fails.
         </p>
         <p>
-          I also chose a deliberately simple Git-based deployment with a rollback path over a complex
-          pipeline. A system the team can actually operate beats an elegant one they avoid touching.
+          The trade-off is maintaining a clean catalogue model. In return, pricing changes are reviewable,
+          CSRF and rate limits protect the endpoint, and 245 automated tests guard the rules. That is a
+          better deal than clever shortcuts that drift out of sync.
         </p>
       </article>
 
@@ -87,8 +89,8 @@
         </p>
         <p>
           That project changed how I write web code. Input validation, explicit bounds, and small
-          testable units aren't "systems programming ideas" — they're the same habits that keep a PHP
-          endpoint from falling over on unexpected input.
+          testable units aren't "systems programming ideas" — they're the same habits that keep an
+          Express endpoint from falling over on unexpected input.
         </p>
       </article>
     </div>

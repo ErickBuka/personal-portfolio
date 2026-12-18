@@ -22,9 +22,9 @@
   <rect x="72" y="72" width="64" height="6" rx="3" fill="url(#accent)"/>
 
   <text x="72" y="232" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="92" font-weight="800">Eric Obuka</text>
-  <text x="72" y="310" fill="url(#accent)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="44" font-weight="600">Web Developer &amp; Full-Stack Engineer</text>
+  <text x="72" y="310" fill="url(#accent)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="44" font-weight="600">Full-Stack Software Engineer</text>
 
-  <text x="72" y="398" fill="#94a3b8" font-family="Fira Code, Consolas, monospace" font-size="26">PHP 8.2  ·  JavaScript  ·  MySQL  ·  REST APIs  ·  Linux</text>
+  <text x="72" y="398" fill="#94a3b8" font-family="Fira Code, Consolas, monospace" font-size="26">React 19  ·  TypeScript  ·  Node.js  ·  Firebase  ·  CI/CD</text>
 
   <rect x="72" y="452" width="470" height="2" fill="#334155"/>
   <text x="72" y="510" fill="#64748b" font-family="Fira Code, Consolas, monospace" font-size="24">erickbuka.github.io/personal-portfolio</text>
