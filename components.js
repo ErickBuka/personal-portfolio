@@ -1,6 +1,6 @@
 /**
  * Eric Obuka — Shared Component Injection (DRY)
- * Injects the navbar, contact section, and footer into the portfolio homepage.
+ * Injects the navbar, contact section, and footer across the portfolio.
  */
 
 const Components = {
@@ -8,17 +8,29 @@ const Components = {
     const placeholder = document.getElementById('navbar-placeholder');
     if (!placeholder) return;
 
-    const links = `
-      <a href="#about" class="nav-link">About</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    `;
+    const page = document.body.dataset.page || 'home';
+    const home = page === 'home';
+    const link = (href, label, key) =>
+      `<a href="${href}" class="nav-link${page === key ? ' active' : ''}">${label}</a>`;
+
+    const links = home
+      ? link('#about', 'About', 'about') +
+        link('#skills', 'Skills', 'skills') +
+        link('#projects', 'Projects', 'projects') +
+        link('case-studies.html', 'Work', 'work') +
+        link('notes.html', 'Notes', 'notes') +
+        link('#contact', 'Contact', 'contact')
+      : link('index.html', 'Home', 'home') +
+        link('index.html#about', 'About', 'about') +
+        link('index.html#projects', 'Projects', 'projects') +
+        link('case-studies.html', 'Work', 'work') +
+        link('notes.html', 'Notes', 'notes') +
+        link('index.html#contact', 'Contact', 'contact');
 
     placeholder.innerHTML = `
       <nav id="navbar">
         <div class="nav-inner">
-          <a href="#hero" class="nav-logo">
+          <a href="${home ? '#hero' : 'index.html'}" class="nav-logo">
             <img src="Asset/logo.png" alt="EO" class="nav-logo-img" style="height: 38px; width: auto; object-fit: contain;">
             Eric Obuka
           </a>
@@ -34,7 +46,7 @@ const Components = {
                 <i class="ph ph-moon"></i>
               </button>
 
-              <a href="#contact" class="nav-cta nav-mobile-hide">Hire Me</a>
+              <a href="${home ? '#contact' : 'index.html#contact'}" class="nav-cta nav-mobile-hide">Hire Me</a>
             </div>
 
             <button id="hamburger" class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
@@ -49,7 +61,7 @@ const Components = {
       <div id="mobile-menu" class="mobile-menu">
         ${links}
         <a href="https://linkedin.com/in/erickoobuka" class="nav-link" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="#contact" class="nav-cta" style="margin-block: 10px;">Hire Me</a>
+        <a href="${home ? '#contact' : 'index.html#contact'}" class="nav-cta" style="margin-block: 10px;">Hire Me</a>
       </div>
     `;
   },
@@ -67,7 +79,9 @@ const Components = {
             <div class="reveal">
               <div class="section-label">04 — Contact</div>
               <h2 class="section-title">Let's build <span>together</span></h2>
-              <p class="section-subtitle">Currently accepting web development roles, freelance projects, and full-stack engineering work globally.</p>
+              <p class="section-subtitle">
+                Open to remote full-stack and web development roles — currently available for new work.
+              </p>
 
               <div class="contact-cta-row">
                 <div class="contact-social-icons">
@@ -82,19 +96,14 @@ const Components = {
                   </a>
                 </div>
 
-                <a href="Asset/Software_Engineer_CV.md" class="btn btn-outline resume-btn" target="_blank" rel="noopener">
-                  <i class="ph ph-file-text"></i> Résumé
+                <a href="Asset/Eric_Obuka_Resume.pdf" class="btn btn-outline resume-btn" target="_blank" rel="noopener">
+                  <i class="ph ph-file-text"></i> Résumé (PDF)
                 </a>
               </div>
             </div>
 
             <div class="reveal">
-              <form name="contact" action="/" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form" id="contact-form">
-                <input type="hidden" name="form-name" value="contact">
-                <p style="display:none">
-                  <label>Don't fill this out if you're human: <input type="text" name="bot-field"></label>
-                </p>
-
+              <form name="contact" action="mailto:${email}" method="post" enctype="text/plain" class="contact-form" id="contact-form">
                 <div class="form-row">
                   <div class="form-group">
                     <label for="name">Full Name</label>
@@ -128,7 +137,7 @@ const Components = {
                 <button type="submit" class="btn btn-gradient btn--block">
                   Send Message <i class="ph ph-paper-plane-tilt"></i>
                 </button>
-                <div id="form-status" class="form-status"></div>
+                <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
               </form>
             </div>
           </div>
@@ -148,6 +157,13 @@ const Components = {
             <img src="Asset/logo.png" alt="EO" style="height: 20px; width: auto; margin-right: 8px;">
             Eric Obuka
           </div>
+
+          <nav class="footer-links" aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="case-studies.html">Case Studies</a>
+            <a href="notes.html">Notes</a>
+            <a href="Asset/Eric_Obuka_Resume.pdf">Résumé</a>
+          </nav>
 
           <p class="footer-copy">
             &copy; ${new Date().getFullYear()} Eric Obuka.

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Studies | Eric Obuka — Web Developer</title>
+  <meta name="description" content="In-depth engineering case studies: a production business platform for Kijani Shades and a WordPress tenant management system.">
+  <meta name="theme-color" content="#080c10">
+  <link rel="icon" href="Asset/logo.png" type="image/png">
+  <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/case-studies.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhancements.css">
+</head>
+<body class="page-detail" data-page="work">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+    <header class="case-hero">
+      <div class="container">
+        <a href="index.html#projects" class="btn btn-outline btn--sm">← Back to projects</a>
+        <div class="section-label" style="margin-top:32px;">Selected work — 02 deep dives</div>
+        <h1 class="section-title">How I <span>build</span></h1>
+        <p class="section-subtitle">
+          Two projects, from the problem through the trade-offs to the result. If you want the short version,
+          the <a href="index.html">homepage</a> has the highlights.
+        </p>
+      </div>
+    </header>
+
+    <article id="kijani" class="case-study container">
+      <div class="case-head reveal">
+        <div>
+          <div class="case-index">Case study 01</div>
+          <h2>Kijani Shades — Business Website &amp; Platform</h2>
+          <p class="case-lede">Replacing a slow brochure site and manual quote flow with a measured, conversion-focused platform.</p>
+        </div>
+        <img class="case-image" src="Asset/Screenshot 2026-03-23 160509 kijani shades.png" alt="Kijani Shades website homepage" loading="lazy">
+      </div>
+
+      <div class="case-meta reveal">
+        <div><span>Role</span><strong>Lead Full-Stack Developer</strong></div>
+        <div><span>Timeline</span><strong>2024 – Present</strong></div>
+        <div><span>Stack</span><strong>PHP 8.2, JavaScript, MySQL, Microsoft Clarity</strong></div>
+        <div><span>Context</span><strong>Lead-based business, lean internal team</strong></div>
+      </div>
+
+      <section class="case-section reveal">
+        <h3>01 — The problem</h3>
+        <p>
+          Kijani Shades sells custom shade solutions. The old site was slow, the enquiry path was unclear,
+          and every quote request landed in an inbox where someone had to re-enter details into internal
+          systems. The business was paying for traffic and losing enquiries in the handoff.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>02 — Constraints</h3>
+        <ul>
+          <li>Keep the existing domain and public URLs intact — no SEO reset.</li>
+          <li>No dedicated ops engineer; deployment had to stay simple and reversible.</li>
+          <li>Content and pricing changed often, so hard-coded pages were not acceptable.</li>
+          <li>Traffic spikes around seasonal campaigns meant performance was a business requirement.</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>03 — What I built</h3>
+        <p>
+          I rebuilt the site around a small, explicit structure: a data layer in MySQL for products,
+          enquiries, and quote state; a PHP 8.2 application layer that owns validation, routing, and
+          lead assignment; and a lightweight JavaScript frontend focused on fast first paint and a
+          short enquiry form. Content lives in the database so the team can update it without a deploy.
+        </p>
+        <div class="arch-flow" aria-label="Request flow diagram">
+          <div class="arch-flow-node"><strong>Browser</strong><span>Responsive UI · CWV</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>PHP 8.2 app layer</strong><span>Validation · routing · quote logic</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>MySQL</strong><span>Products · leads · quote state</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>Clarity</strong><span>Behaviour → iterations</span></div>
+        </div>
+        <pre class="code-block"><code>// Simplified enquiry route — validation and persistence stay explicit
+public function store(EnquiryRequest $request): Response
+{
+    $data = $request->validate([
+        'name'    =&gt; 'required|max:120',
+        'email'   =&gt; 'required|email',
+        'product' =&gt; 'required|exists:products,id',
+    ]);
+
+    $lead = $this->leads->create($data);   // prepared statements, indexes on product + status
+    $this->notify->team($lead);            // immediate handoff, no manual re-entry
+
+    return Response::redirect('/quote/thank-you');
+}</code></pre>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>04 — Decisions &amp; trade-offs</h3>
+        <ul>
+          <li><strong>Kept PHP rather than rewriting in JS.</strong> The team could maintain it, and the bottleneck was UX and data flow — not the language.</li>
+          <li><strong>Indexed and normalized the quote tables early.</strong> Slightly more schema work up front, but queries stayed fast as enquiries grew.</li>
+          <li><strong>Used Clarity instead of guessing.</strong> Heatmaps showed users abandoning the old multi-step form, so I shortened it before adding new features.</li>
+          <li><strong>Simple Git-based deploys with a rollback path</strong> beat a complex pipeline nobody would own.</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>05 — Result</h3>
+        <div class="case-results">
+          <div><strong>40%</strong><span>faster page load</span></div>
+          <div><strong>2×</strong><span>lead throughput</span></div>
+          <div><strong>0</strong><span>manual re-entry steps</span></div>
+        </div>
+        <p>
+          Load time dropped by roughly 40% after image optimization, query indexing, and removing
+          render-blocking scripts. Shortening the enquiry flow doubled lead throughput through the
+          same traffic, and the team stopped copying enquiries into spreadsheets.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>06 — What I'd change</h3>
+        <p>
+          I'd add automated tests around the quote rules much earlier, and introduce a small component
+          library so future pages don't re-solve the same UI problems. Those are the next two items on
+          my list for this codebase.
+        </p>
+      </section>
+    </article>
+
+    <article id="proptrack" class="case-study container">
+      <div class="case-head reveal">
+        <div>
+          <div class="case-index">Case study 02</div>
+          <h2>PropTrack — Tenant Management System</h2>
+          <p class="case-lede">A WordPress-based system that turns tenant payments, penalties, and issues into one workflow.</p>
+        </div>
+        <div class="case-visual case-visual--proptrack" role="img" aria-label="PropTrack dashboard visual">
+          <i class="ph ph-house-line"></i>
+          <span>PropTrack / Tenant Dashboard</span>
+        </div>
+      </div>
+
+      <div class="case-meta reveal">
+        <div><span>Role</span><strong>Solo developer</strong></div>
+        <div><span>Stack</span><strong>WordPress, PHP (OOP), MySQL, JavaScript</strong></div>
+        <div><span>Focus</span><strong>Custom tables, auth logic, automation</strong></div>
+        <div><span>Type</span><strong>Personal / portfolio project</strong></div>
+      </div>
+
+      <section class="case-section reveal">
+        <h3>01 — The problem</h3>
+        <p>
+          Property managers were tracking tenants, payment history, and late penalties across spreadsheets
+          and messages. Calculations were repetitive and easy to get wrong, and tenants had no clear place
+          to see their own status or report an issue.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>02 — Constraints</h3>
+        <ul>
+          <li>Had to live inside an existing WordPress install — no greenfield rewrite.</li>
+          <li>Two distinct roles (manager and tenant) with strictly separated data.</li>
+          <li>Plugin bloat was unacceptable; the logic needed to be owned, not assembled.</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>03 — What I built</h3>
+        <p>
+          I modelled tenants, units, payments, and issues in custom tables rather than abusing post
+          meta. Managers get a dashboard with payment status and automated penalty calculations;
+          tenants get a read-only view of their own record and an issue form. Access is enforced with
+          WordPress roles plus capability checks on every request, and all queries use prepared statements.
+        </p>
+        <pre class="code-block"><code>// Penalties are derived, never trusted from the client
+public function penaltyFor(Payment $payment): int
+{
+    $daysOverdue = max(0, $payment-&gt;dueOn()-&gt;diffInDays(today()));
+    return min($daysOverdue * $this->settings->dailyRate(), $this->settings->cap());
+}</code></pre>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>04 — Decisions &amp; trade-offs</h3>
+        <ul>
+          <li><strong>Custom tables over post meta.</strong> More migration work, but queries and reporting stay understandable.</li>
+          <li><strong>Derive penalties on read.</strong> Avoids stale stored values and a class of billing bugs.</li>
+          <li><strong>Stayed inside WordPress.</strong> Trade-off: a heavier runtime than a standalone service, but zero disruption to the host.</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>05 — Result</h3>
+        <p>
+          Manual reconciliation disappeared: managers see one source of truth, penalties calculate
+          consistently, and tenants can self-serve their status. The project is now my reference point
+          for careful data modelling inside a constrained platform.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>06 — What I'd change</h3>
+        <p>
+          Given a free hand, I'd build this as a small standalone service with proper migrations and
+          tests. The WordPress constraint taught me more about disciplined data access than a clean
+          rewrite would have.
+        </p>
+      </section>
+    </article>
+
+    <div class="container case-next">
+      <p>Want the thinking behind the work?</p>
+      <a href="notes.html" class="btn btn-gradient">Read engineering notes →</a>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="components.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

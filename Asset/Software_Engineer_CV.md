@@ -59,8 +59,8 @@ Self-taught full-stack web developer and software engineer with a strong backgro
 **Self-Directed Software Engineering Curriculum**
 Systems programming in C, algorithms and data structures, full-stack web development, Linux/Bash, Git, and deployment workflows.
 
-**Certifications**
-Graphic Design and Photography — visual foundation for UI and interface work.
+**Additional Training**
+Graphic Design fundamentals for UI and interface work.
 
 # **KEY COMPETENCIES**
 

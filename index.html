@@ -7,13 +7,18 @@
   <meta name="description" content="Web developer and software engineer building responsive, high-performance websites, full-stack platforms, and custom automation tools. Nairobi-based, open to remote roles.">
   <meta name="theme-color" content="#080c10">
   <link rel="icon" href="Asset/logo.png" type="image/png">
+  <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/">
   
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://erickbuka.github.io/personal-portfolio/">
   <meta property="og:title" content="Eric Obuka | Web Developer & Software Engineer">
   <meta property="og:description" content="Full-stack web development, responsive interfaces, and custom business platforms.">
-  <meta property="og:image" content="https://erickbuka.github.io/personal-portfolio/eric_avatar.png">
+  <meta property="og:image" content="https://erickbuka.github.io/personal-portfolio/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Eric Obuka | Web Developer & Full-Stack Engineer">
+  <meta name="twitter:description" content="Production web platforms, REST APIs, and careful engineering.">
+  <meta name="twitter:image" content="https://erickbuka.github.io/personal-portfolio/og-image.png">
 
   <!-- Phosphor Icons - Using local/inline approach for better performance -->
   <style>
@@ -38,6 +43,7 @@
   </style>
   
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhancements.css">
   
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json">
@@ -46,11 +52,10 @@
     "@type": "Person",
     "name": "Eric Obuka",
     "jobTitle": "Web Developer & Software Engineer",
-    "url": "https://ericobuka.com",
+    "url": "https://erickbuka.github.io/personal-portfolio/",
     "sameAs": [
       "https://github.com/ErickBuka",
-      "https://linkedin.com/in/erickoobuka",
-      "https://instagram.com/erick_buka_photography"
+      "https://linkedin.com/in/erickoobuka"
     ],
     "address": {
       "@type": "PostalAddress",
@@ -60,12 +65,13 @@
   }
   </script>
 </head>
-<body class="page-software">
+<body class="page-software" data-page="home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
   <!-- Navigation Placeholder (DRY) -->
   <div id="navbar-placeholder"></div>
 
-  <main>
+  <main id="main-content">
     <!-- Hero Section -->
     <section id="hero">
       <div class="hero-bg hero-bg--software"></div>
@@ -75,6 +81,8 @@
             <span class="hero-status-dot"></span>
             Web Development · Full-Stack Engineering
           </div>
+
+          <div class="availability"><span class="hero-status-dot"></span> Open to remote full-stack roles</div>
           
           <h1 class="hero-name">Full-Stack <span>Developer</span></h1>
           
@@ -95,15 +103,14 @@
             <a href="#contact" class="btn btn-gradient">
               <i class="ph ph-envelope-simple"></i> Get In Touch
             </a>
-            <a href="Asset/Software_Engineer_CV.md" class="btn btn-outline resume-btn" target="_blank" rel="noopener">
-              <i class="ph ph-file-text"></i> View Résumé
+            <a href="Asset/Eric_Obuka_Resume.pdf" class="btn btn-outline resume-btn" target="_blank" rel="noopener">
+              <i class="ph ph-file-text"></i> Résumé (PDF)
             </a>
           </div>
           
           <div class="hero-socials">
             <a href="https://github.com/ErickBuka" class="social-link" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
             <a href="https://linkedin.com/in/erickoobuka" class="social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
-            <a href="https://instagram.com/erick_buka_photography" class="social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
           </div>
         </div>
 
@@ -120,16 +127,16 @@
           
           <div class="hero-stats">
             <div class="stat-box">
-              <div class="stat-num" id="stat-repos">0</div>
+              <div class="stat-num" id="stat-repos">16</div>
               <div class="stat-lbl">Repositories</div>
             </div>
             <div class="stat-box">
-              <div class="stat-num" id="stat-followers">0</div>
+              <div class="stat-num" id="stat-followers">8</div>
               <div class="stat-lbl">Followers</div>
             </div>
             <div class="stat-box">
-              <div class="stat-num">20+</div>
-              <div class="stat-lbl">Projects Built</div>
+              <div class="stat-num">5</div>
+              <div class="stat-lbl">Featured Projects</div>
             </div>
             <div class="stat-box">
               <div class="stat-num">8+</div>
@@ -331,9 +338,13 @@
               backend systems, and computer science fundamentals.
             </p>
           </div>
-          <a href="https://github.com/ErickBuka" class="btn btn-outline" target="_blank" rel="noopener">
-            All Repos <i class="ph ph-arrow-right"></i>
-          </a>
+          <div class="header-actions">
+            <a href="case-studies.html" class="btn btn-outline">Case studies</a>
+            <a href="notes.html" class="btn btn-outline">Engineering notes</a>
+            <a href="https://github.com/ErickBuka" class="btn btn-outline" target="_blank" rel="noopener">
+              All Repos <i class="ph ph-arrow-right"></i>
+            </a>
+          </div>
         </div>
 
         <div class="projects-grid">
@@ -358,6 +369,7 @@
                 <span class="tag">Custom REST APIs</span><span class="tag">CWV Optimization</span>
               </div>
               <div class="project-actions">
+                <a href="case-studies.html#kijani" class="btn btn-outline btn--sm"><i class="ph ph-list-magnifying-glass"></i> Case study</a>
                 <a href="https://kijanishades.co.ke" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link"></i> Live Demo</a>
               </div>
             </div>
@@ -365,7 +377,10 @@
 
           <div class="project-card reveal">
             <div class="project-card-image">
-              <img src="https://via.placeholder.com/400x220/0d1117/60a5fa?text=PropTrack" alt="PropTrack Tenant Management System" loading="lazy" decoding="async">
+              <div class="project-visual project-visual--proptrack" role="img" aria-label="PropTrack tenant management dashboard">
+                <i class="ph ph-house-line"></i>
+                <span>PropTrack / Tenant Dashboard</span>
+              </div>
             </div>
             <div class="project-card-header">
               <div class="project-icon"><i class="ph ph-house-line"></i></div>
@@ -383,6 +398,9 @@
               <div class="project-tech">
                 <span class="tag">PHP (OOP)</span><span class="tag">Custom Tables</span>
                 <span class="tag">Auth Logic</span><span class="tag">MySQL</span>
+              </div>
+              <div class="project-actions">
+                <a href="case-studies.html#proptrack" class="btn btn-outline btn--sm"><i class="ph ph-list-magnifying-glass"></i> Case study</a>
               </div>
             </div>
           </div>
@@ -402,7 +420,7 @@
             <div class="project-card-body">
               <h3 class="project-title">Custom printf Implementation</h3>
               <p class="project-desc">
-                A ground-up re-implementation of the C standard library `printf` function —
+                A ground-up re-implementation of the C standard library <code>printf</code> function —
                 handling format specifiers, variadic arguments, and edge cases. A test of
                 careful systems-level programming.
               </p>
@@ -415,7 +433,10 @@
 
           <div class="project-card reveal">
             <div class="project-card-image">
-              <img src="https://via.placeholder.com/400x220/0d1117/60a5fa?text=Systems+Programming" alt="Low-Level C Programming Exercises" loading="lazy" decoding="async">
+              <div class="project-visual project-visual--systems" role="img" aria-label="C systems programming exercises">
+                <i class="ph ph-terminal"></i>
+                <span>C / Systems Lab</span>
+              </div>
             </div>
             <div class="project-card-header">
               <div class="project-icon"><i class="ph ph-terminal"></i></div>
@@ -439,7 +460,10 @@
 
           <div class="project-card reveal">
             <div class="project-card-image">
-              <img src="https://via.placeholder.com/400x220/0d1117/a78bfa?text=SysEng+DevOps" alt="System Engineering and DevOps" loading="lazy" decoding="async">
+              <div class="project-visual project-visual--devops" role="img" aria-label="Linux, Nginx and Bash DevOps work">
+                <i class="ph ph-server"></i>
+                <span>Linux / Nginx / Bash</span>
+              </div>
             </div>
             <div class="project-card-header">
               <div class="project-icon"><i class="ph ph-server"></i></div>

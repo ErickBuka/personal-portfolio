@@ -1,11 +1,19 @@
 # Personal Portfolio Website
 
-A static, single-page web development portfolio built with HTML, CSS, and JavaScript.
+A static web development portfolio for Eric Obuka — full-stack projects, case studies, and engineering notes.
 
 ## Overview
 
-This repo is a developer-focused portfolio: hero, about, skills, projects, and contact sections,
-plus a shared component injector for the navbar, contact section, and footer.
+The site is built with plain HTML, CSS, and JavaScript. It includes:
+
+- `index.html` — homepage with hero, about, skills, projects, and contact
+- `case-studies.html` — in-depth write-ups for Kijani Shades and PropTrack
+- `notes.html` — short engineering notes on performance, PHP data design, and C
+- `components.js` — shared navbar, contact section, and footer injection
+- `scripts.js` — typewriter, theme, navigation, GitHub stats, reveal, and form behavior
+- `resume.html` / `Asset/Eric_Obuka_Resume.pdf` — printable résumé source and PDF
+- `og-image.svg` / `og-image.png` — social preview image
+- `robots.txt` and `sitemap.xml` — basic SEO files
 
 ## Run locally
 
@@ -19,18 +27,20 @@ Then open `http://localhost:8000`.
 
 ## Customize
 
-- Copy and content: `index.html`
+- Page copy and project cards: `index.html`
+- Case studies and notes: `case-studies.html`, `notes.html`
 - Shared navbar / contact / footer markup: `components.js`
-- Interactions (typewriter, theme, reveal, forms): `scripts.js`
-- Styles: `style.css`
-- Images and CV: `Asset/`
-- Page metadata: `<head>` of `index.html` and `package.json`
+- Interactions: `scripts.js`
+- Base styles: `style.css`
+- Portfolio polish and detail-page styles: `enhancements.css`
+- Images and résumé: `Asset/`
+- Page metadata: the `<head>` of each HTML page and `package.json`
 
 ## Deployment
 
-No build step is required. Deploy the repository root to any static host (Netlify, Vercel, or
-GitHub Pages). For GitHub Pages, go to **Settings → Pages**, set **Source** to **Deploy from a
-branch**, and choose `main` / `root`.
+No build step is required. Deploy the repository root to any static host.
+
+For GitHub Pages, go to **Settings → Pages**, set **Source** to **Deploy from a branch**, and choose `main` / `root`.
 
 ## License
 

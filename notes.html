@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Engineering Notes | Eric Obuka</title>
+  <meta name="description" content="Short engineering notes on web performance, PHP data design, and systems programming from Eric Obuka.">
+  <meta name="theme-color" content="#080c10">
+  <link rel="icon" href="Asset/logo.png" type="image/png">
+  <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/notes.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhancements.css">
+</head>
+<body class="page-detail" data-page="notes">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+    <header class="case-hero">
+      <div class="container">
+        <a href="index.html" class="btn btn-outline btn--sm">← Back to homepage</a>
+        <div class="section-label" style="margin-top:32px;">Engineering notes — 03</div>
+        <h1 class="section-title">Notes from <span>the build</span></h1>
+        <p class="section-subtitle">
+          Short, specific write-ups about the decisions behind my work. No thought leadership — just
+          what broke, what I changed, and what I'd do differently.
+        </p>
+      </div>
+    </header>
+
+    <div class="container notes-list">
+      <article id="performance" class="note-card reveal">
+        <div class="note-meta"><span>01</span><span>Web performance</span><span>6 min read</span></div>
+        <h2>How I cut page load time by 40%</h2>
+        <p>
+          The instinct is to reach for a framework or a CDN. The actual win came from measuring first.
+          Microsoft Clarity showed people abandoning the enquiry flow before it finished, and the
+          browser network panel showed why: full-size images and a script that blocked first paint.
+        </p>
+        <p>
+          I fixed the boring things in order. Images got explicit dimensions and lazy loading below
+          the fold. Render-blocking JavaScript moved to <code>defer</code>. The slowest MySQL queries
+          got indexes on the columns the enquiry filter actually uses. Then I removed a third-party
+          widget that cost more than it returned.
+        </p>
+        <p>
+          The result was roughly a 40% reduction in load time and a shorter path to enquiry. The lesson
+          wasn't about any single trick — it was that <strong>measurement tells you which boring thing
+          matters</strong>. I now treat a performance claim without a before/after number as a guess.
+        </p>
+      </article>
+
+      <article id="quote-engine" class="note-card reveal">
+        <div class="note-meta"><span>02</span><span>PHP / data design</span><span>5 min read</span></div>
+        <h2>Designing a quote engine without over-engineering it</h2>
+        <p>
+          A quote flow looks simple until pricing, product options, and lead routing meet. My rule was
+          to keep state explicit: a request arrives, it is validated, it becomes a lead record, and a
+          notification goes out. No hidden global state, no "clever" shortcuts in the controller.
+        </p>
+        <p>
+          The schema mattered more than the framework. Products, enquiries, and quote state got their
+          own tables with foreign keys and indexes on the fields we filtered by. Prices are derived
+          from product data rather than copied into the request, so a client can't submit its own total.
+          Every write goes through prepared statements.
+        </p>
+        <p>
+          I also chose a deliberately simple Git-based deployment with a rollback path over a complex
+          pipeline. A system the team can actually operate beats an elegant one they avoid touching.
+        </p>
+      </article>
+
+      <article id="printf" class="note-card reveal">
+        <div class="note-meta"><span>03</span><span>Systems programming</span><span>7 min read</span></div>
+        <h2>What implementing <code>printf</code> in C taught me</h2>
+        <p>
+          Reimplementing the standard library <code>printf</code> looks like an exercise in format
+          strings. It's really an exercise in discipline: variadic arguments, buffer boundaries,
+          integer conversion edge cases, and the fact that <code>%s</code> with a null pointer is a
+          real problem you have to decide about.
+        </p>
+        <p>
+          I built it in layers — parse the format string, dispatch per specifier, write into a bounded
+          buffer, then handle flags and width. Each layer got tested independently. The bugs were
+          never where I expected; they were in negative numbers, zero padding, and long strings
+          hitting the buffer limit.
+        </p>
+        <p>
+          That project changed how I write web code. Input validation, explicit bounds, and small
+          testable units aren't "systems programming ideas" — they're the same habits that keep a PHP
+          endpoint from falling over on unexpected input.
+        </p>
+      </article>
+    </div>
+
+    <div class="container case-next">
+      <p>Want to see the projects behind these notes?</p>
+      <a href="case-studies.html" class="btn btn-gradient">Read case studies →</a>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="components.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
