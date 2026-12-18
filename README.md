@@ -1,47 +1,165 @@
-# Personal Portfolio Website
+<div align="center">
 
-A static portfolio for Eric Obuka, a full-stack software engineer with end-to-end product ownership — React/TypeScript/Node platforms, case studies, and engineering notes.
+<img src="og-image.png" alt="Eric Obuka — Full-Stack Software Engineer" width="900">
 
-## Overview
+# Eric Obuka — Portfolio
 
-The site is built with plain HTML, CSS, and JavaScript. It includes:
+**Full-Stack Software Engineer · End-to-End Product Ownership**
 
-- `index.html` — homepage with hero, about, skills, projects, and contact
-- `case-studies.html` — in-depth write-ups for Kijani Shades and PropTrack
-- `notes.html` — short engineering notes on performance, PHP data design, and C
-- `components.js` — shared navbar, contact section, and footer injection
-- `scripts.js` — typewriter, theme, navigation, GitHub stats, reveal, and form behavior
-- `resume.html` / `Asset/Eric_Obuka_Resume.pdf` — printable résumé source and PDF
-- `og-image.svg` / `og-image.png` — social preview image
-- `robots.txt` and `sitemap.xml` — basic SEO files
+[![Portfolio](https://img.shields.io/badge/Portfolio-live-4AFAB9?style=for-the-badge&logo=github)](https://erickbuka.github.io/personal-portfolio/)
+[![Static Site](https://img.shields.io/badge/HTML-CSS-JS-4777FF?style=for-the-badge)](https://github.com/ErickBuka/personal-portfolio)
+[![License: MIT](https://img.shields.io/badge/License-MIT-f8fafc?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
-## Run locally
+[![React 19](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
+[![GitHub Actions](https://img.shields.io/badge/CI-CD-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
-Since it is a static site, open `index.html` directly or serve the folder:
+</div>
+
+---
+
+## 👋 What this repo is
+
+A clean, static portfolio site for **Eric Obuka**, a full-stack software engineer who owns products from design and architecture through deployment, security, SEO, analytics and maintenance.
+
+> This repository itself is plain HTML, CSS and JavaScript — no build step.  
+> The stack badges above reflect the production work documented in the case studies.
+
+---
+
+## 🏆 Featured project — Kijani Shades
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="Asset/Screenshot%202026-03-23%20160509%20kijani%20shades.png" alt="Kijani Shades production website" width="100%">
+    </td>
+    <td width="48%" valign="top">
+      <h3>Full-Stack Commerce Platform</h3>
+      <p><strong>Role:</strong> Sole Developer &amp; Technical Owner</p>
+      <p>Built a production platform for a custom shade solutions business: interactive configurator, shared pricing engine, quotation workflows, CMS, secure APIs and analytics.</p>
+      <ul>
+        <li>React 19 + TypeScript frontend with server rendering</li>
+        <li>Node.js / Express 5 APIs with validation, CSRF and rate limiting</li>
+        <li>Firebase / Firestore persistence and CMS state</li>
+        <li>GitHub Actions CI/CD with rollback</li>
+        <li>245 passing automated tests · 66 URLs audited</li>
+      </ul>
+      <p>
+        <a href="case-studies.html#kijani"><strong>Read the case study →</strong></a><br>
+        <a href="https://kijanishades.co.ke"><strong>Visit live site →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🧭 Portfolio map
+
+| Page | What it shows |
+|---|---|
+| [Homepage](index.html) | Hero, about, skills, projects and contact |
+| [Case studies](case-studies.html) | Deep dives into Kijani Shades and PropTrack |
+| [Engineering notes](notes.html) | React performance, pricing design and C systems notes |
+| [Résumé PDF](Asset/Eric_Obuka_Resume.pdf) | One-page downloadable résumé |
+| [404 page](404.html) | Styled fallback page |
+
+Live deployment: [erickbuka.github.io/personal-portfolio](https://erickbuka.github.io/personal-portfolio/)
+
+---
+
+## 🛠️ Engineering stack shown in the work
+
+| Area | Tools and practices |
+|---|---|
+| Frontend | React 19, TypeScript, Tailwind CSS, responsive UI, accessibility |
+| Backend | Node.js, Express 5, REST APIs, validation, authentication |
+| Data | Firebase, Firestore, persistent data stores, CMS models |
+| Security | CSRF protection, secure cookies, rate limiting, security testing |
+| Delivery | GitHub Actions, CI/CD, cPanel, Cloudflare, rollback |
+| Quality | Automated tests, linting, type checking, validation gates |
+| Performance | Asset optimization, code splitting, performance budgets |
+| Search & analytics | Structured data, sitemaps, canonical routing, prerendering, GA4, Search Console |
+
+---
+
+## 🚀 Quick start
 
 ```bash
+# Serve locally
 npx http-server -p 8000 -o
 ```
 
 Then open `http://localhost:8000`.
 
-## Customize
+No npm install or build step is required to view the site.
+
+---
+
+## 📁 Repository structure
+
+```text
+.
+├── index.html                 # Homepage
+├── case-studies.html          # Detailed project write-ups
+├── notes.html                 # Engineering notes
+├── resume.html                # Printable résumé source
+├── components.js              # Shared navbar, contact and footer
+├── scripts.js                 # Theme, navigation, typewriter, stats and forms
+├── style.css                  # Base styles
+├── enhancements.css           # Detail-page and polish styles
+├── og-image.svg / .png        # Social preview artwork
+├── robots.txt / sitemap.xml   # SEO files
+└── Asset/                     # Images, fonts and résumé PDF
+```
+
+---
+
+## 🎯 Customize
 
 - Page copy and project cards: `index.html`
-- Case studies and notes: `case-studies.html`, `notes.html`
-- Shared navbar / contact / footer markup: `components.js`
+- Deep dives: `case-studies.html`
+- Notes: `notes.html`
+- Shared navbar/contact/footer: `components.js`
 - Interactions: `scripts.js`
-- Base styles: `style.css`
-- Portfolio polish and detail-page styles: `enhancements.css`
-- Images and résumé: `Asset/`
-- Page metadata: the `<head>` of each HTML page and `package.json`
+- Base and detail-page styles: `style.css`, `enhancements.css`
+- Images, fonts and résumé: `Asset/`
+- Metadata: each page’s `<head>` and `package.json`
 
-## Deployment
+---
 
-No build step is required. Deploy the repository root to any static host.
+## 🌐 Deployment
 
-For GitHub Pages, go to **Settings → Pages**, set **Source** to **Deploy from a branch**, and choose `main` / `root`.
+No build step. Deploy the repository root to any static host.
 
-## License
+For GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / `root`**.
 
-See repository files for license details.
+---
+
+<details>
+<summary>🖼️ More screenshots</summary>
+
+<div align="center">
+
+<img src="Asset/Screenshot%202026-03-23%20164033%20printf.png" alt="Custom printf implementation screenshot" width="480">
+
+</div>
+
+</details>
+
+---
+
+## 📫 Contact
+
+[![Email](https://img.shields.io/badge/Email-Erickobuka@gmail.com-4AFAB9?style=flat-square&logo=gmail)](mailto:Erickobuka@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-erickoobuka-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/erickoobuka)
+[![GitHub](https://img.shields.io/badge/GitHub-ErickBuka-181717?style=flat-square&logo=github)](https://github.com/ErickBuka)
+
+<div align="center">
+
+Built with clarity, performance and ownership in mind.
+
+</div>
