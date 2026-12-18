@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 | Connection Lost - Eric Obuka</title>
+  
+  <script src="https://unpkg.com/@phosphor-icons/web" crossorigin></script>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div class="error-wrapper">
+    <div class="hero-bg"></div>
+    
+    <div class="error-container">
+      <h2 class="error-code">404</h2>
+      <h2 class="error-title">Signal Interrupted: Resource Not Located</h2>
+      
+      <div class="terminal-window">
+        <div class="terminal-line"><span>$</span> init diagnostics --deep</div>
+        <div class="terminal-line">[FETCHING] requested_uri... </div>
+        <div class="terminal-line">[ERROR] 404: RESOURCE_NOT_FOUND</div>
+        <div class="terminal-line">[SYSTEM] Connection timeout in segment 0x08.</div>
+        <div class="terminal-line"><span>$</span> redirect --force main_branch</div>
+      </div>
+
+      <a href="index.html" class="btn btn-gradient">
+        <i class="ph ph-house-line"></i>
+        Return to Control Center
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer Placeholder (DRY) -->
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

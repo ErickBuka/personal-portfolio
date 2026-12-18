@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eric Obuka | Web Developer & Software Engineer</title>
+  <meta name="description" content="Web developer and software engineer building responsive, high-performance websites, full-stack platforms, and custom automation tools. Nairobi-based, open to remote roles.">
+  <meta name="theme-color" content="#080c10">
+  
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://erickbuka.github.io/personal-portfolio/">
+  <meta property="og:title" content="Eric Obuka | Web Developer & Software Engineer">
+  <meta property="og:description" content="Full-stack web development, responsive interfaces, and custom business platforms.">
+  <meta property="og:image" content="https://erickbuka.github.io/personal-portfolio/eric_avatar.png">
+
+  <!-- Phosphor Icons - Using local/inline approach for better performance -->
+  <style>
+    @font-face {
+      font-family: 'Phosphor';
+      src: url('data:application/font-woff2;charset=utf-8;base64,d09GMgABAAAAAByMABEAAAAAIzQAAAx0AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP7/AAAA//4AAAAAAAAAAAAAAAA7NAAAALAkAABEAABESABEgQwAgCEBEAAkAAAtEQQA0QAA') format('woff2');
+      font-weight: normal;
+      font-style: normal;
+    }
+
+    .ph { 
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-weight: 600;
+      font-size: 1em;
+      width: 1em;
+      height: 1em;
+      color: currentColor;
+    }
+  </style>
+  
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Eric Obuka",
+    "jobTitle": "Web Developer & Software Engineer",
+    "url": "https://ericobuka.com",
+    "sameAs": [
+      "https://github.com/ErickBuka",
+      "https://linkedin.com/in/erickoobuka",
+      "https://instagram.com/erick_buka_photography"
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Nairobi",
+      "addressCountry": "Kenya"
+    }
+  }
+  </script>
+</head>
+<body class="page-software">
+
+  <!-- Navigation Placeholder (DRY) -->
+  <div id="navbar-placeholder"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="hero-bg hero-bg--software"></div>
+      <div class="hero-inner container">
+        <div class="hero-content reveal">
+          <div class="hero-status">
+            <span class="hero-status-dot"></span>
+            Web Development · Full-Stack Engineering
+          </div>
+          
+          <h1 class="hero-name">Full-Stack <span>Developer</span></h1>
+          
+          <div class="hero-role">
+            <span id="typewriter"></span><span class="cursor"></span>
+          </div>
+          
+          <p class="hero-desc">
+            I build and ship high-performance websites, full-stack business platforms, and custom automation
+            tools that solve real operational problems. From responsive frontends to reliable backends,
+            I focus on clean code, measurable performance, and a great user experience.
+          </p>
+          
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-glass">
+              <i class="ph ph-briefcase"></i> View My Work
+            </a>
+            <a href="#contact" class="btn btn-gradient">
+              <i class="ph ph-envelope-simple"></i> Get In Touch
+            </a>
+            <a href="Asset/Software_Engineer_CV.md" class="btn btn-outline resume-btn" target="_blank" rel="noopener">
+              <i class="ph ph-file-text"></i> View Résumé
+            </a>
+          </div>
+          
+          <div class="hero-socials">
+            <a href="https://github.com/ErickBuka" class="social-link" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
+            <a href="https://linkedin.com/in/erickoobuka" class="social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="https://instagram.com/erick_buka_photography" class="social-link" aria-label="Instagram"><i class="ph ph-instagram-logo"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal" id="hero-card">
+          <div class="hero-avatar-wrap">
+            <picture>
+              <img src="eric_avatar.png" alt="Eric Obuka, Web Developer" class="hero-avatar" loading="eager" decoding="async">
+            </picture>
+            <div class="avatar-ring"></div>
+          </div>
+          
+          <div class="hero-card-name">Eric Obuka</div>
+          <div class="hero-card-sub">Web Developer · Full-Stack Engineer</div>
+          
+          <div class="hero-stats">
+            <div class="stat-box">
+              <div class="stat-num" id="stat-repos">0</div>
+              <div class="stat-lbl">Repositories</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num" id="stat-followers">0</div>
+              <div class="stat-lbl">Followers</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">20+</div>
+              <div class="stat-lbl">Projects Built</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">8+</div>
+              <div class="stat-lbl">Technologies</div>
+            </div>
+          </div>
+          
+          <div class="hero-location">
+            <i class="ph ph-map-pin"></i> Nairobi, Kenya
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <div class="section-label reveal">01 — about</div>
+        <h2 class="section-title reveal">Building for <span>the web</span></h2>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I'm a web developer and software engineer building responsive websites, custom business
+              platforms, and internal tools that make day-to-day operations faster and more reliable.
+              I own the full development lifecycle — from requirements and interface design to
+              deployment and monitoring.
+            </p>
+            <p>
+              My work at Kijani Shades covers customer-facing pages, quote engines, and operational
+              dashboards. I use analytics and real user behavior to improve conversion paths, reduce
+              load times, and keep the codebase maintainable as requirements evolve.
+            </p>
+            <p>
+              I work across the stack: modern JavaScript and responsive CSS on the frontend, PHP 8.2+,
+              MySQL, and custom REST APIs on the backend, plus Linux, Nginx, and CI/CD for delivery.
+              I care about performance, accessibility, and clean abstractions.
+            </p>
+            <p>
+              Continuous learning is part of the job. I study systems programming in C, practice
+              algorithmic problem-solving, and treat every project as a chance to sharpen the craft.
+            </p>
+
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <div class="highlight-icon-wrap"><i class="ph ph-code"></i></div>
+                <div class="highlight-txt">
+                  <strong>Full-Stack Web Development</strong>
+                  Production platforms, REST APIs, and responsive UIs
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon-wrap"><i class="ph ph-graph"></i></div>
+                <div class="highlight-txt">
+                  <strong>Performance Focused</strong>
+                  Faster load times and measurable UX improvements
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon-wrap"><i class="ph ph-map-trifold"></i></div>
+                <div class="highlight-txt">
+                  <strong>Nairobi, Kenya</strong>
+                  Open to remote and hybrid roles
+                </div>
+              </div>
+              <div class="highlight-item">
+                <div class="highlight-icon-wrap"><i class="ph ph-terminal"></i></div>
+                <div class="highlight-txt">
+                  <strong>Systems Foundation</strong>
+                  C, Linux, and low-level computer science fundamentals
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline reveal">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-period">2024 – Present</div>
+              <div class="timeline-title">Lead Software Engineer</div>
+              <div class="timeline-place">
+                <a href="https://kijanishades.co.ke" class="timeline-link" target="_blank" rel="noopener">Kijani Shades</a> · Nairobi, Kenya
+              </div>
+              <div class="timeline-desc">
+                Leading full-stack web development for a growing business — designing and building
+                the company's digital presence, customer-facing platform, and internal tools that
+                support operations from quote requests through to aftercare.
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-period">2022 – 2024</div>
+              <div class="timeline-title">Self-Taught Web Developer</div>
+              <div class="timeline-place">Independent · Nairobi</div>
+              <div class="timeline-desc">
+                Built a strong foundation through deliberate practice: HTML, CSS, modern JavaScript,
+                PHP, MySQL, Git, and deployment workflows. Shipped personal projects and continued
+                learning across the stack.
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-period">Ongoing</div>
+              <div class="timeline-title">Computer Science & Systems</div>
+              <div class="timeline-place">Self-Directed Study</div>
+              <div class="timeline-desc">
+                Deepening knowledge of data structures, algorithms, C programming, memory management,
+                and Linux systems to write faster, safer software.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <div class="skills-header reveal">
+          <div class="section-label">02 — skills</div>
+          <h2 class="section-title">Tech <span>stack</span></h2>
+          <p class="section-subtitle">
+            Built through rigorous self-directed engineering, real-world production work at Kijani Shades,
+            and continuous technical study.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-icon-wrap"><i class="ph ph-stack"></i></div>
+            <div class="skill-badge">Core Mastery</div>
+            <h3 class="skill-card-title">Full-Stack Web Development</h3>
+            <p class="skill-card-desc">Building scalable web platforms with PHP 8.2+ (OOP) and modern JS. Expertise in designing custom RESTful APIs, securing data layers, and optimizing complex business logic for production environments.</p>
+            <div class="skill-tags">
+              <span class="tag">PHP 8.2 (OOP)</span><span class="tag">System Design</span>
+              <span class="tag">Database Design</span><span class="tag">API Orchestration</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon-wrap"><i class="ph ph-cpu"></i></div>
+            <div class="skill-badge">Systems Logic</div>
+            <h3 class="skill-card-title">Low-Level & Precision Engineering</h3>
+            <p class="skill-card-desc">Deep-rooted understanding of memory management and systems programming in C. Applying a "built-to-last" mindset to software through rigorous algorithm design and data structure efficiency.</p>
+            <div class="skill-tags">
+              <span class="tag">C Programming</span><span class="tag">Memory Management</span>
+              <span class="tag">Algorithms</span><span class="tag">Clean Code</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon-wrap"><i class="ph ph-layout"></i></div>
+            <div class="skill-badge">Product Focus</div>
+            <h3 class="skill-card-title">Performance Frontend & UX Strategy</h3>
+            <p class="skill-card-desc">Engineering interfaces optimized for conversion and Core Web Vitals. Bridging technical performance with high-fidelity visual design to drive measurable business outcomes and user retention.</p>
+            <div class="skill-tags">
+              <span class="tag">Modern JS / ES6+</span><span class="tag">CWV Optimization</span>
+              <span class="tag">React Ecosystem</span><span class="tag">A11y & UX Design</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon-wrap"><i class="ph ph-hard-drives"></i></div>
+            <div class="skill-badge">DevOps</div>
+            <h3 class="skill-card-title">Infrastructure & System Reliability</h3>
+            <p class="skill-card-desc">Managing the production lifecycle through Linux server hardening, Nginx orchestration, and CI/CD pipelines. Ensuring high availability and security for mission-critical business platforms.</p>
+            <div class="skill-tags">
+              <span class="tag">Linux / Bash</span><span class="tag">Server Hardening</span>
+              <span class="tag">Nginx</span><span class="tag">Git / DevOps</span>
+            </div>
+          </div>
+
+
+          <div class="skill-card reveal">
+            <div class="skill-card-icon-wrap"><i class="ph ph-palette"></i></div>
+            <div class="skill-badge">Creative</div>
+            <h3 class="skill-card-title">Design Systems & Visual Branding</h3>
+            <p class="skill-card-desc">Translating brand identity into scalable design systems. Expertise in the Adobe Suite and Figma to ensure engineering execution aligns perfectly with visual strategy and product identity.</p>
+            <div class="skill-tags">
+              <span class="tag">Figma</span><span class="tag">Adobe Creative Suite</span>
+              <span class="tag">Design Systems</span><span class="tag">Visual Identity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div>
+            <div class="section-label">03 — projects</div>
+            <h2 class="section-title">What I've <span>built</span></h2>
+            <p class="section-subtitle">
+              A selection of production work and personal projects across web development,
+              backend systems, and computer science fundamentals.
+            </p>
+          </div>
+          <a href="https://github.com/ErickBuka" class="btn btn-outline" target="_blank" rel="noopener">
+            All Repos <i class="ph ph-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card project-card--featured reveal">
+            <div class="project-card-image">
+              <picture>
+                <img src="Asset/Screenshot 2026-03-23 160509 kijani shades.png" alt="Kijani Shades website" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="project-card-header">
+              <div class="project-icon"><i class="ph ph-globe"></i></div>
+              <div class="project-links">
+                <a href="https://kijanishades.co.ke" class="project-link" aria-label="Live Demo"><i class="ph ph-globe"></i></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <div class="project-featured-label">Lead Developer · Production Platform</div>
+              <h3 class="project-title">Kijani Shades — Business Website & Platform</h3>
+              <p class="project-desc">A custom business platform for a shade solutions company. Used <strong>Microsoft Clarity</strong> to study real user behavior and iteratively improve conversion paths for quote requests. Streamlined discovery and enquiry flows, resulting in a <strong>40% load time reduction</strong> and stronger lead generation.</p>
+              <div class="project-tech">
+                <span class="tag">PHP 8.2 (OOP)</span><span class="tag">MySQL Optimization</span>
+                <span class="tag">Custom REST APIs</span><span class="tag">CWV Optimization</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://kijanishades.co.ke" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link"></i> Live Demo</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal">
+            <div class="project-card-image">
+              <img src="https://via.placeholder.com/400x220/0d1117/60a5fa?text=PropTrack" alt="PropTrack Tenant Management System" loading="lazy" decoding="async">
+            </div>
+            <div class="project-card-header">
+              <div class="project-icon"><i class="ph ph-house-line"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/ErickBuka" class="project-link" aria-label="View Code" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">PropTrack — WP Tenant Management</h3>
+              <p class="project-desc">
+                An end-to-end system for property managers and tenants. Built with custom
+                database tables, it handles payment history, automated penalty calculations,
+                and a dedicated tenant dashboard for issue tracking.
+              </p>
+              <div class="project-tech">
+                <span class="tag">PHP (OOP)</span><span class="tag">Custom Tables</span>
+                <span class="tag">Auth Logic</span><span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal">
+            <div class="project-card-image">
+              <picture>
+                <img src="Asset/Screenshot 2026-03-23 164033 printf.png" alt="Custom Printf Implementation" loading="lazy" decoding="async">
+              </picture>
+            </div>
+            <div class="project-card-header">
+              <div class="project-icon"><i class="ph ph-code"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/ErickBuka" class="project-link" aria-label="View Code" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Custom printf Implementation</h3>
+              <p class="project-desc">
+                A ground-up re-implementation of the C standard library `printf` function —
+                handling format specifiers, variadic arguments, and edge cases. A test of
+                careful systems-level programming.
+              </p>
+              <div class="project-tech">
+                <span class="tag">C</span><span class="tag">Systems</span>
+                <span class="tag">Variadic Functions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal">
+            <div class="project-card-image">
+              <img src="https://via.placeholder.com/400x220/0d1117/60a5fa?text=Systems+Programming" alt="Low-Level C Programming Exercises" loading="lazy" decoding="async">
+            </div>
+            <div class="project-card-header">
+              <div class="project-icon"><i class="ph ph-terminal"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/ErickBuka" class="project-link" aria-label="View Code" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">Systems Programming Core</h3>
+              <p class="project-desc">
+                Comprehensive C programming exercises — pointers, memory management, data structures,
+                file I/O, and system calls. The backbone of my self-taught engineering curriculum and
+                the foundation of everything I write above it.
+              </p>
+              <div class="project-tech">
+                <span class="tag">C</span><span class="tag">Pointers</span>
+                <span class="tag">Memory</span><span class="tag">Algorithms</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card reveal">
+            <div class="project-card-image">
+              <img src="https://via.placeholder.com/400x220/0d1117/a78bfa?text=SysEng+DevOps" alt="System Engineering and DevOps" loading="lazy" decoding="async">
+            </div>
+            <div class="project-card-header">
+              <div class="project-icon"><i class="ph ph-server"></i></div>
+              <div class="project-links">
+                <a href="https://github.com/ErickBuka" class="project-link" aria-label="View Code" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i></a>
+              </div>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title">System Engineering & DevOps</h3>
+              <p class="project-desc">
+                Shell scripting, process management, SSH, networking fundamentals, and web server
+                configuration — covering the operational layer that keeps software running in
+                production.
+              </p>
+              <div class="project-tech">
+                <span class="tag">Bash</span><span class="tag">Linux</span>
+                <span class="tag">Nginx</span><span class="tag">SSH</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <!-- Contact Section Placeholder (DRY) -->
+    <div id="contact-placeholder"></div>
+  </main>
+
+  <!-- Footer Placeholder (DRY) -->
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
+
