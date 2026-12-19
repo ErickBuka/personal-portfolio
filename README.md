@@ -92,6 +92,24 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
   </tr>
 </table>
 
+### 4) Developer Portfolio (This Site)
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="og-image.png" alt="Developer portfolio preview" width="100%">
+    </td>
+    <td width="48%" valign="top">
+      <p>This portfolio itself — a fast static site built with plain HTML, CSS and vanilla JavaScript. Shared components, per-project case studies, and GitHub Pages deployment.</p>
+      <p><strong>Stack:</strong> HTML, CSS, vanilla JS, GitHub Pages</p>
+      <p>
+        <a href="case-study-portfolio.html"><strong>Read the case study →</strong></a><br>
+        <a href="https://erickbuka.github.io/personal-portfolio/"><strong>Live site →</strong></a> · <a href="https://github.com/ErickBuka/personal-portfolio"><strong>Repo →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## 🧭 Portfolio map

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio Case Study | Eric Obuka</title>
+  <meta name="description" content="Case study: Eric Obuka's developer portfolio — a fast static HTML/CSS/JS site with shared components, case studies, and GitHub Pages deployment.">
+  <meta name="theme-color" content="#080c10">
+  <link rel="icon" href="Asset/logo.png" type="image/png">
+  <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/case-study-portfolio.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhancements.css">
+</head>
+<body class="page-detail" data-page="work">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+    <header class="case-hero">
+      <div class="container">
+        <a href="case-studies.html" class="btn btn-outline btn--sm">← Back to case studies</a>
+        <div class="section-label" style="margin-top:32px;">Case study 04 / 04</div>
+        <h1 class="section-title">Developer <span>Portfolio</span></h1>
+        <p class="section-subtitle">
+          This portfolio itself — a fast, static site designed to present real projects clearly, load quickly, and stay easy to maintain without a framework.
+        </p>
+      </div>
+    </header>
+
+    <article class="case-study container">
+      <div class="case-head reveal">
+        <div>
+          <div class="case-index">Personal platform</div>
+          <h2>A portfolio that behaves like a product</h2>
+          <p class="case-lede">Instead of a template dump, I built a small static system: shared components, project case studies, accessible UI, and a deployment flow that fits GitHub Pages.</p>
+          <div class="case-links">
+            <a href="https://erickbuka.github.io/personal-portfolio/" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link"></i> Live site</a>
+            <a href="https://github.com/ErickBuka/personal-portfolio" class="btn btn-outline btn--sm" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> Repository</a>
+          </div>
+        </div>
+        <img class="case-image" src="og-image.png" alt="Eric Obuka developer portfolio preview" loading="lazy">
+      </div>
+
+      <div class="case-meta reveal">
+        <div><span>Role</span><strong>Designer &amp; Developer</strong></div>
+        <div><span>Type</span><strong>Personal developer portfolio</strong></div>
+        <div><span>Stack</span><strong>HTML, CSS, Vanilla JavaScript, GitHub Pages</strong></div>
+        <div><span>Focus</span><strong>Clarity, performance, maintainability, SEO</strong></div>
+      </div>
+
+      <section class="case-section reveal">
+        <h3>01 — The problem</h3>
+        <p>
+          I needed a portfolio that represented my work as a full-stack software engineer, not a generic gallery.
+          It had to make the main projects easy to scan, give each project enough depth to be credible, and stay
+          simple to update as my work evolves.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>02 — Constraints</h3>
+        <ul>
+          <li>Keep it static and deployable on GitHub Pages with no build step or workflow.</li>
+          <li>Avoid framework overhead for a site that is mostly content and presentation.</li>
+          <li>Make shared UI easy to maintain across multiple pages.</li>
+          <li>Keep performance, accessibility and SEO basics in place from the start.</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>03 — What I built</h3>
+        <p>
+          I built the site with plain HTML, CSS and vanilla JavaScript. Shared navigation, contact and footer
+          are injected by <code>components.js</code> so page structure stays DRY. <code>scripts.js</code> handles
+          theme switching, navigation behavior, reveal animations, GitHub stats, and the contact flow.
+          Each selected project gets its own case-study page, with a landing page that acts as the index.
+        </p>
+        <div class="arch-flow" aria-label="Portfolio structure diagram">
+          <div class="arch-flow-node"><strong>Pages</strong><span>Home · Case studies · Notes · 404</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>Shared components</strong><span>Navbar · contact · footer</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>Behavior</strong><span>Theme · nav · reveal · GitHub stats</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>GitHub Pages</strong><span>Static deploy from <code>main</code></span></div>
+        </div>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>04 — Decisions &amp; trade-offs</h3>
+        <ul>
+          <li><strong>Static over framework.</strong> For a content-led portfolio, plain HTML/CSS/JS keeps load time low and removes build/tooling maintenance.</li>
+          <li><strong>Shared JS components.</strong> Injecting common UI avoids copy-paste drift across pages while keeping the site static.</li>
+          <li><strong>Case studies per project.</strong> A single card is not enough evidence; dedicated pages show problem, constraints, decisions and outcome.</li>
+          <li><strong>GitHub Pages deployment.</strong> Simple hosting with versioned source; the trade-off is designing around static-site constraints (no server-side form backend).</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>05 — Result</h3>
+        <div class="case-results">
+          <div><strong>4</strong><span>selected projects documented</span></div>
+          <div><strong>0</strong><span>build steps required</span></div>
+          <div><strong>1</strong><span>static codebase to maintain</span></div>
+        </div>
+        <p>
+          The portfolio presents my work with clear project selection, dedicated case studies, a downloadable résumé,
+          and a lightweight codebase that is easy to evolve. It also doubles as a practical example of my front-end
+          fundamentals: semantic structure, responsive styling, and small purposeful JavaScript.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>06 — What I'd improve next</h3>
+        <p>
+          I would add automated visual/link checks in CI, richer project screenshots for every case study, and a small
+          content data layer to generate cards/case-study metadata from one source.
+        </p>
+      </section>
+    </article>
+
+    <div class="container case-next">
+      <p>Back to the overview</p>
+      <a href="case-studies.html" class="btn btn-outline">All case studies <i class="ph ph-arrow-right"></i></a>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
