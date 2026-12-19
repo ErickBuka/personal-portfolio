@@ -1,0 +1,213 @@
+# CODEBASE.md - Portfolio Codebase Guide
+
+Status: living guide for vibe coding in this repo.
+Purpose: give an agent the right mental model before editing. This is a small static
+site, not an app framework project.
+
+## 1. TL;DR
+
+- Static portfolio: `HTML + CSS + vanilla JS`, deployed on GitHub Pages.
+- No build step, no bundler, no server runtime.
+- Shared UI (navbar, contact section, footer) is injected at runtime by `components.js`.
+- Page behavior (theme, nav, typewriter, GitHub stats, reveal, mailto form, back-to-top)
+  lives in `scripts.js`.
+- The homepage project grid is intentionally limited to **3 selected projects**.
+- Kijani Shades is the **main case study**; do not overpopulate the site with repeated
+  Kijani variants beyond the selected Kijani platform + Kijani Shop storefront.
+
+## 2. Repository map
+
+```text
+personal-portfolio/
+  index.html                # Homepage (main landing page)
+  case-studies.html         # Kijani Shades deep-dive case study
+  notes.html                # Engineering notes
+  404.html                  # Not-found page
+  resume.html               # Printable résumé source (HTML)
+  components.js             # Injects navbar/contact/footer into placeholders
+  scripts.js                # Client-side behavior
+  form-validation.js        # Dormant/unused validator (not referenced by pages)
+  style.css                 # Base styles, theme tokens, layout, responsive rules
+  enhancements.css          # Case-study/notes/project-card polish styles
+  README.md                 # Public GitHub repo landing page
+  AGENTS.md                 # Agent entry point
+  docs/
+    WORKING.md              # Fast operating card
+    CODEBASE.md             # This file
+  Asset/
+    Eric_Obuka_Resume.pdf   # Distributed résumé
+    Software_Engineer_CV.md # Résumé markdown source/content reference
+    Kijani_Shades_React_homepage.png      # Current Kijani screenshot
+    Screenshot 2026-03-23 160509 kijani shades.png  # Old WordPress/before screenshot
+    Architectural_Portfolio_homepage.png  # Architectural portfolio screenshot
+    Screenshot 2026-03-23 164033 printf.png          # C printf screenshot (notes/README)
+    logo.png, eric_avatar.png, fonts/ ...
+  og-image.svg              # Social image source
+  og-image.png              # Generated social image used by meta tags
+  robots.txt                # Crawler rules
+  sitemap.xml               # Sitemap
+  package.json              # Metadata + optional dev scripts (no build)
+  jest.config.js            # Dormant test config (tests/ not present)
+  .gitignore
+```
+
+## 3. How the pages work
+
+### Page shell
+
+Each page is a plain HTML document that loads:
+
+- `style.css` and `enhancements.css` (or base styles as needed)
+- Phosphor icon stylesheet from CDN
+- Google fonts / local fonts as configured
+- `components.js` and `scripts.js` at the end of body
+
+Pages provide placeholders that `components.js` fills:
+
+- `#navbar-placeholder`
+- `#contact-placeholder` (homepage/contact-bearing pages)
+- `#footer-placeholder`
+
+`components.js` uses `document.body.dataset.page` to set active nav state and to make
+home links anchor-based on the homepage.
+
+### Runtime behavior (`scripts.js`)
+
+- `initTheme()` - applies stored/system theme (`data-theme` on `<html>`).
+- `initNavigation()` - scroll state, active section link, hamburger/mobile menu,
+  smooth in-page anchor scrolling.
+- `initHeroEffects()` - typewriter phrases and decorative particles (home only).
+- `initGithubStats()` - fetches GitHub public profile stats with hardcoded fallback.
+- `initForms()` - mailto-based contact form handler; shows a small status message.
+- `initInteractions()` - reveal-on-scroll, card tilt, back-to-top button.
+
+### Styling
+
+- `style.css` contains the design tokens (CSS variables), base layout, sections,
+  responsive rules, and most component styles.
+- `enhancements.css` contains newer/detail styles: project visuals, case-study layout,
+  notes layout, before/after comparison grid, and small UI additions.
+- Prefer adding to the existing token/section structure rather than introducing a new
+  styling system.
+
+## 4. Content sources of truth
+
+When content conflicts, use this order:
+
+1. **Owner instruction** (latest user request)
+2. **Real repo/live evidence** (GitHub repo metadata, live site, actual files)
+3. `AGENTS.md` + `docs/WORKING.md`
+4. Page copy / README
+
+### Kijani Shades facts (owner-provided)
+
+Safe to claim:
+- Role: Sole Developer & Technical Owner
+- Stack: React 19, TypeScript, Node.js, Express 5, Tailwind CSS, Firebase, Firestore
+- Delivery/infra: GitHub Actions, cPanel, Cloudflare
+- SEO/analytics: GA4, Google Search Console, structured data, sitemaps, canonical
+  routing, prerendering, conversion tracking
+- Quality/security: 245 passing automated tests, validation, authentication, CSRF,
+  secure cookies, rate limiting, security testing, linting, type checking
+- Scope: configurator, shared pricing engine, quotation workflows, CMS, lead capture,
+  secure APIs, administration, deployment, maintenance, technical docs
+- Audit scope: 66 audited URLs
+
+Do **not** claim unverified business lift numbers.
+
+## 5. Change recipes
+
+### Add/update a selected project
+
+1. Confirm the project belongs in the 3-project selection (ask if unclear).
+2. Update the homepage project grid in `index.html`.
+3. Update `README.md` selected-projects section.
+4. Add/update image in `Asset/` (descriptive name, optimized).
+5. If it's a case study, update `case-studies.html` and nav labels only if needed.
+6. Run link/ref checks and local preview.
+
+### Update Kijani Shades case study
+
+1. Edit `index.html` featured card and `case-studies.html`.
+2. Keep claims aligned with owner-provided facts.
+3. Keep before/after images accurate:
+   - Before: `Asset/Screenshot 2026-03-23 160509 kijani shades.png` (WordPress)
+   - After: `Asset/Kijani_Shades_React_homepage.png` (React/live)
+4. Update README featured/Kijani block if affected.
+5. Update `resume.html`/PDF only when résumé claims need to match.
+
+### Update résumé
+
+1. Edit `Asset/Software_Engineer_CV.md` (content source).
+2. Edit `resume.html` (print/PDF source).
+3. Regenerate `Asset/Eric_Obuka_Resume.pdf` with headless Chrome.
+4. Confirm footer/navbar résumé links still point to `Asset/Eric_Obuka_Resume.pdf`.
+
+### Update social preview
+
+1. Edit `og-image.svg`.
+2. Regenerate `og-image.png` (1200x630).
+3. Confirm page meta tags still reference `og-image.png`.
+
+### Update contact details
+
+Edit all of these:
+- `components.js` (contact section, footer links, mailto)
+- `scripts.js` (`CONTACT_EMAIL` constant)
+- `index.html` JSON-LD / visible contact links if present
+- `resume.html` and `Asset/Software_Engineer_CV.md`
+- `README.md`
+
+## 6. Validation
+
+Minimum:
+
+```powershell
+node --check scripts.js
+node --check components.js
+node --check form-validation.js
+```
+
+Recommended quick checks:
+
+```powershell
+# local refs (README)
+node "$env:TEMP\opencode\check-readme.js"   # if present
+
+# serve locally
+npx http-server -p 8000 -o
+```
+
+Manual:
+- Homepage, case study, notes, 404 load.
+- Shared nav/footer/contact injected.
+- No broken images.
+- No horizontal scroll at 360px.
+- Case-study before/after images render.
+- External links open correctly.
+
+## 7. Known issues / tech debt
+
+- **Mojibake/encoding noise** exists in some JS/HTML strings (`�?"`, `RAcsumAc`, etc.).
+  Fix when touching those lines; don't do broad unsafe rewrites.
+- **`form-validation.js` is unused.** It also contains a Netlify-style submit handler
+  that conflicts conceptually with the current mailto flow. Leave unused unless replaced
+  deliberately.
+- **Jest/test setup is dormant.** `jest.config.js` points to missing `tests/`.
+- **Legacy assets** remain in `Asset/`. Remove only after confirming no references.
+- **GitHub Pages path rule:** use relative URLs, not root-absolute.
+- **Shop subdomain may be Coming Soon**; this is not a broken portfolio link by itself.
+
+## 8. Git / deployment
+
+- Branch: `main`.
+- Deploy: GitHub Pages from `main` / root.
+- **Do not push automatically.** Commit locally after validation.
+- Commit messages should be specific (what changed and why).
+
+Suggested commit hygiene:
+- Docs-only changes: `docs: ...`
+- Content/copy: `content: ...`
+- UI/style: `ui: ...`
+- Assets: `assets: ...`
+- Mixed but small: `chore: ...`
