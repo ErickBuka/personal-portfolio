@@ -34,7 +34,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
 <table>
   <tr>
     <td width="52%" valign="top">
-      <img src="Asset/Screenshot%202026-03-23%20160509%20kijani%20shades.png" alt="Kijani Shades production website" width="100%">
+      <img src="Asset/Kijani_Shades_React_homepage.png" alt="Current React build of the Kijani Shades production website" width="100%">
     </td>
     <td width="48%" valign="top">
       <h3>Full-Stack Commerce Platform</h3>
@@ -143,6 +143,13 @@ For GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / `ro
 <summary>🖼️ More screenshots</summary>
 
 <div align="center">
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="Asset/Screenshot%202026-03-23%20160509%20kijani%20shades.png" alt="Original WordPress version of Kijani Shades" width="100%"><br><sub>Before — WordPress</sub></td>
+    <td width="50%" valign="top"><img src="Asset/Kijani_Shades_React_homepage.png" alt="Current React build of Kijani Shades" width="100%"><br><sub>After — React + TypeScript</sub></td>
+  </tr>
+</table>
 
 <img src="Asset/Screenshot%202026-03-23%20164033%20printf.png" alt="Custom printf implementation screenshot" width="480">
 

@@ -35,7 +35,7 @@
           <h2>Kijani Shades — Full-Stack Commerce Platform</h2>
           <p class="case-lede">Sole developer and technical owner of a production platform for a custom shade solutions business — from configurator and pricing to secure APIs, releases and ongoing maintenance.</p>
         </div>
-        <img class="case-image" src="Asset/Screenshot 2026-03-23 160509 kijani shades.png" alt="Kijani Shades website homepage" loading="lazy">
+        <img class="case-image" src="Asset/Kijani_Shades_React_homepage.png" alt="Current React build of the Kijani Shades homepage" loading="lazy">
       </div>
 
       <div class="case-meta reveal">
@@ -67,7 +67,29 @@
       </section>
 
       <section class="case-section reveal">
-        <h3>03 — What I built</h3>
+        <h3>03 — Before / after</h3>
+        <p>
+          The original WordPress site was replaced by a modular React and TypeScript application. The
+          images below are captures of the old build and the current production build.
+        </p>
+        <div class="compare-grid">
+          <figure class="compare-item">
+            <div class="compare-label"><span>Before</span><strong>WordPress site</strong></div>
+            <img src="Asset/Screenshot 2026-03-23 160509 kijani shades.png" alt="Original WordPress version of the Kijani Shades homepage" loading="lazy" decoding="async">
+          </figure>
+          <figure class="compare-item compare-item--after">
+            <div class="compare-label"><span>After</span><strong>React + TypeScript app</strong></div>
+            <img src="Asset/Kijani_Shades_React_homepage.png" alt="Current React build of the Kijani Shades homepage" loading="lazy" decoding="async">
+          </figure>
+        </div>
+        <p>
+          The visual change was the visible part of a bigger rewrite: shared pricing rules, server-rendered
+          routes, managed data, automated releases, technical SEO and lead analytics now sit underneath it.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>04 — What I built</h3>
         <p>
           I built a modular React 19 and TypeScript frontend with a Tailwind design system, server rendering
           and prerendered routes. A shared pricing engine powers both the interactive configurator and the
@@ -118,7 +140,7 @@ app.post(
       </section>
 
       <section class="case-section reveal">
-        <h3>04 — Decisions &amp; trade-offs</h3>
+        <h3>05 — Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>One shared pricing engine.</strong> Duplicating rules across UI and admin would guarantee drift; a single TypeScript module keeps quotes consistent.</li>
           <li><strong>Server-side validation and security at the boundary.</strong> CSRF protection, secure cookies, rate limiting and authenticated admin routes cost a little setup but prevent entire classes of abuse and bad data.</li>
@@ -129,7 +151,7 @@ app.post(
       </section>
 
       <section class="case-section reveal">
-        <h3>05 — Result</h3>
+        <h3>06 — Result</h3>
         <div class="case-results">
           <div><strong>245</strong><span>passing automated tests</span></div>
           <div><strong>66</strong><span>URLs audited for SEO &amp; analytics</span></div>
@@ -145,7 +167,7 @@ app.post(
       </section>
 
       <section class="case-section reveal">
-        <h3>06 — What I'd change</h3>
+        <h3>07 — What I'd change</h3>
         <p>
           I'd add load testing around the pricing engine, formalize a disaster-recovery runbook, and attach
           agreed business metrics to the release dashboard. The technical foundations are in place; the next
