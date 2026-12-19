@@ -1,5 +1,21 @@
 # AGENTS.md - Eric Obuka Portfolio
 
+## Shared project skills
+
+Skills live in the repository root under `.agents/skills/` and are versioned with
+the project. Read the relevant `SKILL.md` before working on its matching task.
+
+| Task | Skill |
+|---|---|
+| UI implementation, full-stack quality review, removing generic AI output | `.agents/skills/web-quality/SKILL.md` |
+| Keyboard access, semantics, focus, contrast, responsive interactions | `.agents/skills/accessibility-audit/SKILL.md` |
+| Removing proven duplication or dead code | `.agents/skills/simplify-codebase/SKILL.md` |
+| Portfolio copy, case studies, résumé and evidence checks | `.agents/skills/portfolio-content/SKILL.md` |
+
+Use the skills that match the task. Repository instructions and the user's request
+take precedence. The full-stack checks in `web-quality` apply only when the target
+project actually has a server.
+
 Authoritative entry point for any agent or developer working in this repository.
 Read this file, then `docs/WORKING.md`. Open `docs/CODEBASE.md` when you need the
 full file map or a change recipe. If docs and code disagree, fix the wrong one in
