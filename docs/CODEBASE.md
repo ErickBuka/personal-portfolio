@@ -20,7 +20,10 @@ site, not an app framework project.
 ```text
 personal-portfolio/
   index.html                # Homepage (main landing page)
-  case-studies.html         # Kijani Shades deep-dive case study
+  case-studies.html         # Case-study landing page (one card per project)
+  case-study-kijani-shades.html            # Kijani Shades main case study
+  case-study-kijani-shades-shop.html       # Kijani Shades Shop case study
+  case-study-architectural-portfolio.html   # Architectural Portfolio case study
   notes.html                # Engineering notes
   404.html                  # Not-found page
   resume.html               # Printable résumé source (HTML)
@@ -126,14 +129,15 @@ Do **not** claim unverified business lift numbers.
 5. If it's a case study, update `case-studies.html` and nav labels only if needed.
 6. Run link/ref checks and local preview.
 
-### Update Kijani Shades case study
+### Update a case study
 
-1. Edit `index.html` featured card and `case-studies.html`.
-2. Keep claims aligned with owner-provided facts.
-3. Keep before/after images accurate:
+1. Edit the project card in `index.html` and the matching `case-study-*.html` page.
+2. Keep `case-studies.html` (landing/index) in sync with title, summary, tags and link.
+3. For Kijani Shades, keep claims aligned with owner-provided facts and keep before/after
+   images accurate:
    - Before: `Asset/Screenshot 2026-03-23 160509 kijani shades.png` (WordPress)
    - After: `Asset/Kijani_Shades_React_homepage.png` (React/live)
-4. Update README featured/Kijani block if affected.
+4. Update `README.md` selected-projects block if affected.
 5. Update `resume.html`/PDF only when résumé claims need to match.
 
 ### Update résumé

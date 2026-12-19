@@ -79,7 +79,10 @@ Do not add other projects to the homepage grid unless requested.
 | Page/file | Role |
 |---|---|
 | `index.html` | Homepage: hero, about, skills, selected projects, contact placeholder |
-| `case-studies.html` | Kijani Shades main case study (before/after + architecture + decisions) |
+| `case-studies.html` | Case-study landing page (cards linking to each project case study) |
+| `case-study-kijani-shades.html` | Main Kijani Shades case study (before/after + architecture + decisions) |
+| `case-study-kijani-shades-shop.html` | Kijani Shades Shop storefront case study |
+| `case-study-architectural-portfolio.html` | Architectural Portfolio case study |
 | `notes.html` | Engineering notes (React performance, pricing engine, C `printf`) |
 | `404.html` | Styled not-found page |
 | `components.js` | Injects navbar, contact section, footer; owns nav/footer/contact links |

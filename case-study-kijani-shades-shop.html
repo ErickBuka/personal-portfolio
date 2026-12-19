@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kijani Shades Shop Case Study | Eric Obuka</title>
+  <meta name="description" content="Case study: Kijani Shades Shop, a WordPress/WooCommerce storefront with a custom child theme and site-owned catalog/pricing plugin.">
+  <meta name="theme-color" content="#080c10">
+  <link rel="icon" href="Asset/logo.png" type="image/png">
+  <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/case-study-kijani-shades-shop.html">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="enhancements.css">
+</head>
+<body class="page-detail" data-page="work">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="navbar-placeholder"></div>
+
+  <main id="main-content">
+    <header class="case-hero">
+      <div class="container">
+        <a href="case-studies.html" class="btn btn-outline btn--sm">← Back to case studies</a>
+        <div class="section-label" style="margin-top:32px;">Case study 02 / 03</div>
+        <h1 class="section-title">Kijani Shades <span>Shop</span></h1>
+        <p class="section-subtitle">
+          A WordPress/WooCommerce storefront for the Kijani Shades product line — built as a separate subdomain with a custom child theme and a site-owned catalog/pricing plugin.
+        </p>
+      </div>
+    </header>
+
+    <article class="case-study container">
+      <div class="case-head reveal">
+        <div>
+          <div class="case-index">Storefront platform</div>
+          <h2>A focused commerce surface, separate from the main platform</h2>
+          <p class="case-lede">The shop needed WooCommerce product flows without dragging storefront concerns into the main React marketing/configurator platform.</p>
+          <div class="case-links">
+            <a href="https://shop.kijanishades.co.ke" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link"></i> Live site</a>
+            <a href="https://github.com/ErickBuka/Kijani_Shades_Shop" class="btn btn-outline btn--sm" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> Repository</a>
+          </div>
+        </div>
+        <div class="case-visual project-visual--shop" role="img" aria-label="Kijani Shades Shop storefront">
+          <i class="ph ph-shopping-cart-simple"></i>
+          <span>WordPress + WooCommerce storefront</span>
+        </div>
+      </div>
+
+      <div class="case-meta reveal">
+        <div><span>Role</span><strong>Developer</strong></div>
+        <div><span>Type</span><strong>WooCommerce storefront subdomain</strong></div>
+        <div><span>Stack</span><strong>WordPress, WooCommerce, PHP, custom child theme, custom plugin</strong></div>
+        <div><span>Scope</span><strong>Theme, catalog structure, pricing logic, storefront setup</strong></div>
+      </div>
+
+      <section class="case-section reveal">
+        <h3>01 — The problem</h3>
+        <p>
+          Kijani Shades needed a dedicated storefront for product browsing and purchase flows. The main
+          Kijani platform handles the marketing, configuration and quoting experience; the shop required
+          WooCommerce-native commerce behavior on its own subdomain without mixing those responsibilities.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>02 — Constraints</h3>
+        <ul>
+          <li>Keep the storefront separate from the main React platform and the older standalone WordPress theme.</li>
+          <li>Use WooCommerce for commerce primitives instead of rebuilding cart/checkout flows from scratch.</li>
+          <li>Make catalog and pricing behavior maintainable by owning it in project code, not scattered admin tweaks.</li>
+          <li>Preserve a branded experience through a custom child theme rather than an off-the-shelf theme.</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>03 — What I built</h3>
+        <p>
+          I structured the shop as a focused WordPress codebase containing the child theme, a site-owned
+          catalog/pricing plugin, and project guidance. The child theme controls presentation, while the
+          plugin owns catalog and pricing behavior that should survive theme-level changes.
+        </p>
+        <div class="arch-flow" aria-label="Shop architecture diagram">
+          <div class="arch-flow-node"><strong>Customer</strong><span>Browse products · cart · checkout</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>Child theme</strong><span>Branded storefront templates</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>WooCommerce</strong><span>Products · cart · orders</span></div>
+          <div class="arch-flow-arrow">→</div>
+          <div class="arch-flow-node"><strong>Catalog/pricing plugin</strong><span>Site-owned business rules</span></div>
+        </div>
+        <pre class="code-block"><code>kijani-shades-shop/
+├── theme/ (child theme)      # storefront presentation
+├── plugin/                   # catalog / pricing behavior owned by the site
+└── project guidance          # setup and operating notes
+
+// Separation of concerns:
+// Theme = how the shop looks.
+// Plugin = business rules that should not disappear with a theme change.</code></pre>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>04 — Decisions &amp; trade-offs</h3>
+        <ul>
+          <li><strong>WooCommerce instead of custom commerce.</strong> Cart, checkout and order management are solved problems; using WooCommerce kept the work focused on the business-specific parts.</li>
+          <li><strong>Separate subdomain.</strong> The storefront can evolve independently from the main React platform, reducing deployment and product-scope risk.</li>
+          <li><strong>Custom child theme.</strong> A child theme gives brand control while staying compatible with WordPress/WooCommerce updates.</li>
+          <li><strong>Site-owned plugin for pricing/catalog rules.</strong> Putting business logic in a plugin avoids locking critical behavior to theme templates.</li>
+        </ul>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>05 — Result</h3>
+        <div class="case-results">
+          <div><strong>1</strong><span>focused storefront codebase</span></div>
+          <div><strong>2</strong><span>owned layers: theme + plugin</span></div>
+          <div><strong>0</strong><span>commerce logic mixed into the React app</span></div>
+        </div>
+        <p>
+          The result is a clear separation: the main Kijani platform handles product discovery, configuration
+          and lead generation, while the shop owns WooCommerce storefront behavior. The codebase is structured
+          so presentation and pricing/catalog rules can change independently.
+        </p>
+      </section>
+
+      <section class="case-section reveal">
+        <h3>06 — What I'd improve next</h3>
+        <p>
+          Next steps would be to complete public launch content, add automated smoke tests around cart/checkout
+          flows, and connect storefront analytics to the same measurement model used by the main platform.
+        </p>
+      </section>
+    </article>
+
+    <div class="container case-next">
+      <p>Next case study</p>
+      <a href="case-study-architectural-portfolio.html" class="btn btn-outline">Architectural Portfolio <i class="ph ph-arrow-right"></i></a>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <script src="components.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>

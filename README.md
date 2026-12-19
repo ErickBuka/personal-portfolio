@@ -49,7 +49,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
         <li>245 passing automated tests · 66 URLs audited</li>
       </ul>
       <p>
-        <a href="case-studies.html#kijani"><strong>Read the case study →</strong></a><br>
+        <a href="case-study-kijani-shades.html"><strong>Read the case study →</strong></a><br>
         <a href="https://kijanishades.co.ke"><strong>Live site →</strong></a> · <a href="https://github.com/ErickBuka/kijaniShadesWeb"><strong>Repo →</strong></a>
       </p>
     </td>
@@ -67,6 +67,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
       <p>Separate subdomain storefront for Kijani Shades. Built with a custom WordPress child theme and a site-owned catalog/pricing plugin, keeping storefront logic maintainable outside the main React platform.</p>
       <p><strong>Stack:</strong> WordPress, WooCommerce, PHP, custom theme/plugin</p>
       <p>
+        <a href="case-study-kijani-shades-shop.html"><strong>Read the case study →</strong></a><br>
         <a href="https://shop.kijanishades.co.ke"><strong>Live site →</strong></a> · <a href="https://github.com/ErickBuka/Kijani_Shades_Shop"><strong>Repo →</strong></a>
       </p>
     </td>
@@ -84,6 +85,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
       <p>A personal architectural portfolio website presenting design work and project visuals in a clean, web-native format.</p>
       <p><strong>Stack:</strong> TypeScript, responsive UI, Vercel</p>
       <p>
+        <a href="case-study-architectural-portfolio.html"><strong>Read the case study →</strong></a><br>
         <a href="https://architectural-portfolio-erick-obuka.vercel.app/"><strong>Live demo →</strong></a> · <a href="https://github.com/ErickBuka/architectural-portfolio"><strong>Repo →</strong></a>
       </p>
     </td>
@@ -97,7 +99,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
 | Page | What it shows |
 |---|---|
 | [Homepage](index.html) | Hero, about, skills, projects and contact |
-| [Case studies](case-studies.html) | Deep dive into the Kijani Shades platform |
+| [Case studies](case-studies.html) | Case study landing page (one page per selected project) |
 | [Engineering notes](notes.html) | React performance, pricing design and C systems notes |
 | [Résumé PDF](Asset/Eric_Obuka_Resume.pdf) | One-page downloadable résumé |
 | [404 page](404.html) | Styled fallback page |
@@ -139,7 +141,8 @@ No npm install or build step is required to view the site.
 ```text
 .
 ├── index.html                 # Homepage
-├── case-studies.html          # Detailed project write-ups
+├── case-studies.html          # Case study landing page
+├── case-study-*.html          # One case study per project
 ├── notes.html                 # Engineering notes
 ├── resume.html                # Printable résumé source
 ├── components.js              # Shared navbar, contact and footer
