@@ -12,9 +12,17 @@ the project. Read the relevant `SKILL.md` before working on its matching task.
 | Removing proven duplication or dead code | `.agents/skills/simplify-codebase/SKILL.md` |
 | Portfolio copy, case studies, résumé and evidence checks | `.agents/skills/portfolio-content/SKILL.md` |
 
-Use the skills that match the task. Repository instructions and the user's request
-take precedence. The full-stack checks in `web-quality` apply only when the target
-project actually has a server.
+### Skill shorthand and fallback
+
+Use `quality`, `a11y`, `simplify` and `content` as shorthand for `web-quality`,
+`accessibility-audit`, `simplify-codebase` and `portfolio-content` respectively.
+Resolve names in `.agents/skills/<name>/SKILL.md` first, then in
+`~/.agents/skills/<name>/SKILL.md` if the project has no matching skill.
+
+Read only the selected skill and the references its instructions require for the
+task. If the name is unknown, inspect skill names and descriptions first. Avoid
+loading every skill body. Adapt global guidance to this repo's stack and rules.
+The full-stack checks in `web-quality` apply only when the target has a server.
 
 Authoritative entry point for any agent or developer working in this repository.
 Read this file, then `docs/WORKING.md`. Open `docs/CODEBASE.md` when you need the
