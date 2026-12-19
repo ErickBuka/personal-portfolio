@@ -29,7 +29,9 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
 
 ---
 
-## 🏆 Featured project — Kijani Shades
+## 🏆 Selected projects
+
+### 1) Kijani Shades — Main case study
 
 <table>
   <tr>
@@ -37,9 +39,8 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
       <img src="Asset/Kijani_Shades_React_homepage.png" alt="Current React build of the Kijani Shades production website" width="100%">
     </td>
     <td width="48%" valign="top">
-      <h3>Full-Stack Commerce Platform</h3>
       <p><strong>Role:</strong> Sole Developer &amp; Technical Owner</p>
-      <p>Built a production platform for a custom shade solutions business: interactive configurator, shared pricing engine, quotation workflows, CMS, secure APIs and analytics.</p>
+      <p>Production commerce platform for a custom shade solutions business: interactive configurator, shared pricing engine, quotation workflows, CMS, secure APIs and analytics.</p>
       <ul>
         <li>React 19 + TypeScript frontend with server rendering</li>
         <li>Node.js / Express 5 APIs with validation, CSRF and rate limiting</li>
@@ -49,7 +50,41 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
       </ul>
       <p>
         <a href="case-studies.html#kijani"><strong>Read the case study →</strong></a><br>
-        <a href="https://kijanishades.co.ke"><strong>Visit live site →</strong></a>
+        <a href="https://kijanishades.co.ke"><strong>Live site →</strong></a> · <a href="https://github.com/ErickBuka/kijaniShadesWeb"><strong>Repo →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+### 2) Kijani Shades Shop — WordPress storefront
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <div align="center"><br><br><strong>🛒 WooCommerce storefront</strong><br><sub>Custom WordPress child theme + catalog/pricing plugin</sub><br><br></div>
+    </td>
+    <td width="48%" valign="top">
+      <p>Separate subdomain storefront for Kijani Shades. Built with a custom WordPress child theme and a site-owned catalog/pricing plugin, keeping storefront logic maintainable outside the main React platform.</p>
+      <p><strong>Stack:</strong> WordPress, WooCommerce, PHP, custom theme/plugin</p>
+      <p>
+        <a href="https://shop.kijanishades.co.ke"><strong>Live site →</strong></a> · <a href="https://github.com/ErickBuka/Kijani_Shades_Shop"><strong>Repo →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+### 3) Architectural Portfolio
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="Asset/Architectural_Portfolio_homepage.png" alt="Architectural portfolio website homepage" width="100%">
+    </td>
+    <td width="48%" valign="top">
+      <p>A personal architectural portfolio website presenting design work and project visuals in a clean, web-native format.</p>
+      <p><strong>Stack:</strong> TypeScript, responsive UI, Vercel</p>
+      <p>
+        <a href="https://architectural-portfolio-erick-obuka.vercel.app/"><strong>Live demo →</strong></a> · <a href="https://github.com/ErickBuka/architectural-portfolio"><strong>Repo →</strong></a>
       </p>
     </td>
   </tr>
@@ -62,7 +97,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
 | Page | What it shows |
 |---|---|
 | [Homepage](index.html) | Hero, about, skills, projects and contact |
-| [Case studies](case-studies.html) | Deep dives into Kijani Shades and PropTrack |
+| [Case studies](case-studies.html) | Deep dive into the Kijani Shades platform |
 | [Engineering notes](notes.html) | React performance, pricing design and C systems notes |
 | [Résumé PDF](Asset/Eric_Obuka_Resume.pdf) | One-page downloadable résumé |
 | [404 page](404.html) | Styled fallback page |

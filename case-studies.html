@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Case Studies | Eric Obuka — Full-Stack Software Engineer</title>
-  <meta name="description" content="In-depth engineering case studies: a React/TypeScript/Node commerce platform for Kijani Shades and a WordPress tenant management system.">
+  <meta name="description" content="In-depth engineering case study: the Kijani Shades React/TypeScript/Node commerce platform, built and owned end to end.">
   <meta name="theme-color" content="#080c10">
   <link rel="icon" href="Asset/logo.png" type="image/png">
   <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/case-studies.html">
@@ -22,8 +22,8 @@
         <div class="section-label" style="margin-top:32px;">Selected work — 02 deep dives</div>
         <h1 class="section-title">How I <span>build</span></h1>
         <p class="section-subtitle">
-          Two projects, from the problem through the trade-offs to the result. If you want the short version,
-          the <a href="index.html">homepage</a> has the highlights.
+          The main project, from the problem through the trade-offs to the result. For the full project selection,
+          see the <a href="index.html#projects">homepage</a>.
         </p>
       </div>
     </header>
@@ -176,96 +176,7 @@ app.post(
       </section>
     </article>
 
-    <article id="proptrack" class="case-study container">
-      <div class="case-head reveal">
-        <div>
-          <div class="case-index">Case study 02</div>
-          <h2>PropTrack — Tenant Management System</h2>
-          <p class="case-lede">A WordPress-based system that turns tenant payments, penalties, and issues into one workflow.</p>
-        </div>
-        <div class="case-visual case-visual--proptrack" role="img" aria-label="PropTrack dashboard visual">
-          <i class="ph ph-house-line"></i>
-          <span>PropTrack / Tenant Dashboard</span>
-        </div>
-      </div>
-
-      <div class="case-meta reveal">
-        <div><span>Role</span><strong>Solo developer</strong></div>
-        <div><span>Stack</span><strong>WordPress, PHP (OOP), MySQL, JavaScript</strong></div>
-        <div><span>Focus</span><strong>Custom tables, auth logic, automation</strong></div>
-        <div><span>Type</span><strong>Personal / portfolio project</strong></div>
-      </div>
-
-      <section class="case-section reveal">
-        <h3>01 — The problem</h3>
-        <p>
-          Property managers were tracking tenants, payment history, and late penalties across spreadsheets
-          and messages. Calculations were repetitive and easy to get wrong, and tenants had no clear place
-          to see their own status or report an issue.
-        </p>
-      </section>
-
-      <section class="case-section reveal">
-        <h3>02 — Constraints</h3>
-        <ul>
-          <li>Had to live inside an existing WordPress install — no greenfield rewrite.</li>
-          <li>Two distinct roles (manager and tenant) with strictly separated data.</li>
-          <li>Plugin bloat was unacceptable; the logic needed to be owned, not assembled.</li>
-        </ul>
-      </section>
-
-      <section class="case-section reveal">
-        <h3>03 — What I built</h3>
-        <p>
-          I modelled tenants, units, payments, and issues in custom tables rather than abusing post
-          meta. Managers get a dashboard with payment status and automated penalty calculations;
-          tenants get a read-only view of their own record and an issue form. Access is enforced with
-          WordPress roles plus capability checks on every request, and all queries use prepared statements.
-        </p>
-        <pre class="code-block"><code>// Penalties are derived, never trusted from the client
-public function penaltyFor(Payment $payment): int
-{
-    $daysOverdue = max(0, $payment-&gt;dueOn()-&gt;diffInDays(today()));
-    return min($daysOverdue * $this->settings->dailyRate(), $this->settings->cap());
-}</code></pre>
-      </section>
-
-      <section class="case-section reveal">
-        <h3>04 — Decisions &amp; trade-offs</h3>
-        <ul>
-          <li><strong>Custom tables over post meta.</strong> More migration work, but queries and reporting stay understandable.</li>
-          <li><strong>Derive penalties on read.</strong> Avoids stale stored values and a class of billing bugs.</li>
-          <li><strong>Stayed inside WordPress.</strong> Trade-off: a heavier runtime than a standalone service, but zero disruption to the host.</li>
-        </ul>
-      </section>
-
-      <section class="case-section reveal">
-        <h3>05 — Result</h3>
-        <p>
-          Manual reconciliation disappeared: managers see one source of truth, penalties calculate
-          consistently, and tenants can self-serve their status. The project is now my reference point
-          for careful data modelling inside a constrained platform.
-        </p>
-      </section>
-
-      <section class="case-section reveal">
-        <h3>06 — What I'd change</h3>
-        <p>
-          Given a free hand, I'd build this as a small standalone service with proper migrations and
-          tests. The WordPress constraint taught me more about disciplined data access than a clean
-          rewrite would have.
-        </p>
-      </section>
-    </article>
-
     <div class="container case-next">
-      <p>Want the thinking behind the work?</p>
-      <a href="notes.html" class="btn btn-gradient">Read engineering notes →</a>
+      <p>Want the short version?</p>
+      <a href="index.html#projects" class="btn btn-outline">Back to selected projects <i class="ph ph-arrow-right"></i></a>
     </div>
-  </main>
-
-  <div id="footer-placeholder"></div>
-  <script src="components.js"></script>
-  <script src="scripts.js"></script>
-</body>
-</html>

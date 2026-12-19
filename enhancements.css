@@ -70,8 +70,12 @@
   text-align: center;
 }
 
-.project-visual--proptrack {
-  background: radial-gradient(circle at 50% 35%, rgba(56, 189, 248, 0.18), transparent 55%);
+.project-visual--shop {
+  background: radial-gradient(circle at 50% 35%, rgba(251, 191, 36, 0.16), transparent 55%);
+}
+
+.project-visual--shop i {
+  color: #fbbf24;
 }
 
 .project-visual--systems {
