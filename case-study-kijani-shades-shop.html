@@ -38,10 +38,12 @@
             <a href="https://github.com/ErickBuka/Kijani_Shades_Shop" class="btn btn-outline btn--sm" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> Repository</a>
           </div>
         </div>
-        <div class="case-visual project-visual--shop" role="img" aria-label="Kijani Shades Shop storefront">
-          <i class="ph ph-shopping-cart-simple"></i>
-          <span>WordPress + WooCommerce storefront</span>
-        </div>
+        <div class="shop-diagram" role="img" aria-label="Shop structure: child theme for presentation, WooCommerce for orders, and a catalog and pricing plugin">
+            <div class="shop-diagram-label">Storefront architecture</div>
+            <div class="shop-diagram-row"><span>01</span><strong>Child theme</strong><small>Presentation</small></div>
+            <div class="shop-diagram-row"><span>02</span><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
+            <div class="shop-diagram-row"><span>03</span><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
+          </div>
       </div>
 
       <div class="case-meta reveal">
@@ -51,7 +53,15 @@
         <div><span>Scope</span><strong>Theme, catalog structure, pricing logic, storefront setup</strong></div>
       </div>
 
-      <section class="case-section reveal">
+      <nav class="case-nav" aria-label="On this page">
+        <span>In this case study</span>
+        <a href="#challenge">Challenge</a>
+        <a href="#implementation">Implementation</a>
+        <a href="#decisions">Decisions</a>
+        <a href="#outcome">Outcome</a>
+      </nav>
+
+      <section class="case-section reveal" id="challenge">
         <h3>01 — The problem</h3>
         <p>
           Kijani Shades needed a dedicated storefront for product browsing and purchase flows. The main
@@ -70,7 +80,7 @@
         </ul>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="implementation">
         <h3>03 — What I built</h3>
         <p>
           I structured the shop as a focused WordPress codebase containing the child theme, a site-owned
@@ -86,17 +96,17 @@
           <div class="arch-flow-arrow">→</div>
           <div class="arch-flow-node"><strong>Catalog/pricing plugin</strong><span>Site-owned business rules</span></div>
         </div>
-        <pre class="code-block"><code>kijani-shades-shop/
-├── theme/ (child theme)      # storefront presentation
-├── plugin/                   # catalog / pricing behavior owned by the site
-└── project guidance          # setup and operating notes
-
-// Separation of concerns:
-// Theme = how the shop looks.
-// Plugin = business rules that should not disappear with a theme change.</code></pre>
+        <div class="case-evidence">
+          <h4>Where the work lives</h4>
+          <dl>
+            <div><dt><code>app/public/wp-content/themes/kijani-shop/theme.json</code></dt><dd>Defines the child theme's design tokens for templates and patterns.</dd></div>
+            <div><dt><code>app/public/wp-content/plugins/kijani-commerce/includes/class-pricing.php</code></dt><dd>Stores original USD prices and conversion metadata so repricing can use the base value.</dd></div>
+            <div><dt><code>app/public/wp-content/plugins/kijani-commerce/includes/class-catalog.php</code></dt><dd>Assigns categories to imported products using ordered matching rules.</dd></div>
+          </dl>
+        </div>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="decisions">
         <h3>04 — Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>WooCommerce instead of custom commerce.</strong> Cart, checkout and order management are solved problems; using WooCommerce kept the work focused on the business-specific parts.</li>
@@ -106,25 +116,19 @@
         </ul>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="outcome">
         <h3>05 — Result</h3>
-        <div class="case-results">
-          <div><strong>1</strong><span>focused storefront codebase</span></div>
-          <div><strong>2</strong><span>owned layers: theme + plugin</span></div>
-          <div><strong>0</strong><span>commerce logic mixed into the React app</span></div>
-        </div>
         <p>
-          The result is a clear separation: the main Kijani platform handles product discovery, configuration
-          and lead generation, while the shop owns WooCommerce storefront behavior. The codebase is structured
-          so presentation and pricing/catalog rules can change independently.
+          The theme and catalog/pricing plugin are maintained in the LocalWP project repository. The documented
+          deployment workflow uploads theme files only. Confirm the plugin release path before deploying
+          plugin changes. The live shop may still display a Coming Soon page.
         </p>
       </section>
-
       <section class="case-section reveal">
-        <h3>06 — What I'd improve next</h3>
+        <h3>06 — What I would improve next</h3>
         <p>
-          Next steps would be to complete public launch content, add automated smoke tests around cart/checkout
-          flows, and connect storefront analytics to the same measurement model used by the main platform.
+          I would complete launch content, add automated cart and checkout smoke tests, and confirm
+          a supported release path for the site-owned plugin before enabling plugin deployment.
         </p>
       </section>
     </article>

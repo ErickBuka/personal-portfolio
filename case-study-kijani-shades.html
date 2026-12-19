@@ -48,7 +48,15 @@
         <div><span>Scope</span><strong>Configurator, pricing, quoting, CMS, secure APIs, SEO, analytics, maintenance</strong></div>
       </div>
 
-      <section class="case-section reveal">
+      <nav class="case-nav" aria-label="On this page">
+        <span>In this case study</span>
+        <a href="#challenge">Challenge</a>
+        <a href="#implementation">Implementation</a>
+        <a href="#decisions">Decisions</a>
+        <a href="#outcome">Outcome</a>
+      </nav>
+
+      <section class="case-section reveal" id="challenge">
         <h3>01 — The problem</h3>
         <p>
           Kijani Shades sells configurable shade solutions. Pricing depended on material, size and structural
@@ -86,16 +94,16 @@
           </figure>
         </div>
         <p>
-          The visual change was the visible part of a bigger rewrite: shared pricing rules, server-rendered
+          The visual change was the visible part of a bigger rewrite: shared pricing rules, crawler-visible prerendered
           routes, managed data, automated releases, technical SEO and lead analytics now sit underneath it.
         </p>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="implementation">
         <h3>04 — What I built</h3>
         <p>
-          I built a modular React 19 and TypeScript frontend with a Tailwind design system, server rendering
-          and prerendered routes. A shared pricing engine powers both the interactive configurator and the
+          I built a modular React 19 and TypeScript frontend with a Tailwind design system. Public routes are
+          prerendered for crawlers. A shared pricing engine powers both the interactive configurator and the
           quotation workflow, so customers and the team calculate the same price from the same rules. An
           Express 5 API owns validation, authentication, CSRF protection, secure cookies and rate limiting,
           while Firebase/Firestore stores products, leads and CMS state.
@@ -111,38 +119,17 @@
           <div class="arch-flow-arrow">→</div>
           <div class="arch-flow-node"><strong>Release + measurement</strong><span>GitHub Actions · GA4 · GSC</span></div>
         </div>
-        <pre class="code-block"><code>// Shared pricing rules — the configurator and quote flow call the same function
-type QuoteInput = {
-  material: string;
-  widthM: number;
-  dropM: number;
-  options: string[];
-};
-
-export function calculateQuote(input: QuoteInput, catalog: Catalog): Quote {
-  const product = catalog.products[input.material];
-  const base = product.pricePerSqm * (input.widthM * input.dropM);
-  const addOns = input.options.reduce((sum, id) =&gt; sum + catalog.options[id].price, 0);
-  const total = roundCurrency(base + addOns);
-
-  return { ...input, lines: buildLines(product, input.options), total };
-}</code></pre>
-        <pre class="code-block"><code>// Protected lead route — validation and abuse controls stay at the boundary
-app.post(
-  '/api/quotes',
-  csrfProtect,
-  rateLimit({ windowMs: 60_000, max: 10 }),
-  validate(quoteSchema),
-  async (req, res) =&gt; {
-    const quote = calculateQuote(req.body, catalog);
-    await leads.create(quote);
-    await notify.team(quote); // retry + failover
-    res.status(201).json({ id: quote.id });
-  }
-);</code></pre>
+        <div class="case-evidence">
+          <h4>Where the work lives</h4>
+          <dl>
+            <div><dt><code>utils/priceFormatter.ts</code></dt><dd>Calculates configuration prices from dimensions and selected options.</dd></div>
+            <div><dt><code>src/server/routes/leadRoutes.ts</code></dt><dd>Handles lead and quote submissions with CSRF protection at the route boundary.</dd></div>
+            <div><dt><code>scripts/build-server.mjs</code></dt><dd>Bundles the Express server for the Passenger startup entry point.</dd></div>
+          </dl>
+        </div>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="decisions">
         <h3>05 — Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>One shared pricing engine.</strong> Duplicating rules across UI and admin would guarantee drift; a single TypeScript module keeps quotes consistent.</li>
@@ -153,7 +140,7 @@ app.post(
         </ul>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="outcome">
         <h3>06 — Result</h3>
         <div class="case-results">
           <div><strong>245</strong><span>passing automated tests</span></div>

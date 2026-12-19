@@ -44,11 +44,19 @@
       <div class="case-meta reveal">
         <div><span>Role</span><strong>Designer &amp; Developer</strong></div>
         <div><span>Type</span><strong>Personal portfolio website</strong></div>
-        <div><span>Stack</span><strong>React, TypeScript, Firebase, Vercel</strong></div>
+        <div><span>Stack</span><strong>React 19, TypeScript 7, Vite 8, Firebase, Vercel Functions</strong></div>
         <div><span>Focus</span><strong>Project presentation, clarity, responsive layout</strong></div>
       </div>
 
-      <section class="case-section reveal">
+      <nav class="case-nav" aria-label="On this page">
+        <span>In this case study</span>
+        <a href="#challenge">Challenge</a>
+        <a href="#implementation">Implementation</a>
+        <a href="#decisions">Decisions</a>
+        <a href="#outcome">Outcome</a>
+      </nav>
+
+      <section class="case-section reveal" id="challenge">
         <h3>01 - The problem</h3>
         <p>
           Architectural projects need imagery, context and a clear path for prospective clients to enquire.
@@ -67,7 +75,7 @@
         </ul>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="implementation">
         <h3>03 - What I built</h3>
         <p>
           I organized project records in TypeScript and built responsive React views for work,
@@ -84,9 +92,17 @@
           <div class="arch-flow-arrow">→</div>
           <div class="arch-flow-node"><strong>Resend</strong><span>Attempt notification</span></div>
         </div>
+        <div class="case-evidence">
+          <h4>Where the work lives</h4>
+          <dl>
+            <div><dt><code>src/data/architecturalProjects.ts</code></dt><dd>Holds typed architecture project records used by the work and detail views.</dd></div>
+            <div><dt><code>server/_lib/inquiries/contact-handler.js</code></dt><dd>Validates enquiries, applies idempotency and persists before attempting email notification.</dd></div>
+            <div><dt><code>api/inquiries.ts</code></dt><dd>Exposes the studio's server-authorized inquiry API.</dd></div>
+          </dl>
+        </div>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="decisions">
         <h3>04 - Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>Structured project records.</strong> Shared typed data keeps project detail views consistent as content grows.</li>
@@ -96,7 +112,7 @@
         </ul>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section reveal" id="outcome">
         <h3>05 - Outcome and evidence</h3>
         <p>
           The project combines visual storytelling with an enquiry system, a protected studio console

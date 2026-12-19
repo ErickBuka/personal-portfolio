@@ -358,8 +358,8 @@
             <div class="section-label">03 — projects</div>
             <h2 class="section-title">What I've <span>built</span></h2>
             <p class="section-subtitle">
-              A selection of production work and personal projects across web development,
-              backend systems, and computer science fundamentals.
+              Three projects that show how I approach product constraints, implementation details
+              and delivery across web platforms.
             </p>
           </div>
           <div class="header-actions">
@@ -372,97 +372,53 @@
         </div>
 
         <div class="projects-grid">
-          <div class="project-card project-card--featured reveal">
-            <div class="project-card-image">
-              <picture>
-                <img src="Asset/Kijani_Shades_React_homepage.png" alt="Current React build of the Kijani Shades platform" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="project-card-header">
-              <div class="project-icon"><i class="ph ph-globe"></i></div>
-              <div class="project-links">
-                <a href="https://kijanishades.co.ke" class="project-link" aria-label="Live Demo" target="_blank" rel="noopener"><i class="ph ph-globe"></i></a>
-                <a href="https://github.com/ErickBuka/kijaniShadesWeb" class="project-link" aria-label="View Code" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i></a>
-              </div>
-            </div>
+          <article class="project-card project-card--featured reveal">
+            <div class="project-card-image"><img src="Asset/Kijani_Shades_React_homepage.png" alt="Kijani Shades platform homepage" loading="lazy" decoding="async"></div>
             <div class="project-card-body">
-              <div class="project-featured-label">Main case study · Sole Developer &amp; Technical Owner</div>
-              <h3 class="project-title">Kijani Shades — Full-Stack Commerce Platform</h3>
-              <p class="project-desc">A production commerce platform for a custom shade solutions business: interactive configurator, shared pricing engine, quotation workflows, CMS, secure APIs and analytics. Built with <strong>React 19, TypeScript, Node.js, Express 5 and Firebase</strong>, with CI/CD, technical SEO and ongoing maintenance.</p>
-              <div class="project-tech">
-                <span class="tag">React 19 / TypeScript</span><span class="tag">Node.js / Express 5</span>
-                <span class="tag">Firebase / Firestore</span><span class="tag">CI/CD &amp; Security</span>
-              </div>
+              <div class="project-featured-label">01 / Commerce platform</div>
+              <h3 class="project-title">Kijani Shades</h3>
+              <p class="project-desc">A configurable shade platform connecting product discovery, pricing and quote enquiries with a managed content and administration workflow.</p>
+              <p class="project-focus"><span>Engineering focus</span>Shared pricing engine · Secure APIs</p>
+              <div class="project-tech"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Express</span><span class="tag">Firestore</span></div>
               <div class="project-actions">
-                <a href="case-study-kijani-shades.html" class="btn btn-outline btn--sm"><i class="ph ph-list-magnifying-glass"></i> Case study</a>
-                <a href="https://kijanishades.co.ke" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link"></i> Live Demo</a>
+                <a href="case-study-kijani-shades.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+                <a href="https://kijanishades.co.ke" class="btn btn-outline btn--sm" target="_blank" rel="noopener">Visit site</a>
               </div>
             </div>
-          </div>
-
-          <div class="project-card reveal">
-            <div class="project-card-image">
-              <div class="project-visual project-visual--shop" role="img" aria-label="Kijani Shades Shop WordPress storefront">
-                <i class="ph ph-shopping-cart-simple"></i>
-                <span>Kijani Shades Shop / WooCommerce</span>
-              </div>
-            </div>
-            <div class="project-card-header">
-              <div class="project-icon"><i class="ph ph-shopping-cart-simple"></i></div>
-              <div class="project-links">
-                <a href="https://shop.kijanishades.co.ke" class="project-link" aria-label="Live site" target="_blank" rel="noopener"><i class="ph ph-globe"></i></a>
-                <a href="https://github.com/ErickBuka/Kijani_Shades_Shop" class="project-link" aria-label="View Code" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i></a>
-              </div>
-            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card-image"><div class="shop-diagram" role="img" aria-label="Shop structure: child theme for presentation, WooCommerce for orders, and a catalog and pricing plugin">
+                <div class="shop-diagram-label">Storefront architecture</div>
+                <div class="shop-diagram-row"><span>01</span><strong>Child theme</strong><small>Presentation</small></div>
+                <div class="shop-diagram-row"><span>02</span><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
+                <div class="shop-diagram-row"><span>03</span><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
+              </div></div>
             <div class="project-card-body">
-              <h3 class="project-title">Kijani Shades Shop — WordPress Storefront</h3>
-              <p class="project-desc">
-                A WooCommerce storefront with a custom block child theme and a site-owned catalog/pricing
-                plugin. The plugin converts imported USD prices to KES from stored base values,
-                allowing rate changes without compounding conversions.
-              </p>
-              <div class="project-tech">
-                <span class="tag">WordPress</span><span class="tag">WooCommerce</span>
-                <span class="tag">PHP</span><span class="tag">Custom Theme</span>
-              </div>
+              <div class="project-featured-label">02 / WooCommerce storefront</div>
+              <h3 class="project-title">Kijani Shades Shop</h3>
+              <p class="project-desc">A separate storefront using a custom block child theme and a site-owned plugin for imported catalog data and KES pricing.</p>
+              <p class="project-focus"><span>Engineering focus</span>Catalog mapping · Idempotent currency conversion</p>
+              <div class="project-tech"><span class="tag">WordPress</span><span class="tag">WooCommerce</span><span class="tag">PHP</span></div>
               <div class="project-actions">
-                <a href="case-study-kijani-shades-shop.html" class="btn btn-outline btn--sm"><i class="ph ph-list-magnifying-glass"></i> Case study</a>
-                <a href="https://github.com/ErickBuka/Kijani_Shades_Shop" class="btn btn-outline btn--sm" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> Repository</a>
+                <a href="case-study-kijani-shades-shop.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+                <a href="https://shop.kijanishades.co.ke" class="btn btn-outline btn--sm" target="_blank" rel="noopener">Visit site</a>
               </div>
             </div>
-          </div>
-
-          <div class="project-card reveal">
-            <div class="project-card-image">
-              <picture>
-                <img src="Asset/Architectural_Portfolio_homepage.png" alt="Architectural portfolio website homepage" loading="lazy" decoding="async">
-              </picture>
-            </div>
-            <div class="project-card-header">
-              <div class="project-icon"><i class="ph ph-buildings"></i></div>
-              <div class="project-links">
-                <a href="https://architectural-portfolio-erick-obuka.vercel.app/" class="project-link" aria-label="Live Demo" target="_blank" rel="noopener"><i class="ph ph-globe"></i></a>
-                <a href="https://github.com/ErickBuka/architectural-portfolio" class="project-link" aria-label="View Code" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i></a>
-              </div>
-            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-card-image"><img src="Asset/Architectural_Portfolio_homepage.png" alt="Architectural portfolio homepage" loading="lazy" decoding="async"></div>
             <div class="project-card-body">
+              <div class="project-featured-label">03 / Portfolio &amp; enquiries</div>
               <h3 class="project-title">Architectural Portfolio</h3>
-              <p class="project-desc">
-                A React and TypeScript portfolio with project dossiers and a commission enquiry flow.
-                Vercel functions validate and store enquiries, while a protected studio console lets
-                authorized users review them. The project connects visual design with full-stack implementation.
-              </p>
-              <div class="project-tech">
-                <span class="tag">React / TypeScript</span><span class="tag">Firebase</span>
-                <span class="tag">Serverless APIs</span><span class="tag">Vercel</span>
-              </div>
+              <p class="project-desc">A project-led portfolio with responsive dossiers, a validated commission enquiry flow and a protected studio console.</p>
+              <p class="project-focus"><span>Engineering focus</span>Serverless APIs · Authorized inquiry access</p>
+              <div class="project-tech"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Firebase</span><span class="tag">Vercel</span></div>
               <div class="project-actions">
-                <a href="case-study-architectural-portfolio.html" class="btn btn-outline btn--sm"><i class="ph ph-list-magnifying-glass"></i> Case study</a>
-                <a href="https://architectural-portfolio-erick-obuka.vercel.app/" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link"></i> Live Demo</a>
+                <a href="case-study-architectural-portfolio.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+                <a href="https://architectural-portfolio-erick-obuka.vercel.app/" class="btn btn-outline btn--sm" target="_blank" rel="noopener">Visit site</a>
               </div>
             </div>
-          </div>
-
+          </article>
         </div>
       </div>
     </section>

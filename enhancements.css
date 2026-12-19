@@ -579,3 +579,320 @@
     padding: 24px;
   }
 }
+
+/* Selected work and case studies */
+#projects .projects-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(18px, 2.5vw, 32px);
+}
+
+#projects .project-card,
+.case-index-card {
+  min-width: 0;
+  border-radius: var(--radius-md);
+  box-shadow: none;
+}
+
+#projects .project-card:hover,
+.case-index-card:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--clr-pri);
+}
+
+#projects .project-card-image {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: var(--clr-bg-2);
+}
+
+#projects .project-card-image img,
+#projects .project-card:hover .project-card-image img {
+  display: block;
+  object-fit: cover;
+  object-position: top center;
+  opacity: 1;
+  transform: none;
+}
+
+#projects .project-card--featured,
+.case-index-card--featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  grid-column: 1 / -1;
+}
+
+#projects .project-card--featured .project-card-image,
+.case-index-card--featured .case-index-media {
+  height: 100%;
+  min-height: 300px;
+  aspect-ratio: auto;
+  border-bottom: 0;
+  border-right: 1px solid var(--clr-border);
+}
+
+#projects .project-card--featured .project-card-image img {
+  object-fit: contain;
+  object-position: center;
+}
+
+#projects .project-card-body,
+.case-index-body {
+  padding: clamp(22px, 3vw, 36px);
+  gap: 14px;
+}
+
+#projects .project-title,
+.case-index-body h2 {
+  margin: 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+  line-height: 1.15;
+}
+
+#projects .project-desc,
+.case-index-body p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+#projects .project-featured-label,
+.case-index-body .case-index {
+  margin: 0;
+  color: var(--clr-pri);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-focus,
+#projects .project-focus,
+.case-index-body .project-focus {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0;
+  padding: 12px 0;
+  border-top: 1px solid var(--clr-border);
+  border-bottom: 1px solid var(--clr-border);
+  color: var(--clr-txt-2);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.project-focus span {
+  color: var(--clr-txt-3);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+#projects .project-actions,
+.case-index-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.case-index-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.case-index-card--featured .case-index-media img {
+  object-fit: contain;
+  object-position: center;
+}
+
+/* A diagram for the shop's code ownership, without a fabricated storefront image. */
+.shop-diagram {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 100%;
+  padding: clamp(16px, 3vw, 36px);
+  background-color: var(--clr-bg-2);
+  background-image: linear-gradient(var(--clr-border) 1px, transparent 1px),
+                    linear-gradient(90deg, var(--clr-border) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.shop-diagram-label,
+.shop-diagram-row span,
+.shop-diagram-row small {
+  font-family: 'Fira Code', monospace;
+  font-size: 0.72rem;
+}
+
+.shop-diagram-label {
+  margin-bottom: 4px;
+  color: var(--clr-pri);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.shop-diagram-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-sm);
+  background: var(--clr-bg-card);
+  color: var(--clr-txt-1);
+}
+
+.shop-diagram-row span,
+.shop-diagram-row small {
+  color: var(--clr-txt-3);
+}
+
+.shop-diagram-row strong {
+  font-size: 0.95rem;
+}
+
+.shop-diagram-row small {
+  margin-left: auto;
+  text-align: right;
+}
+
+.case-head > .shop-diagram {
+  min-height: 250px;
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+}
+
+.case-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin: 0 0 42px;
+  padding: 14px 0;
+  border-top: 1px solid var(--clr-border);
+  border-bottom: 1px solid var(--clr-border);
+}
+
+.case-nav span {
+  color: var(--clr-txt-3);
+  font-family: 'Fira Code', monospace;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+}
+
+.case-nav a {
+  padding: 6px 0;
+  color: var(--clr-txt-2);
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.case-nav a:hover,
+.case-nav a:focus-visible {
+  color: var(--clr-pri);
+}
+
+.case-section {
+  max-width: 88ch;
+  padding: 0 0 32px;
+  margin-bottom: 32px;
+  border-left: 0;
+  border-bottom: 1px solid var(--clr-border);
+  scroll-margin-top: 110px;
+}
+
+.case-section h3 {
+  margin-bottom: 16px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.2;
+}
+
+.case-evidence {
+  margin-top: 24px;
+  padding: clamp(16px, 2.5vw, 26px);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  background: var(--clr-bg-card);
+}
+
+.case-evidence h4 {
+  margin: 0 0 14px;
+  color: var(--clr-txt-1);
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.1rem;
+}
+
+.case-evidence dl {
+  margin: 0;
+}
+
+.case-evidence dl > div {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 12px 20px;
+  padding: 12px 0;
+  border-top: 1px solid var(--clr-border);
+}
+
+.case-evidence dt,
+.case-evidence dd {
+  min-width: 0;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.case-evidence dd {
+  color: var(--clr-txt-2);
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 760px) {
+  #projects .projects-grid,
+  .case-index-grid,
+  #projects .project-card--featured,
+  .case-index-card--featured {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #projects .project-card--featured .project-card-image,
+  .case-index-card--featured .case-index-media {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+    border-right: 0;
+    border-bottom: 1px solid var(--clr-border);
+  }
+
+  .case-evidence dl > div {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+}
+
+@media (max-width: 400px) {
+  .shop-diagram-row {
+    flex-wrap: wrap;
+    gap: 4px 8px;
+  }
+
+  .shop-diagram-row small {
+    margin-left: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #projects .project-card,
+  .case-index-card {
+    transition: none;
+  }
+}
