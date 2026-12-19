@@ -4,7 +4,7 @@
 
 # Eric Obuka — Portfolio
 
-**Full-Stack Software Engineer · End-to-End Product Ownership**
+**Full-Stack Software Engineer · Architecture and Technical Operations Background**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-live-4AFAB9?style=for-the-badge&logo=github)](https://erickbuka.github.io/personal-portfolio/)
 [![Static Site](https://img.shields.io/badge/HTML-CSS-JS-4777FF?style=for-the-badge)](https://github.com/ErickBuka/personal-portfolio)
@@ -42,7 +42,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
       <p><strong>Role:</strong> Sole Developer &amp; Technical Owner</p>
       <p>Production commerce platform for a custom shade solutions business: interactive configurator, shared pricing engine, quotation workflows, CMS, secure APIs and analytics.</p>
       <ul>
-        <li>React 19 + TypeScript frontend with server rendering</li>
+        <li>React 19 + TypeScript frontend with crawler prerendering</li>
         <li>Node.js / Express 5 APIs with validation, CSRF and rate limiting</li>
         <li>Firebase / Firestore persistence and CMS state</li>
         <li>GitHub Actions CI/CD with rollback</li>
@@ -82,8 +82,8 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
       <img src="Asset/Architectural_Portfolio_homepage.png" alt="Architectural portfolio website homepage" width="100%">
     </td>
     <td width="48%" valign="top">
-      <p>A personal architectural portfolio website presenting design work and project visuals in a clean, web-native format.</p>
-      <p><strong>Stack:</strong> TypeScript, responsive UI, Vercel</p>
+      <p>A React and TypeScript architecture portfolio with project dossiers, commission enquiries and a protected studio console.</p>
+      <p><strong>Stack:</strong> React, TypeScript, Firebase, Vercel Functions</p>
       <p>
         <a href="case-study-architectural-portfolio.html"><strong>Read the case study →</strong></a><br>
         <a href="https://architectural-portfolio-erick-obuka.vercel.app/"><strong>Live demo →</strong></a> · <a href="https://github.com/ErickBuka/architectural-portfolio"><strong>Repo →</strong></a>
@@ -92,26 +92,6 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
   </tr>
 </table>
 
-### 4) Developer Portfolio (This Site)
-
-<table>
-  <tr>
-    <td width="52%" valign="top">
-      <img src="og-image.png" alt="Developer portfolio preview" width="100%">
-    </td>
-    <td width="48%" valign="top">
-      <p>This portfolio itself — a fast static site built with plain HTML, CSS and vanilla JavaScript. Shared components, per-project case studies, and GitHub Pages deployment.</p>
-      <p><strong>Stack:</strong> HTML, CSS, vanilla JS, GitHub Pages</p>
-      <p>
-        <a href="case-study-portfolio.html"><strong>Read the case study →</strong></a><br>
-        <a href="https://erickbuka.github.io/personal-portfolio/"><strong>Live site →</strong></a> · <a href="https://github.com/ErickBuka/personal-portfolio"><strong>Repo →</strong></a>
-      </p>
-    </td>
-  </tr>
-</table>
-
----
-
 ## 🧭 Portfolio map
 
 | Page | What it shows |
@@ -119,7 +99,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
 | [Homepage](index.html) | Hero, about, skills, projects and contact |
 | [Case studies](case-studies.html) | Case study landing page (one page per selected project) |
 | [Engineering notes](notes.html) | React performance, pricing design and C systems notes |
-| [Résumé PDF](Asset/Eric_Obuka_Resume.pdf) | One-page downloadable résumé |
+| [Résumé PDF](Asset/Eric_Obuka_Resume.pdf) | Downloadable résumé |
 | [404 page](404.html) | Styled fallback page |
 
 Live deployment: [erickbuka.github.io/personal-portfolio](https://erickbuka.github.io/personal-portfolio/)

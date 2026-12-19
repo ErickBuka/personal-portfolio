@@ -102,7 +102,7 @@
           <li><strong>WooCommerce instead of custom commerce.</strong> Cart, checkout and order management are solved problems; using WooCommerce kept the work focused on the business-specific parts.</li>
           <li><strong>Separate subdomain.</strong> The storefront can evolve independently from the main React platform, reducing deployment and product-scope risk.</li>
           <li><strong>Custom child theme.</strong> A child theme gives brand control while staying compatible with WordPress/WooCommerce updates.</li>
-          <li><strong>Site-owned plugin for pricing/catalog rules.</strong> Putting business logic in a plugin avoids locking critical behavior to theme templates.</li>
+          <li><strong>Site-owned plugin for pricing/catalog rules.</strong> The pricing class stores USD base prices and the conversion rate, so repricing can calculate from the original base. Catalog helpers handle category assignment for imports.</li>
         </ul>
       </section>
 

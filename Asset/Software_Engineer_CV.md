@@ -6,7 +6,7 @@
 
 # **PROFESSIONAL SUMMARY**
 
-Full-stack software engineer with end-to-end product ownership. I design, build, secure, deploy and maintain production web platforms — from React 19 and TypeScript interfaces through Node.js/Express APIs, Firebase data, automated quality gates, technical SEO and analytics. I take responsibility for the system in production, not just the code handoff.
+Full-stack software engineer with a background in architecture and technical operations. I apply experience with briefs, constraints and quality reviews to React and TypeScript interfaces, Node.js APIs and data workflows. My work includes secure enquiry systems, automated checks and deployment support.
 
 # **CORE TECHNICAL COMPETENCIES**
 
@@ -15,7 +15,7 @@ Full-stack software engineer with end-to-end product ownership. I design, build,
 * Backend: Node.js, Express 5, REST APIs, validation, authentication
 * Data: Firebase, Firestore, persistent data stores, CMS content models
 * Security: CSRF protection, secure cookies, rate limiting, security testing
-* Architecture: Modular backend, shared pricing engine, server rendering, prerendering
+* Architecture: Modular backend, shared pricing engine, crawler prerendering
 
 ## **Engineering Practices**
 * CI/CD with GitHub Actions, automated tests, linting and type checking

@@ -44,82 +44,80 @@
       <div class="case-meta reveal">
         <div><span>Role</span><strong>Designer &amp; Developer</strong></div>
         <div><span>Type</span><strong>Personal portfolio website</strong></div>
-        <div><span>Stack</span><strong>TypeScript, responsive UI, Vercel</strong></div>
+        <div><span>Stack</span><strong>React, TypeScript, Firebase, Vercel</strong></div>
         <div><span>Focus</span><strong>Project presentation, clarity, responsive layout</strong></div>
       </div>
 
       <section class="case-section reveal">
-        <h3>01 — The problem</h3>
+        <h3>01 - The problem</h3>
         <p>
-          Architectural work is visual, but static files and image dumps make it hard for people to scan.
-          The portfolio needed a web format that presents projects with context, keeps visuals prominent,
-          and works well on both desktop and mobile.
+          Architectural projects need imagery, context and a clear path for prospective clients to enquire.
+          The site also needs a way for the studio to review enquiries without exposing client information
+          through the public browser.
         </p>
       </section>
 
       <section class="case-section reveal">
-        <h3>02 — Constraints</h3>
+        <h3>02 - Constraints</h3>
         <ul>
-          <li>Project visuals must remain the primary focus — UI should support, not compete.</li>
-          <li>Navigation needs to be simple so reviewers can move through work quickly.</li>
-          <li>The site should be easy to deploy and update as new projects are added.</li>
-          <li>Layout must stay responsive for different screen sizes.</li>
+          <li>Keep project photography and drawings central to the browsing experience.</li>
+          <li>Support responsive project pages and shareable routes.</li>
+          <li>Validate enquiries on the server and restrict access to studio records.</li>
+          <li>Handle notification failures without losing the stored enquiry.</li>
         </ul>
       </section>
 
       <section class="case-section reveal">
-        <h3>03 — What I built</h3>
+        <h3>03 - What I built</h3>
         <p>
-          I built a TypeScript web portfolio that organizes architectural work into a browsable site.
-          The layout prioritizes imagery and project identity while keeping text concise and readable.
-          The project is deployed on Vercel for straightforward previews and updates.
+          I organized project records in TypeScript and built responsive React views for work,
+          project details and contact. Vercel functions validate and persist enquiries in Firestore
+          before attempting email notification through Resend. The studio console uses Firebase
+          sign-in and requests records through a server-authorized API.
         </p>
-        <div class="arch-flow" aria-label="Portfolio structure diagram">
-          <div class="arch-flow-node"><strong>Visitor</strong><span>Browse projects &amp; visuals</span></div>
+        <div class="arch-flow" aria-label="Enquiry request flow">
+          <div class="arch-flow-node"><strong>Contact form</strong><span>Submit enquiry</span></div>
           <div class="arch-flow-arrow">→</div>
-          <div class="arch-flow-node"><strong>Portfolio UI</strong><span>TypeScript · responsive layout</span></div>
+          <div class="arch-flow-node"><strong>Vercel function</strong><span>Validate and rate-limit</span></div>
           <div class="arch-flow-arrow">→</div>
-          <div class="arch-flow-node"><strong>Project content</strong><span>Images · descriptions · structure</span></div>
+          <div class="arch-flow-node"><strong>Firestore</strong><span>Persist with idempotency</span></div>
           <div class="arch-flow-arrow">→</div>
-          <div class="arch-flow-node"><strong>Vercel</strong><span>Deployment &amp; previews</span></div>
+          <div class="arch-flow-node"><strong>Resend</strong><span>Attempt notification</span></div>
         </div>
       </section>
 
       <section class="case-section reveal">
-        <h3>04 — Decisions &amp; trade-offs</h3>
+        <h3>04 - Decisions &amp; trade-offs</h3>
         <ul>
-          <li><strong>Web-native over PDF-only.</strong> A website makes projects easier to share, navigate and update than a static document.</li>
-          <li><strong>Visual-first layout.</strong> Architecture portfolios rely on imagery, so the interface stays quiet and lets the work lead.</li>
-          <li><strong>TypeScript for maintainability.</strong> Typed structure keeps the codebase safer as content and sections grow.</li>
-          <li><strong>Vercel deployment.</strong> Simple hosting and previews make iteration fast.</li>
+          <li><strong>Structured project records.</strong> Shared typed data keeps project detail views consistent as content grows.</li>
+          <li><strong>Server-only data access.</strong> Firestore rules deny direct client access. The inquiry API verifies the Firebase token and administrator allowlist.</li>
+          <li><strong>Persist before notification.</strong> An email failure remains visible in the console. Idempotency protects against duplicate submissions on retry.</li>
+          <li><strong>Separate deployment environments.</strong> Vercel previews support review. Firebase and mail credentials must be configured separately for each environment.</li>
         </ul>
       </section>
 
       <section class="case-section reveal">
-        <h3>05 — Result</h3>
-        <div class="case-results">
-          <div><strong>1</strong><span>web-native portfolio</span></div>
-          <div><strong>Live</strong><span>public demo on Vercel</span></div>
-          <div><strong>Responsive</strong><span>desktop and mobile layout</span></div>
-        </div>
+        <h3>05 - Outcome and evidence</h3>
         <p>
-          The portfolio gives architectural work a clear online home. It complements the software-focused
-          projects by showing visual design judgment and the ability to present complex work simply.
+          The project combines visual storytelling with an enquiry system, a protected studio console
+          and a retention endpoint. The repository includes tests for validation, authorization,
+          rate limiting and notification behavior. Live credentials and scheduled retention require
+          verification in the hosting accounts.
         </p>
       </section>
 
       <section class="case-section reveal">
-        <h3>06 — What I'd improve next</h3>
+        <h3>06 - What I would improve next</h3>
         <p>
-          I would add richer per-project narratives (brief, constraints, drawings/renders, outcome) and
-          structured metadata so each project can be shared as a standalone case page.
+          I would continue testing keyboard access and image performance on slower mobile connections,
+          and verify the enquiry flow and retention schedule in each hosted environment.
         </p>
       </section>
     </article>
 
     <div class="container case-next">
-      <p>Next case study</p>
-      <a href="case-study-portfolio.html" class="btn btn-outline">Developer Portfolio <i class="ph ph-arrow-right"></i></a>
+      <p>Explore more work</p>
+      <a href="case-studies.html" class="btn btn-outline">All case studies <i class="ph ph-arrow-right"></i></a>
     </div>
   </main>
 
