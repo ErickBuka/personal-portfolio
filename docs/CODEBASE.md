@@ -102,6 +102,7 @@ home links anchor-based on the homepage.
 - Keep headings, project details and contact content visible if JavaScript or optional external services fail. Animation may enhance content but must not gate it.
 - Every page using Phosphor icons must load the pinned regular stylesheet: `https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css`. Shared injected markup still needs the page stylesheet. Never override `.ph` font-family; verify CSS/font requests and at least one visible icon.
 - Decorative icons use `aria-hidden="true"`. Icon-only links and controls need accessible names independent of the icon font.
+- For project stack logos, follow the README Shields.io badge pattern. Keep badges to the project's defining technologies and give each image a descriptive `alt`; its name must remain available if the remote badge service fails.
 
 ## 5. Content sources of truth
 

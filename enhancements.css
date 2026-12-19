@@ -915,3 +915,27 @@
     transition: none;
   }
 }
+
+
+/* Shields.io stack marks used on project cards and case-study metadata. */
+.project-tech,
+.case-index-tags,
+.stack-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+}
+
+.project-tech img,
+.case-index-tags img,
+.stack-badges img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: 20px;
+}
+
+.case-meta .stack-badges {
+  margin-top: 2px;
+}

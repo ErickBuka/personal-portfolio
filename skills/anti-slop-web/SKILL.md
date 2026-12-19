@@ -14,6 +14,7 @@ Read the repository `AGENTS.md`, `docs/WORKING.md`, and (for architecture or cas
 - Keep core content visible without JavaScript, optional APIs or animation observers. Progressive effects may enhance content but cannot gate it.
 - Describe each project through a concrete user workflow, technical decision or constraint. Remove generic filler, repeated template labels, arbitrary badge grids and stack-only prose.
 - Use metrics only when supported by project evidence. Omit vanity counts; date and source changing metrics that matter.
+- For recognizable stack logos in project cards and case studies, reuse the README Shields.io badge treatment. Keep the selection concise, encode badge URL segments, and give every image descriptive alt text so names remain available if the remote service fails.
 - Keep diagrams faithful: numbers imply order, labels imply ownership, and images must represent the actual system.
 - Avoid decorative particles and hover motion without a clear usability or information purpose. Respect reduced motion.
 - Check keyboard names/focus, one H1, relative GitHub Pages paths, image references and 360–430px layout.
