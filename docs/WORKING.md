@@ -1,5 +1,8 @@
 # WORKING.md - compact operating card
 
+For the four-project workspace map and developer onboarding, see
+[DEVELOPER_HANDOFF.md](DEVELOPER_HANDOFF.md).
+
 Read this file and the specific file(s) you are changing. Open `docs/CODEBASE.md`
 only when you need the full map or a change recipe.
 

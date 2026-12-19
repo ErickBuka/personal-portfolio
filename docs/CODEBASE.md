@@ -1,5 +1,7 @@
 # CODEBASE.md - Portfolio Codebase Guide
 
+For the workspace-wide developer guide, see [DEVELOPER_HANDOFF.md](DEVELOPER_HANDOFF.md).
+
 Status: living guide for vibe coding in this repo.
 Purpose: give an agent the right mental model before editing. This is a small static
 site, not an app framework project.
