@@ -67,9 +67,10 @@ function initNavigation() {
 function initHeroEffects() {
   const hero = document.getElementById('hero');
   const typewriterEl = document.getElementById('typewriter');
-  if (!hero || utils.reducedMotion()) return;
+  if (!hero || !typewriterEl || utils.reducedMotion()) return;
 
   if (typewriterEl) {
+    typewriterEl.textContent = '';
     const phrases = [
       'Full-Stack Engineer', 'Product Owner', 'React & TypeScript',
       'Secure APIs', 'CI/CD & Performance'
@@ -89,35 +90,6 @@ function initHeroEffects() {
     type();
   }
 
-  for (let i = 0; i < 15; i++) {
-    const p = document.createElement('div');
-    p.className = 'particle';
-    const size = Math.random() * 4 + 2;
-    p.style.cssText = `width:${size}px; height:${size}px; left:${Math.random()*100}%; bottom:${Math.random()*60}%;
-      background:var(--clr-pri); opacity:${Math.random()*0.3 + 0.1};
-      animation: float ${Math.random()*6+6}s infinite linear; animation-delay:${Math.random()*5}s;`;
-    hero.appendChild(p);
-  }
-}
-
-// ── LIVE GITHUB STATS (with offline fallback) ─────────────────────────────
-function initGithubStats() {
-  const reposEl = document.getElementById('stat-repos');
-  const followersEl = document.getElementById('stat-followers');
-  if (!reposEl && !followersEl) return;
-
-  // Real values from the account at build time; replaced by the API when available.
-  const fallback = { repos: 16, followers: 8 };
-  reposEl.textContent = String(fallback.repos);
-  followersEl.textContent = String(fallback.followers);
-
-  fetch('https://api.github.com/users/ErickBuka')
-    .then(r => { if (!r.ok) throw new Error('GitHub unavailable'); return r.json(); })
-    .then(data => {
-      if (Number.isFinite(data.public_repos)) reposEl.textContent = String(data.public_repos);
-      if (Number.isFinite(data.followers)) followersEl.textContent = String(data.followers);
-    })
-    .catch(() => { /* fallback values stay visible */ });
 }
 
 // ── FORMS ─────────────────────────────────────────────────────────────────
@@ -164,33 +136,9 @@ function initTheme() {
 
 // ── INTERACTIVE ELEMENTS ──────────────────────────────────────────────────
 function initInteractions() {
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.15 });
-  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-  if (!utils.reducedMotion()) {
-    document.querySelectorAll('.skill-card, .project-card').forEach(card => {
-      card.addEventListener('mousemove', (e) => {
-        const r = card.getBoundingClientRect();
-        card.style.setProperty('--tilt-x', `${-(e.clientY - r.top - r.height/2) / (r.height/2) * 6}deg`);
-        card.style.setProperty('--tilt-y', `${(e.clientX - r.left - r.width/2) / (r.width/2) * 6}deg`);
-      });
-      card.addEventListener('mouseleave', () => {
-        card.style.setProperty('--tilt-x', '0deg');
-        card.style.setProperty('--tilt-y', '0deg');
-      });
-    });
-  }
-
   const bttBtn = document.createElement('button');
   bttBtn.id = 'back-to-top';
-  bttBtn.innerHTML = '<i class="ph ph-arrow-up"></i>';
+  bttBtn.innerHTML = '<i class="ph ph-arrow-up" aria-hidden="true"></i>';
   bttBtn.setAttribute('aria-label', 'Back to top');
   document.body.appendChild(bttBtn);
 
@@ -203,7 +151,6 @@ document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initNavigation();
   initHeroEffects();
-  initGithubStats();
   initForms();
   initInteractions();
 });

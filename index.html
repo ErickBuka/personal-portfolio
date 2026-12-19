@@ -19,29 +19,8 @@
   <meta name="twitter:title" content="Eric Obuka | Full-Stack Software Engineer">
   <meta name="twitter:description" content="Production web platforms, secure APIs, automated releases and measurable engineering quality.">
   <meta name="twitter:image" content="https://erickbuka.github.io/personal-portfolio/og-image.png">
-
-  <!-- Phosphor Icons - Using local/inline approach for better performance -->
-  <style>
-    @font-face {
-      font-family: 'Phosphor';
-      src: url('data:application/font-woff2;charset=utf-8;base64,d09GMgABAAAAAByMABEAAAAAIzQAAAx0AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP7/AAAA//4AAAAAAAAAAAAAAAA7NAAAALAkAABEAABESABEgQwAgCEBEAAkAAAtEQQA0QAA') format('woff2');
-      font-weight: normal;
-      font-style: normal;
-    }
-
-    .ph { 
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-family: system-ui, -apple-system, sans-serif;
-      font-weight: 600;
-      font-size: 1em;
-      width: 1em;
-      height: 1em;
-      color: currentColor;
-    }
-  </style>
   
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="enhancements.css">
   
@@ -76,7 +55,7 @@
     <section id="hero">
       <div class="hero-bg hero-bg--software"></div>
       <div class="hero-inner container">
-        <div class="hero-content reveal">
+        <div class="hero-content">
           <div class="hero-status">
             <span class="hero-status-dot"></span>
             Software Engineering · End-to-End Ownership
@@ -87,7 +66,7 @@
           <h1 class="hero-name">Full-Stack <span>Engineer</span></h1>
           
           <div class="hero-role">
-            <span id="typewriter"></span><span class="cursor"></span>
+            <span id="typewriter">Full-Stack Software Engineer</span><span class="cursor"></span>
           </div>
           
           <p class="hero-desc">
@@ -98,23 +77,23 @@
           
           <div class="hero-actions">
             <a href="#projects" class="btn btn-glass">
-              <i class="ph ph-briefcase"></i> View My Work
+              <i class="ph ph-briefcase" aria-hidden="true"></i> View My Work
             </a>
             <a href="#contact" class="btn btn-gradient">
-              <i class="ph ph-envelope-simple"></i> Get In Touch
+              <i class="ph ph-envelope-simple" aria-hidden="true"></i> Get In Touch
             </a>
             <a href="Asset/Eric_Obuka_Resume.pdf" class="btn btn-outline resume-btn" target="_blank" rel="noopener">
-              <i class="ph ph-file-text"></i> Résumé (PDF)
+              <i class="ph ph-file-text" aria-hidden="true"></i> Résumé (PDF)
             </a>
           </div>
           
           <div class="hero-socials">
-            <a href="https://github.com/ErickBuka" class="social-link" aria-label="GitHub"><i class="ph ph-github-logo"></i></a>
-            <a href="https://linkedin.com/in/erickoobuka" class="social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="https://github.com/ErickBuka" class="social-link" aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a>
+            <a href="https://linkedin.com/in/erickoobuka" class="social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo" aria-hidden="true"></i></a>
           </div>
         </div>
 
-        <div class="hero-card reveal" id="hero-card">
+        <div class="hero-card" id="hero-card">
           <div class="hero-avatar-wrap">
             <picture>
               <img src="eric_avatar.png" alt="Eric Obuka, Full-Stack Software Engineer" class="hero-avatar" loading="eager" decoding="async">
@@ -124,28 +103,8 @@
           
           <div class="hero-card-name">Eric Obuka</div>
           <div class="hero-card-sub">Full-Stack Software Engineer · Technical Owner</div>
-          
-          <div class="hero-stats">
-            <div class="stat-box">
-              <div class="stat-num" id="stat-repos">16</div>
-              <div class="stat-lbl">Repositories</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-num" id="stat-followers">8</div>
-              <div class="stat-lbl">Followers</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-num">3</div>
-              <div class="stat-lbl">Selected Projects</div>
-            </div>
-            <div class="stat-box">
-              <div class="stat-num">8+</div>
-              <div class="stat-lbl">Core Technologies</div>
-            </div>
-          </div>
-          
           <div class="hero-location">
-            <i class="ph ph-map-pin"></i> Nairobi, Kenya
+            <i class="ph ph-map-pin" aria-hidden="true"></i> Nairobi, Kenya
           </div>
         </div>
       </div>
@@ -154,11 +113,11 @@
     <!-- About Section -->
     <section id="about">
       <div class="container">
-        <div class="section-label reveal">01 — about</div>
-        <h2 class="section-title reveal">Building for <span>the web</span></h2>
+        <div class="section-label">01 — about</div>
+        <h2 class="section-title">Building for <span>the web</span></h2>
 
         <div class="about-grid">
-          <div class="about-text reveal">
+          <div class="about-text">
             <p>
               My path into software engineering builds on architecture and technical operations work.
               I approach a web product by understanding its users, constraints and quality requirements,
@@ -184,28 +143,28 @@
 
             <div class="about-highlights">
               <div class="highlight-item">
-                <div class="highlight-icon-wrap"><i class="ph ph-code"></i></div>
+                <div class="highlight-icon-wrap"><i class="ph ph-code" aria-hidden="true"></i></div>
                 <div class="highlight-txt">
                   <strong>Full-Stack Web Development</strong>
                   Production platforms, REST APIs, and responsive UIs
                 </div>
               </div>
               <div class="highlight-item">
-                <div class="highlight-icon-wrap"><i class="ph ph-graph"></i></div>
+                <div class="highlight-icon-wrap"><i class="ph ph-graph" aria-hidden="true"></i></div>
                 <div class="highlight-txt">
                   <strong>Performance Focused</strong>
                   Asset optimization, code splitting and performance budgets
                 </div>
               </div>
               <div class="highlight-item">
-                <div class="highlight-icon-wrap"><i class="ph ph-map-trifold"></i></div>
+                <div class="highlight-icon-wrap"><i class="ph ph-map-trifold" aria-hidden="true"></i></div>
                 <div class="highlight-txt">
                   <strong>Nairobi, Kenya</strong>
                   Open to remote and hybrid roles
                 </div>
               </div>
               <div class="highlight-item">
-                <div class="highlight-icon-wrap"><i class="ph ph-terminal"></i></div>
+                <div class="highlight-icon-wrap"><i class="ph ph-terminal" aria-hidden="true"></i></div>
                 <div class="highlight-txt">
                   <strong>Systems Foundation</strong>
                   C, Linux, and low-level computer science fundamentals
@@ -214,7 +173,7 @@
             </div>
           </div>
 
-          <div class="timeline reveal">
+          <div class="timeline">
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-period">2024 – Present</div>
@@ -271,7 +230,7 @@
     <!-- Skills Section -->
     <section id="skills">
       <div class="container">
-        <div class="skills-header reveal">
+        <div class="skills-header">
           <div class="section-label">02 — skills</div>
           <h2 class="section-title">Tech <span>stack</span></h2>
           <p class="section-subtitle">
@@ -280,80 +239,20 @@
           </p>
         </div>
 
-        <div class="skills-grid">
-          <div class="skill-card reveal">
-            <div class="skill-card-icon-wrap"><i class="ph ph-stack"></i></div>
-            <div class="skill-badge">Core Stack</div>
-            <h3 class="skill-card-title">Full-Stack Engineering</h3>
-            <p class="skill-card-desc">Building React and TypeScript interfaces with Node.js and Express APIs. Shared pricing rules and modular services keep business logic maintainable.</p>
-            <div class="skill-tags">
-              <span class="tag">React 19</span><span class="tag">TypeScript</span>
-              <span class="tag">Node.js</span><span class="tag">Express 5</span>
-            </div>
-          </div>
-
-          <div class="skill-card reveal">
-            <div class="skill-card-icon-wrap"><i class="ph ph-layout"></i></div>
-            <div class="skill-badge">Product & UI</div>
-            <h3 class="skill-card-title">Interface Engineering</h3>
-            <p class="skill-card-desc">Responsive interfaces, design systems and accessibility. Translating product rules into usable configuration, quoting and administration flows.</p>
-            <div class="skill-tags">
-              <span class="tag">Tailwind CSS</span><span class="tag">Design System</span>
-              <span class="tag">Accessibility</span><span class="tag">Responsive UI</span>
-            </div>
-          </div>
-
-          <div class="skill-card reveal">
-            <div class="skill-card-icon-wrap"><i class="ph ph-shield-check"></i></div>
-            <div class="skill-badge">API & Security</div>
-            <h3 class="skill-card-title">Secure API Engineering</h3>
-            <p class="skill-card-desc">REST APIs with validation, authentication, CSRF protection, secure cookies and rate limiting. Security testing and reliable failure handling for lead workflows.</p>
-            <div class="skill-tags">
-              <span class="tag">REST APIs</span><span class="tag">Validation</span>
-              <span class="tag">CSRF</span><span class="tag">Rate Limiting</span>
-            </div>
-          </div>
-
-          <div class="skill-card reveal">
-            <div class="skill-card-icon-wrap"><i class="ph ph-database"></i></div>
-            <div class="skill-badge">Data & Analytics</div>
-            <h3 class="skill-card-title">Data, Search & Measurement</h3>
-            <p class="skill-card-desc">Firebase and Firestore persistence, GA4, Search Console and conversion tracking. Structured data, sitemaps, canonical routing and prerendering for discoverability.</p>
-            <div class="skill-tags">
-              <span class="tag">Firebase</span><span class="tag">Firestore</span>
-              <span class="tag">GA4</span><span class="tag">Technical SEO</span>
-            </div>
-          </div>
-
-          <div class="skill-card reveal">
-            <div class="skill-card-icon-wrap"><i class="ph ph-git-branch"></i></div>
-            <div class="skill-badge">DevOps & Quality</div>
-            <h3 class="skill-card-title">Delivery & Reliability</h3>
-            <p class="skill-card-desc">GitHub Actions pipelines with linting, type checking and automated tests. cPanel/Cloudflare deployment, rollback and performance budgets across 66 audited URLs.</p>
-            <div class="skill-tags">
-              <span class="tag">GitHub Actions</span><span class="tag">CI/CD</span>
-              <span class="tag">Automated Tests</span><span class="tag">Rollback</span>
-            </div>
-          </div>
-
-          <div class="skill-card reveal">
-            <div class="skill-card-icon-wrap"><i class="ph ph-cpu"></i></div>
-            <div class="skill-badge">Systems Logic</div>
-            <h3 class="skill-card-title">Computer Science Foundation</h3>
-            <p class="skill-card-desc">Memory management, data structures and systems programming in C. A "built-to-last" mindset that shapes how I write application code and debug production issues.</p>
-            <div class="skill-tags">
-              <span class="tag">C Programming</span><span class="tag">Memory Management</span>
-              <span class="tag">Algorithms</span><span class="tag">Clean Code</span>
-            </div>
-          </div>
-        </div>
+        <dl class="skills-map">
+          <div><dt>Product interfaces</dt><dd>React 19, TypeScript, Tailwind CSS; responsive configurators, quote flows and administration screens.</dd></div>
+          <div><dt>Services and security</dt><dd>Node.js, Express 5, REST APIs, server-side validation, authentication, CSRF protection, secure cookies and rate limiting.</dd></div>
+          <div><dt>Data and measurement</dt><dd>Firebase, Firestore, GA4, Search Console, structured data, sitemaps and prerendering.</dd></div>
+          <div><dt>Delivery and operations</dt><dd>GitHub Actions, automated tests, linting, type checks, cPanel and Cloudflare deployment, rollback and performance budgets.</dd></div>
+          <div><dt>Systems foundations</dt><dd>C programming, data structures, memory management and Linux, developed through ongoing self-directed study.</dd></div>
+        </dl>
       </div>
     </section>
 
     <!-- Projects Section -->
     <section id="projects">
       <div class="container">
-        <div class="projects-header reveal">
+        <div class="projects-header">
           <div>
             <div class="section-label">03 — projects</div>
             <h2 class="section-title">What I've <span>built</span></h2>
@@ -366,19 +265,19 @@
             <a href="case-studies.html" class="btn btn-outline">Case studies</a>
             <a href="notes.html" class="btn btn-outline">Engineering notes</a>
             <a href="https://github.com/ErickBuka" class="btn btn-outline" target="_blank" rel="noopener">
-              All Repos <i class="ph ph-arrow-right"></i>
+              All Repos <i class="ph ph-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
         </div>
 
         <div class="projects-grid">
-          <article class="project-card project-card--featured reveal">
+          <article class="project-card project-card--featured">
             <div class="project-card-image"><img src="Asset/Kijani_Shades_React_homepage.png" alt="Kijani Shades platform homepage" loading="lazy" decoding="async"></div>
             <div class="project-card-body">
               <div class="project-featured-label">01 / Commerce platform</div>
               <h3 class="project-title">Kijani Shades</h3>
               <p class="project-desc">A configurable shade platform connecting product discovery, pricing and quote enquiries with a managed content and administration workflow.</p>
-              <p class="project-focus"><span>Engineering focus</span>Shared pricing engine · Secure APIs</p>
+              <p class="project-focus">One pricing engine serves both the configurator and quotation workflow.</p>
               <div class="project-tech"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Express</span><span class="tag">Firestore</span></div>
               <div class="project-actions">
                 <a href="case-study-kijani-shades.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
@@ -386,18 +285,18 @@
               </div>
             </div>
           </article>
-          <article class="project-card reveal">
-            <div class="project-card-image"><div class="shop-diagram" role="img" aria-label="Shop structure: child theme for presentation, WooCommerce for orders, and a catalog and pricing plugin">
-                <div class="shop-diagram-label">Storefront architecture</div>
-                <div class="shop-diagram-row"><span>01</span><strong>Child theme</strong><small>Presentation</small></div>
-                <div class="shop-diagram-row"><span>02</span><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
-                <div class="shop-diagram-row"><span>03</span><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
+          <article class="project-card">
+            <div class="project-card-image"><div class="shop-diagram" role="img" aria-label="Shop code ownership: child theme for presentation, WooCommerce for cart and orders, and a catalog and pricing plugin">
+                <div class="shop-diagram-label">Code ownership</div>
+                <div class="shop-diagram-row"><strong>Child theme</strong><small>Presentation</small></div>
+                <div class="shop-diagram-row"><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
+                <div class="shop-diagram-row"><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
               </div></div>
             <div class="project-card-body">
               <div class="project-featured-label">02 / WooCommerce storefront</div>
               <h3 class="project-title">Kijani Shades Shop</h3>
               <p class="project-desc">A separate storefront using a custom block child theme and a site-owned plugin for imported catalog data and KES pricing.</p>
-              <p class="project-focus"><span>Engineering focus</span>Catalog mapping · Idempotent currency conversion</p>
+              <p class="project-focus">Imported prices convert from stored base values, so rate updates do not compound.</p>
               <div class="project-tech"><span class="tag">WordPress</span><span class="tag">WooCommerce</span><span class="tag">PHP</span></div>
               <div class="project-actions">
                 <a href="case-study-kijani-shades-shop.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
@@ -405,13 +304,13 @@
               </div>
             </div>
           </article>
-          <article class="project-card reveal">
+          <article class="project-card">
             <div class="project-card-image"><img src="Asset/Architectural_Portfolio_homepage.png" alt="Architectural portfolio homepage" loading="lazy" decoding="async"></div>
             <div class="project-card-body">
               <div class="project-featured-label">03 / Portfolio &amp; enquiries</div>
               <h3 class="project-title">Architectural Portfolio</h3>
               <p class="project-desc">A project-led portfolio with responsive dossiers, a validated commission enquiry flow and a protected studio console.</p>
-              <p class="project-focus"><span>Engineering focus</span>Serverless APIs · Authorized inquiry access</p>
+              <p class="project-focus">Enquiries are stored before email delivery is attempted.</p>
               <div class="project-tech"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Firebase</span><span class="tag">Vercel</span></div>
               <div class="project-actions">
                 <a href="case-study-architectural-portfolio.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>

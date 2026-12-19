@@ -507,10 +507,6 @@ img[loading="lazy"].loading {
   color: rgba(30, 64, 175, 0.04);
 }
 
-.skill-card-title {
-  color: #0f172a;
-}
-
 [data-theme="light"] .timeline-desc,
 [data-theme="light"] .project-desc {
   color: #334155;
@@ -2066,60 +2062,7 @@ HERO
   margin-bottom: 20px;
 }
 
-.hero-stats {
-  display: grid;
-  
-  
-  grid-template-columns: 1fr 1fr;
-  
-  
-  gap: 12px;
-  
-  
-  margin-top: 20px;
-}
 
-.stat-box {
-  padding: 14px;
-  
-  
-  background: rgba(255, 255, 255, 0.03);
-  
-  
-  border: 1px solid var(--clr-border);
-  
-  
-  border-radius: var(--radius-md);
-  
-  
-  text-align: center;
-}
-
-.stat-num {
-  font-family: 'Space Grotesk', sans-serif;
-  
-  
-  font-weight: 700;
-  
-  
-  font-size: 1.6rem;
-  
-  
-  color: var(--clr-accent-lt);
-}
-
-.stat-lbl {
-  font-size: 0.72rem;
-  
-  
-  color: var(--clr-txt-3);
-  
-  
-  text-transform: uppercase;
-  
-  
-  letter-spacing: 0.05em;
-}
 
 .hero-location {
   display: flex;
@@ -2483,214 +2426,6 @@ SKILLS
 
 .skills-header .section-subtitle {
   margin-inline: auto;
-}
-
-.skills-grid {
-  display: grid;
-  
-  
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-  
-  
-  gap: 20px;
-  
-  
-  position: relative;
-  
-  
-  z-index: 1;
-}
-
-.skill-card {
-  background: var(--clr-bg-card);
-  
-  
-  border: 1px solid var(--clr-border);
-  
-  
-  border-radius: var(--radius-lg);
-  
-  
-  padding: 28px;
-  
-  
-  transition: var(--transition);
-  
-  
-  position: relative;
-  
-  
-  overflow: hidden;
-}
-
-.skill-card:hover {
-  transform: translateY(-5px);
-  
-  
-  border-color: var(--clr-accent);
-  
-  
-  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5), 0 0 20px rgba(16, 185, 129, 0.1);
-}
-
-.skill-badge {
-  position: absolute;
-  
-  
-  top: 18px;
-  
-  
-  right: 18px;
-  
-  
-  padding: 4px 10px;
-  
-  
-  background: rgba(16, 185, 129, 0.08);
-  
-  
-  border: 1px solid rgba(16, 185, 129, 0.15);
-  
-  
-  border-radius: 6px;
-  
-  
-  color: var(--clr-accent-lt);
-  
-  
-  font-family: 'Fira Code', monospace;
-  
-  
-  font-size: 0.6rem;
-  
-  
-  text-transform: uppercase;
-  
-  
-  letter-spacing: 0.1em;
-  
-  
-  font-weight: 600;
-  
-  
-  transition: var(--transition);
-}
-
-.skill-card:hover .skill-badge {
-  background: var(--clr-accent);
-  
-  
-  color: #000;
-  
-  
-  border-color: var(--clr-accent);
-}
-
-.skill-card::before {
-  content: '';
-  
-  
-  position: absolute;
-  
-  
-  inset: 0;
-  
-  
-  background: radial-gradient(circle at top left, rgba(16, 185, 129, 0.04) 0%, transparent 60%);
-  
-  
-  opacity: 0;
-  
-  
-  transition: opacity 0.3s;
-}
-
-.skill-card:hover {
-  border-color: var(--clr-border-em);
-  
-  
-  transform: translateY(-4px);
-  
-  
-  box-shadow: var(--shadow-card), 0 0 0 1px rgba(16, 185, 129, 0.08);
-}
-
-.skill-card:hover::before {
-  opacity: 1;
-}
-
-.skill-card-icon-wrap {
-  width: 44px;
-  
-  
-  height: 44px;
-  
-  
-  border-radius: var(--radius-md);
-  
-  
-  background: rgba(16, 185, 129, 0.08);
-  
-  
-  border: 1px solid rgba(16, 185, 129, 0.15);
-  
-  
-  display: flex;
-  
-  
-  align-items: center;
-  
-  
-  justify-content: center;
-  
-  
-  color: var(--clr-accent);
-  
-  
-  font-size: 1.2rem;
-  
-  
-  margin-bottom: 16px;
-}
-
-.skill-card-title {
-  font-family: 'Space Grotesk', sans-serif;
-  
-  
-  font-weight: 600;
-  
-  
-  font-size: 1.05rem;
-  
-  
-  color: var(--clr-txt-1);
-  
-  
-  margin-bottom: 6px;
-}
-
-
-.skill-card-desc {
-  font-size: 0.83rem;
-  
-  
-  color: var(--clr-txt-3);
-  
-  
-  margin-bottom: 18px;
-  
-  
-  line-height: 1.6;
-}
-
-.skill-tags {
-  display: flex;
-  
-  
-  flex-wrap: wrap;
-  
-  
-  gap: 6px;
 }
 
 /* ============================================================
@@ -3300,59 +3035,6 @@ footer {
 }
 
 /* ============================================================
-SCROLL ANIMATIONS
-============================================================ */
-.reveal {
-  opacity: 0;
-  
-  
-  transform: translateY(30px);
-  
-  
-  transition: opacity 0.7s var(--ease-out), transform 0.7s var(--ease-out);
-}
-
-.reveal.visible {
-  opacity: 1;
-  
-  
-  transform: translateY(0);
-}
-
-/* ============================================================
-ACCESSIBILITY: REDUCED MOTION
-============================================================ */
-@media (prefers-reduced-motion: reduce)   {
-  *, *::before, *::after {
-  animation-duration: 0.01ms !important;
-  
-  
-    animation-iteration-count: 1 !important;
-  
-  
-    transition-duration: 0.01ms !important;
-  
-  
-    scroll-behavior: auto !important;
-}
-  
-  .particle, .cursor, .avatar-ring, .reveal {
-  animation: none !important;
-  
-  
-    transition: none !important;
-  
-  
-    opacity: 1 !important;
-  
-  
-    transform: none !important;
-}
-  
-  
-}
-
-/* ============================================================
 RESPONSIVE
 ============================================================ */
 @media (max-width: 960px)   {
@@ -3435,38 +3117,9 @@ RESPONSIVE
   .btn {
   justify-content: center;
 }
-  .hero-stats {
-  grid-template-columns: 1fr 1fr;
-}
   .contact-form {
   padding: 24px;
 }
-}
-
-/* ============================================================
-FLOATING PARTICLES
-============================================================ */
-.particle {
-  position: absolute;
-  
-  
-  border-radius: 50%;
-  
-  
-  pointer-events: none;
-  
-  
-  animation: float-up linear infinite;
-  
-  
-  opacity: 0;
-}
-
-@keyframes float-up   {
-  0% { opacity: 0; transform: translateY(0) scale(0); }
-  10% { opacity: 0.6; }
-  90% { opacity: 0.3; }
-  100% { opacity: 0; transform: translateY(-120px) scale(1); }
 }
 
 /* Back to Top Button */
@@ -4229,9 +3882,7 @@ FLOATING PARTICLES
 
 
 /* ── HERO STAT BOXES ──────────────────────────────────────────────────── */
-.stat-num {
-  color: var(--clr-pri);
-}
+
 
 .hero-status {
   background: var(--clr-pri-glow);
@@ -4487,12 +4138,7 @@ FLOATING PARTICLES
 
 
 
-@media (max-width: 768px)   {
-  
-  
-  .stat-box {
-  display: none;
-}
+
 
   
 }
@@ -5038,7 +4684,7 @@ FLOATING PARTICLES
   
     text-align: center;
 }
-  .hero-actions, .hero-stats, .hero-socials {
+  .hero-actions, .hero-socials {
   justify-content: center;
   
   
@@ -5073,7 +4719,7 @@ FLOATING PARTICLES
   section {
   padding-block: 60px;
 }
-  .skills-grid, .projects-grid, .experience-grid {
+  .projects-grid, .experience-grid {
   grid-template-columns: 1fr;
   
   

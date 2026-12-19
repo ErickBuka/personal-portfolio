@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#080c10">
   <link rel="icon" href="Asset/logo.png" type="image/png">
   <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/case-study-kijani-shades-shop.html">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="enhancements.css">
 </head>
@@ -28,25 +29,25 @@
     </header>
 
     <article class="case-study container">
-      <div class="case-head reveal">
+      <div class="case-head">
         <div>
           <div class="case-index">Storefront platform</div>
           <h2>A focused commerce surface, separate from the main platform</h2>
           <p class="case-lede">The shop needed WooCommerce product flows without dragging storefront concerns into the main React marketing/configurator platform.</p>
           <div class="case-links">
-            <a href="https://shop.kijanishades.co.ke" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link"></i> Live site</a>
-            <a href="https://github.com/ErickBuka/Kijani_Shades_Shop" class="btn btn-outline btn--sm" target="_blank" rel="noopener"><i class="ph ph-github-logo"></i> Repository</a>
+            <a href="https://shop.kijanishades.co.ke" class="btn btn--accent btn--sm" target="_blank" rel="noopener"><i class="ph ph-link" aria-hidden="true"></i> Live site</a>
+            <a href="https://github.com/ErickBuka/Kijani_Shades_Shop" class="btn btn-outline btn--sm" target="_blank" rel="noopener"><i class="ph ph-github-logo" aria-hidden="true"></i> Repository</a>
           </div>
         </div>
-        <div class="shop-diagram" role="img" aria-label="Shop structure: child theme for presentation, WooCommerce for orders, and a catalog and pricing plugin">
-            <div class="shop-diagram-label">Storefront architecture</div>
-            <div class="shop-diagram-row"><span>01</span><strong>Child theme</strong><small>Presentation</small></div>
-            <div class="shop-diagram-row"><span>02</span><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
-            <div class="shop-diagram-row"><span>03</span><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
+        <div class="shop-diagram" role="img" aria-label="Shop code ownership: child theme for presentation, WooCommerce for cart and orders, and a catalog and pricing plugin">
+            <div class="shop-diagram-label">Code ownership</div>
+            <div class="shop-diagram-row"><strong>Child theme</strong><small>Presentation</small></div>
+            <div class="shop-diagram-row"><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
+            <div class="shop-diagram-row"><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
           </div>
       </div>
 
-      <div class="case-meta reveal">
+      <div class="case-meta">
         <div><span>Role</span><strong>Developer</strong></div>
         <div><span>Type</span><strong>WooCommerce storefront subdomain</strong></div>
         <div><span>Stack</span><strong>WordPress, WooCommerce, PHP, custom child theme, custom plugin</strong></div>
@@ -61,7 +62,7 @@
         <a href="#outcome">Outcome</a>
       </nav>
 
-      <section class="case-section reveal" id="challenge">
+      <section class="case-section" id="challenge">
         <h3>01 — The problem</h3>
         <p>
           Kijani Shades needed a dedicated storefront for product browsing and purchase flows. The main
@@ -70,7 +71,7 @@
         </p>
       </section>
 
-      <section class="case-section reveal">
+      <section class="case-section">
         <h3>02 — Constraints</h3>
         <ul>
           <li>Keep the storefront separate from the main React platform and the older standalone WordPress theme.</li>
@@ -80,7 +81,7 @@
         </ul>
       </section>
 
-      <section class="case-section reveal" id="implementation">
+      <section class="case-section" id="implementation">
         <h3>03 — What I built</h3>
         <p>
           I structured the shop as a focused WordPress codebase containing the child theme, a site-owned
@@ -106,7 +107,7 @@
         </div>
       </section>
 
-      <section class="case-section reveal" id="decisions">
+      <section class="case-section" id="decisions">
         <h3>04 — Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>WooCommerce instead of custom commerce.</strong> Cart, checkout and order management are solved problems; using WooCommerce kept the work focused on the business-specific parts.</li>
@@ -116,7 +117,7 @@
         </ul>
       </section>
 
-      <section class="case-section reveal" id="outcome">
+      <section class="case-section" id="outcome">
         <h3>05 — Result</h3>
         <p>
           The theme and catalog/pricing plugin are maintained in the LocalWP project repository. The documented
@@ -124,7 +125,7 @@
           plugin changes. The live shop may still display a Coming Soon page.
         </p>
       </section>
-      <section class="case-section reveal">
+      <section class="case-section">
         <h3>06 — What I would improve next</h3>
         <p>
           I would complete launch content, add automated cart and checkout smoke tests, and confirm
@@ -135,7 +136,7 @@
 
     <div class="container case-next">
       <p>Next case study</p>
-      <a href="case-study-architectural-portfolio.html" class="btn btn-outline">Architectural Portfolio <i class="ph ph-arrow-right"></i></a>
+      <a href="case-study-architectural-portfolio.html" class="btn btn-outline">Architectural Portfolio <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
     </div>
   </main>
 

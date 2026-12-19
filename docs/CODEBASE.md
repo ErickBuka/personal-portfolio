@@ -11,7 +11,7 @@ site, not an app framework project.
 - Static portfolio: `HTML + CSS + vanilla JS`, deployed on GitHub Pages.
 - No build step, no bundler, no server runtime.
 - Shared UI (navbar, contact section, footer) is injected at runtime by `components.js`.
-- Page behavior (theme, nav, typewriter, GitHub stats, reveal, mailto form, back-to-top)
+- Page behavior (theme, nav, optional typewriter, mailto form, back-to-top)
   lives in `scripts.js`.
 - The homepage project grid is intentionally limited to **3 selected projects**.
 - Kijani Shades is the **main case study**; do not overpopulate the site with repeated
@@ -63,7 +63,7 @@ personal-portfolio/
 Each page is a plain HTML document that loads:
 
 - `style.css` and `enhancements.css` (or base styles as needed)
-- Phosphor icon stylesheet from CDN
+- Pinned Phosphor regular icon stylesheet from jsDelivr (on every page using icons)
 - Google fonts / local fonts as configured
 - `components.js` and `scripts.js` at the end of body
 
@@ -81,10 +81,9 @@ home links anchor-based on the homepage.
 - `initTheme()` - applies stored/system theme (`data-theme` on `<html>`).
 - `initNavigation()` - scroll state, active section link, hamburger/mobile menu,
   smooth in-page anchor scrolling.
-- `initHeroEffects()` - typewriter phrases and decorative particles (home only).
-- `initGithubStats()` - fetches GitHub public profile stats with hardcoded fallback.
+- `initHeroEffects()` - optional typewriter phrases (home only); static role text remains visible without animation.
 - `initForms()` - mailto-based contact form handler; shows a small status message.
-- `initInteractions()` - reveal-on-scroll, card tilt, back-to-top button.
+- `initInteractions()` - back-to-top button.
 
 ### Styling
 
@@ -95,7 +94,16 @@ home links anchor-based on the homepage.
 - Prefer adding to the existing token/section structure rather than introducing a new
   styling system.
 
-## 4. Content sources of truth
+## 4. Design and content checks
+
+- Present information before decoration. Repeated cards, labels, icons and diagrams must help readers compare work or understand a real system. Avoid generic badge grids, templated focus labels, decorative sequence numbers, particles and purposeless hover motion.
+- Explain projects with concrete workflows, constraints and engineering decisions, not stack keywords alone.
+- Use evidence-backed metrics only. Omit vanity counts; date and source changing metrics that materially help assess the work.
+- Keep headings, project details and contact content visible if JavaScript or optional external services fail. Animation may enhance content but must not gate it.
+- Every page using Phosphor icons must load the pinned regular stylesheet: `https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css`. Shared injected markup still needs the page stylesheet. Never override `.ph` font-family; verify CSS/font requests and at least one visible icon.
+- Decorative icons use `aria-hidden="true"`. Icon-only links and controls need accessible names independent of the icon font.
+
+## 5. Content sources of truth
 
 When content conflicts, use this order:
 
@@ -120,7 +128,7 @@ Safe to claim:
 
 Do **not** claim unverified business lift numbers.
 
-## 5. Change recipes
+## 6. Change recipes
 
 ### Add/update a selected project
 
@@ -164,7 +172,7 @@ Edit all of these:
 - `resume.html` and `Asset/Software_Engineer_CV.md`
 - `README.md`
 
-## 6. Validation
+## 7. Validation
 
 Minimum:
 
@@ -186,13 +194,14 @@ npx http-server -p 8000 -o
 
 Manual:
 - Homepage, case study, notes, 404 load.
+- Every page that uses icons loads the pinned Phosphor stylesheet; browser Network shows the stylesheet and font succeed and icons render.
 - Shared nav/footer/contact injected.
 - No broken images.
 - No horizontal scroll at 360px.
 - Case-study before/after images render.
 - External links open correctly.
 
-## 7. Known issues / tech debt
+## 8. Known issues / tech debt
 
 - **Mojibake/encoding noise** exists in some JS/HTML strings (`�?"`, `RAcsumAc`, etc.).
   Fix when touching those lines; don't do broad unsafe rewrites.
@@ -204,7 +213,7 @@ Manual:
 - **GitHub Pages path rule:** use relative URLs, not root-absolute.
 - **Shop subdomain may be Coming Soon**; this is not a broken portfolio link by itself.
 
-## 8. Git / deployment
+## 9. Git / deployment
 
 - Branch: `main`.
 - Deploy: GitHub Pages from `main` / root.

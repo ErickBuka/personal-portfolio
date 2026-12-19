@@ -671,9 +671,6 @@
 .project-focus,
 #projects .project-focus,
 .case-index-body .project-focus {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
   margin: 0;
   padding: 12px 0;
   border-top: 1px solid var(--clr-border);
@@ -683,12 +680,29 @@
   line-height: 1.5;
 }
 
-.project-focus span {
-  color: var(--clr-txt-3);
-  font-family: 'Fira Code', monospace;
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+.skills-map {
+  max-width: 900px;
+  margin: 0 auto;
+  border-top: 1px solid var(--clr-border);
+}
+
+.skills-map > div {
+  display: grid;
+  grid-template-columns: minmax(180px, 0.7fr) 1.6fr;
+  gap: 24px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--clr-border);
+}
+
+.skills-map dt {
+  color: var(--clr-txt-1);
+  font-weight: 600;
+}
+
+.skills-map dd {
+  margin: 0;
+  color: var(--clr-txt-2);
+  line-height: 1.6;
 }
 
 #projects .project-actions,
@@ -880,6 +894,11 @@
 }
 
 @media (max-width: 400px) {
+  .skills-map > div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
   .shop-diagram-row {
     flex-wrap: wrap;
     gap: 4px 8px;

@@ -8,6 +8,8 @@ only when you need the full map or a change recipe.
 
 Update this card in the same change when a fact below becomes false.
 
+For anti-template UI reviews, also use [`skills/anti-slop-web/SKILL.md`](../skills/anti-slop-web/SKILL.md).
+
 ## 1. Commands (copy/paste)
 
 Run from repo root: `D:\WEB_App\Personal-portfolio-website-main`
@@ -89,7 +91,7 @@ Do not add other projects to the homepage grid unless requested.
 | `notes.html` | Engineering notes (React performance, pricing engine, C `printf`) |
 | `404.html` | Styled not-found page |
 | `components.js` | Injects navbar, contact section, footer; owns nav/footer/contact links |
-| `scripts.js` | Theme toggle, nav, typewriter, GitHub stats, reveal, form mailto handler, back-to-top |
+| `scripts.js` | Theme toggle, nav, optional typewriter, form mailto handler, back-to-top |
 | `style.css` | Base/global styles |
 | `enhancements.css` | Detail-page and component-polish styles (case studies, notes, project visuals) |
 | `resume.html` | Printable résumé source |
@@ -120,4 +122,8 @@ Do not add other projects to the homepage grid unless requested.
   Don't delete blindly; confirm unused before removing.
 - GitHub Pages serves from repo root on `main`. Root-absolute links like `/foo` break on
   project pages; use relative links.
+- Phosphor icons are an external font: every page using them must load the pinned regular
+  stylesheet. Do not override `.ph` font-family; verify CSS and font requests in browser Network.
+- Do not hide page content behind reveal-on-scroll JavaScript. A failed script or optional API
+  must not hide the portfolio. Omit vanity metrics and decorative repeated labels/numbering.
 - Kijani Shop live URL may be "Coming Soon" - that's expected; keep the repo link.

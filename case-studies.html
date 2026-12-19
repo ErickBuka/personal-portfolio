@@ -8,6 +8,7 @@
   <meta name="theme-color" content="#080c10">
   <link rel="icon" href="Asset/logo.png" type="image/png">
   <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/case-studies.html">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="enhancements.css">
 </head>
@@ -28,13 +29,13 @@
     </header>
 
     <section class="container case-index-grid" aria-label="Case study list">
-      <article class="case-index-card case-index-card--featured reveal">
+      <article class="case-index-card case-index-card--featured">
         <a class="case-index-media" href="case-study-kijani-shades.html" aria-label="Read Kijani Shades case study"><img src="Asset/Kijani_Shades_React_homepage.png" alt="Kijani Shades platform homepage" loading="lazy" decoding="async"></a>
         <div class="case-index-body">
           <div class="case-index">01 / Commerce platform</div>
           <h2>Kijani Shades</h2>
           <p>A configurable shade platform connecting product discovery, pricing and quote enquiries with a managed content and administration workflow.</p>
-          <p class="project-focus"><span>Engineering focus</span>Shared pricing engine · Secure APIs</p>
+          <p class="project-focus">One pricing engine serves both the configurator and quotation workflow.</p>
           <div class="case-index-tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Express</span><span class="tag">Firestore</span></div>
           <div class="case-index-actions">
             <a href="case-study-kijani-shades.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
@@ -42,18 +43,18 @@
           </div>
         </div>
       </article>
-      <article class="case-index-card reveal">
-        <a class="case-index-media" href="case-study-kijani-shades-shop.html" aria-label="Read Kijani Shades Shop case study"><div class="shop-diagram" role="img" aria-label="Shop structure: child theme for presentation, WooCommerce for orders, and a catalog and pricing plugin">
-                <div class="shop-diagram-label">Storefront architecture</div>
-                <div class="shop-diagram-row"><span>01</span><strong>Child theme</strong><small>Presentation</small></div>
-                <div class="shop-diagram-row"><span>02</span><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
-                <div class="shop-diagram-row"><span>03</span><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
+      <article class="case-index-card">
+        <a class="case-index-media" href="case-study-kijani-shades-shop.html" aria-label="Read Kijani Shades Shop case study"><div class="shop-diagram" role="img" aria-label="Shop code ownership: child theme for presentation, WooCommerce for cart and orders, and a catalog and pricing plugin">
+                <div class="shop-diagram-label">Code ownership</div>
+                <div class="shop-diagram-row"><strong>Child theme</strong><small>Presentation</small></div>
+                <div class="shop-diagram-row"><strong>WooCommerce</strong><small>Cart &amp; orders</small></div>
+                <div class="shop-diagram-row"><strong>Commerce plugin</strong><small>Catalog &amp; pricing</small></div>
               </div></a>
         <div class="case-index-body">
           <div class="case-index">02 / WooCommerce storefront</div>
           <h2>Kijani Shades Shop</h2>
           <p>A separate storefront using a custom block child theme and a site-owned plugin for imported catalog data and KES pricing.</p>
-          <p class="project-focus"><span>Engineering focus</span>Catalog mapping · Idempotent currency conversion</p>
+          <p class="project-focus">Imported prices convert from stored base values, so rate updates do not compound.</p>
           <div class="case-index-tags"><span class="tag">WordPress</span><span class="tag">WooCommerce</span><span class="tag">PHP</span></div>
           <div class="case-index-actions">
             <a href="case-study-kijani-shades-shop.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
@@ -61,13 +62,13 @@
           </div>
         </div>
       </article>
-      <article class="case-index-card reveal">
+      <article class="case-index-card">
         <a class="case-index-media" href="case-study-architectural-portfolio.html" aria-label="Read Architectural Portfolio case study"><img src="Asset/Architectural_Portfolio_homepage.png" alt="Architectural portfolio homepage" loading="lazy" decoding="async"></a>
         <div class="case-index-body">
           <div class="case-index">03 / Portfolio &amp; enquiries</div>
           <h2>Architectural Portfolio</h2>
           <p>A project-led portfolio with responsive dossiers, a validated commission enquiry flow and a protected studio console.</p>
-          <p class="project-focus"><span>Engineering focus</span>Serverless APIs · Authorized inquiry access</p>
+          <p class="project-focus">Enquiries are stored before email delivery is attempted.</p>
           <div class="case-index-tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Firebase</span><span class="tag">Vercel</span></div>
           <div class="case-index-actions">
             <a href="case-study-architectural-portfolio.html" class="btn btn--accent btn--sm">Read case study <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
@@ -79,7 +80,7 @@
 
     <div class="container case-next">
       <p>Want the short version?</p>
-      <a href="index.html#projects" class="btn btn-outline">Back to selected projects <i class="ph ph-arrow-right"></i></a>
+      <a href="index.html#projects" class="btn btn-outline">Back to selected projects <i class="ph ph-arrow-right" aria-hidden="true"></i></a>
     </div>
   </main>
 

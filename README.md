@@ -144,7 +144,7 @@ No npm install or build step is required to view the site.
 ├── notes.html                 # Engineering notes
 ├── resume.html                # Printable résumé source
 ├── components.js              # Shared navbar, contact and footer
-├── scripts.js                 # Theme, navigation, typewriter, stats and forms
+├── scripts.js                 # Theme, navigation, optional typewriter and forms
 ├── style.css                  # Base styles
 ├── enhancements.css           # Detail-page and polish styles
 ├── og-image.svg / .png        # Social preview artwork
