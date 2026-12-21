@@ -8,14 +8,16 @@ the project. Read the relevant `SKILL.md` before working on its matching task.
 | Task | Skill |
 |---|---|
 | UI implementation, full-stack quality review, removing generic AI output | `.agents/skills/web-quality/SKILL.md` |
+| Final anti-slop / hiring-readiness review | `.agents/skills/anti-slop-web/SKILL.md` |
 | Keyboard access, semantics, focus, contrast, responsive interactions | `.agents/skills/accessibility-audit/SKILL.md` |
 | Removing proven duplication or dead code | `.agents/skills/simplify-codebase/SKILL.md` |
 | Portfolio copy, case studies, résumé and evidence checks | `.agents/skills/portfolio-content/SKILL.md` |
 
 ### Skill shorthand and fallback
 
-Use `quality`, `a11y`, `simplify` and `content` as shorthand for `web-quality`,
-`accessibility-audit`, `simplify-codebase` and `portfolio-content` respectively.
+Use `quality`, `anti-slop`, `a11y`, `simplify` and `content` as shorthand for
+`web-quality`, `anti-slop-web`, `accessibility-audit`, `simplify-codebase` and
+`portfolio-content` respectively.
 Resolve names in `.agents/skills/<name>/SKILL.md` first, then in
 `~/.agents/skills/<name>/SKILL.md` if the project has no matching skill.
 

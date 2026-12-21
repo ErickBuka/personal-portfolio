@@ -36,6 +36,7 @@ personal-portfolio/
   enhancements.css          # Case-study/notes/project-card polish styles
   README.md                 # Public GitHub repo landing page
   AGENTS.md                 # Agent entry point
+  .agents/skills/           # Versioned review skills (quality, anti-slop, a11y, simplify, content)
   docs/
     WORKING.md              # Fast operating card
     CODEBASE.md             # This file
@@ -98,6 +99,7 @@ home links anchor-based on the homepage.
 ## 4. Design and content checks
 
 - Present information before decoration. Repeated cards, labels, icons and diagrams must help readers compare work or understand a real system. Avoid generic badge grids, templated focus labels, decorative sequence numbers, particles and purposeless hover motion.
+- Before shipping, run the final anti-slop hiring-readiness pass from `.agents/skills/anti-slop-web/SKILL.md`; fix hierarchy, template language and unsupported claims before visual polish.
 - Explain projects with concrete workflows, constraints and engineering decisions, not stack keywords alone.
 - Use evidence-backed metrics only. Omit vanity counts; date and source changing metrics that materially help assess the work.
 - Keep headings, project details and contact content visible if JavaScript or optional external services fail. Animation may enhance content but must not gate it.

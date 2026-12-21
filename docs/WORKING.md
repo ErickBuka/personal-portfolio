@@ -8,7 +8,7 @@ only when you need the full map or a change recipe.
 
 Update this card in the same change when a fact below becomes false.
 
-For anti-template UI reviews, also use [`skills/anti-slop-web/SKILL.md`](../skills/anti-slop-web/SKILL.md).
+For the final portfolio anti-slop / hiring-readiness pass, use [`.agents/skills/anti-slop-web/SKILL.md`](../.agents/skills/anti-slop-web/SKILL.md).
 
 ## 1. Commands (copy/paste)
 

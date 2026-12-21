@@ -18,6 +18,7 @@ Read AGENTS.md and docs/WORKING.md. Use docs/CODEBASE.md for ownership and chang
 5. Check keyboard access, focus, mobile layouts, reduced motion and relevant empty or error states. Use accessibility-audit for a deeper review.
 6. Validate changed JavaScript with node --check. Check local references and one H1 per page. Preview desktop and 360–430px layouts when browser access is available.
 7. Report findings with file locations, changes made, checks actually run and remaining limitations.
+8. For the final portfolio-grade gate, use the project `anti-slop-web` skill before calling the work done.
 
 ## When working on a full-stack application
 
