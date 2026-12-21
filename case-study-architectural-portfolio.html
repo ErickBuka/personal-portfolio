@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Architectural Portfolio Case Study | Eric Obuka</title>
-  <meta name="description" content="Case study: a TypeScript architectural portfolio website presenting design work in a clean, web-native format.">
+  <meta name="description" content="Case study: a React and TypeScript architectural portfolio with Firebase-backed enquiries and Vercel Functions.">
   <meta name="theme-color" content="#080c10">
   <link rel="icon" href="Asset/logo.png" type="image/png">
   <link rel="canonical" href="https://erickbuka.github.io/personal-portfolio/case-study-architectural-portfolio.html">
@@ -20,7 +20,7 @@
     <header class="case-hero">
       <div class="container">
         <a href="case-studies.html" class="btn btn-outline btn--sm">← Back to case studies</a>
-        <div class="section-label" style="margin-top:32px;">Case study 03 / 03</div>
+        <div class="section-label" style="margin-top:32px;">Case study</div>
         <h1 class="section-title">Architectural <span>Portfolio</span></h1>
         <p class="section-subtitle">
           A personal architectural portfolio website that presents design work and project visuals in a clean, web-native format.
@@ -45,10 +45,10 @@
       <div class="case-meta">
         <div><span>Role</span><strong>Designer &amp; Developer</strong></div>
         <div><span>Type</span><strong>Personal portfolio website</strong></div>
-        <div><span>Stack</span><div class="stack-badges" aria-label="Technology stack"><img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React 19" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/Firebase-Data-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=black" alt="Firebase Data" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/Vercel-Functions-000000?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel Functions" loading="lazy" decoding="async"></div></div>
+        <div><span>Stack</span><div class="stack-badges" role="group" aria-label="Technology stack"><img src="Asset/badges/react-19.svg" alt="React 19" loading="lazy" decoding="async">
+                <img src="Asset/badges/typescript.svg" alt="TypeScript" loading="lazy" decoding="async">
+                <img src="Asset/badges/firebase-data.svg" alt="Firebase Data" loading="lazy" decoding="async">
+                <img src="Asset/badges/vercel-functions.svg" alt="Vercel Functions" loading="lazy" decoding="async"></div></div>
         <div><span>Focus</span><strong>Project presentation, clarity, responsive layout</strong></div>
       </div>
 
@@ -61,7 +61,7 @@
       </nav>
 
       <section class="case-section" id="challenge">
-        <h3>01 - The problem</h3>
+        <h3>The problem</h3>
         <p>
           Architectural projects need imagery, context and a clear path for prospective clients to enquire.
           The site also needs a way for the studio to review enquiries without exposing client information
@@ -70,7 +70,7 @@
       </section>
 
       <section class="case-section">
-        <h3>02 - Constraints</h3>
+        <h3>Constraints</h3>
         <ul>
           <li>Keep project photography and drawings central to the browsing experience.</li>
           <li>Support responsive project pages and shareable routes.</li>
@@ -80,7 +80,7 @@
       </section>
 
       <section class="case-section" id="implementation">
-        <h3>03 - What I built</h3>
+        <h3>What I built</h3>
         <p>
           I organized project records in TypeScript and built responsive React views for work,
           project details and contact. Vercel functions validate and persist enquiries in Firestore
@@ -107,7 +107,7 @@
       </section>
 
       <section class="case-section" id="decisions">
-        <h3>04 - Decisions &amp; trade-offs</h3>
+        <h3>Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>Structured project records.</strong> Shared typed data keeps project detail views consistent as content grows.</li>
           <li><strong>Server-only data access.</strong> Firestore rules deny direct client access. The inquiry API verifies the Firebase token and administrator allowlist.</li>
@@ -117,7 +117,7 @@
       </section>
 
       <section class="case-section" id="outcome">
-        <h3>05 - Outcome and evidence</h3>
+        <h3>Outcome and evidence</h3>
         <p>
           The project combines visual storytelling with an enquiry system, a protected studio console
           and a retention endpoint. The repository includes tests for validation, authorization,
@@ -127,7 +127,7 @@
       </section>
 
       <section class="case-section">
-        <h3>06 - What I would improve next</h3>
+        <h3>What I would improve next</h3>
         <p>
           I would continue testing keyboard access and image performance on slower mobile connections,
           and verify the enquiry flow and retention schedule in each hosted environment.

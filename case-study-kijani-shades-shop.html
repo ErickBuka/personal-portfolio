@@ -20,7 +20,7 @@
     <header class="case-hero">
       <div class="container">
         <a href="case-studies.html" class="btn btn-outline btn--sm">← Back to case studies</a>
-        <div class="section-label" style="margin-top:32px;">Case study 02 / 03</div>
+        <div class="section-label" style="margin-top:32px;">Case study</div>
         <h1 class="section-title">Kijani Shades <span>Shop</span></h1>
         <p class="section-subtitle">
           A WordPress/WooCommerce storefront for the Kijani Shades product line — built as a separate subdomain with a custom child theme and a site-owned catalog/pricing plugin.
@@ -50,9 +50,9 @@
       <div class="case-meta">
         <div><span>Role</span><strong>Developer</strong></div>
         <div><span>Type</span><strong>WooCommerce storefront subdomain</strong></div>
-        <div><span>Stack</span><div class="stack-badges" aria-label="Technology stack"><img src="https://img.shields.io/badge/WordPress-CMS-21759B?style=flat-square&amp;logo=wordpress&amp;logoColor=white" alt="WordPress CMS" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/WooCommerce-Store-96588A?style=flat-square&amp;logo=woocommerce&amp;logoColor=white" alt="WooCommerce Store" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" loading="lazy" decoding="async"></div></div>
+        <div><span>Stack</span><div class="stack-badges" role="group" aria-label="Technology stack"><img src="Asset/badges/wordpress.svg" alt="WordPress CMS" loading="lazy" decoding="async">
+                <img src="Asset/badges/woocommerce.svg" alt="WooCommerce Store" loading="lazy" decoding="async">
+                <img src="Asset/badges/php.svg" alt="PHP" loading="lazy" decoding="async"></div></div>
         <div><span>Scope</span><strong>Theme, catalog structure, pricing logic, storefront setup</strong></div>
       </div>
 
@@ -65,7 +65,7 @@
       </nav>
 
       <section class="case-section" id="challenge">
-        <h3>01 — The problem</h3>
+        <h3>The problem</h3>
         <p>
           Kijani Shades needed a dedicated storefront for product browsing and purchase flows. The main
           Kijani platform handles the marketing, configuration and quoting experience; the shop required
@@ -74,7 +74,7 @@
       </section>
 
       <section class="case-section">
-        <h3>02 — Constraints</h3>
+        <h3>Constraints</h3>
         <ul>
           <li>Keep the storefront separate from the main React platform and the older standalone WordPress theme.</li>
           <li>Use WooCommerce for commerce primitives instead of rebuilding cart/checkout flows from scratch.</li>
@@ -84,7 +84,7 @@
       </section>
 
       <section class="case-section" id="implementation">
-        <h3>03 — What I built</h3>
+        <h3>What I built</h3>
         <p>
           I structured the shop as a focused WordPress codebase containing the child theme, a site-owned
           catalog/pricing plugin, and project guidance. The child theme controls presentation, while the
@@ -110,7 +110,7 @@
       </section>
 
       <section class="case-section" id="decisions">
-        <h3>04 — Decisions &amp; trade-offs</h3>
+        <h3>Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>WooCommerce instead of custom commerce.</strong> Cart, checkout and order management are solved problems; using WooCommerce kept the work focused on the business-specific parts.</li>
           <li><strong>Separate subdomain.</strong> The storefront can evolve independently from the main React platform, reducing deployment and product-scope risk.</li>
@@ -120,7 +120,7 @@
       </section>
 
       <section class="case-section" id="outcome">
-        <h3>05 — Result</h3>
+        <h3>Result</h3>
         <p>
           The theme and catalog/pricing plugin are maintained in the LocalWP project repository. The documented
           deployment workflow uploads theme files only. Confirm the plugin release path before deploying
@@ -128,7 +128,7 @@
         </p>
       </section>
       <section class="case-section">
-        <h3>06 — What I would improve next</h3>
+        <h3>What I would improve next</h3>
         <p>
           I would complete launch content, add automated cart and checkout smoke tests, and confirm
           a supported release path for the site-owned plugin before enabling plugin deployment.

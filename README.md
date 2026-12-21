@@ -4,7 +4,7 @@
 
 # Eric Obuka — Portfolio
 
-**Full-Stack Software Engineer · Architecture and Technical Operations Background**
+**Full-Stack Software Engineer · End-to-End Product Ownership**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-live-4AFAB9?style=for-the-badge&logo=github)](https://erickbuka.github.io/personal-portfolio/)
 [![Static Site](https://img.shields.io/badge/HTML-CSS-JS-4777FF?style=for-the-badge)](https://github.com/ErickBuka/personal-portfolio)
@@ -29,7 +29,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
 
 ---
 
-## 🏆 Selected projects
+## Selected projects
 
 ### 1) Kijani Shades — Main case study
 
@@ -83,10 +83,28 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
     </td>
     <td width="48%" valign="top">
       <p>A React and TypeScript architecture portfolio with project dossiers, commission enquiries and a protected studio console.</p>
-      <p><strong>Stack:</strong> React, TypeScript, Firebase, Vercel Functions</p>
+      <p><strong>Stack:</strong> React, TypeScript, Firebase, Vercel Functions, Resend</p>
       <p>
         <a href="case-study-architectural-portfolio.html"><strong>Read the case study →</strong></a><br>
         <a href="https://architectural-portfolio-erick-obuka.vercel.app/"><strong>Live demo →</strong></a> · <a href="https://github.com/ErickBuka/architectural-portfolio"><strong>Repo →</strong></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+### 4) Developer Portfolio
+
+<table>
+  <tr>
+    <td width="52%" valign="top">
+      <img src="og-image.png" alt="Developer portfolio preview showing Eric Obuka's role and stack" width="100%">
+    </td>
+    <td width="48%" valign="top">
+      <p>Static CV and case-study site built to present shipped work clearly, load fast and stay maintainable without a framework.</p>
+      <p><strong>Stack:</strong> HTML, CSS, vanilla JavaScript, GitHub Pages, local fonts and icons</p>
+      <p>
+        <a href="case-study-portfolio.html"><strong>Read the case study →</strong></a><br>
+        <a href="https://erickbuka.github.io/personal-portfolio/"><strong>Live site →</strong></a> · <a href="https://github.com/ErickBuka/personal-portfolio"><strong>Repo →</strong></a>
       </p>
     </td>
   </tr>
@@ -98,6 +116,7 @@ A clean, static portfolio site for **Eric Obuka**, a full-stack software enginee
 |---|---|
 | [Homepage](index.html) | Hero, about, skills, projects and contact |
 | [Case studies](case-studies.html) | Case study landing page (one page per selected project) |
+| [Developer Portfolio case study](case-study-portfolio.html) | Static architecture, shared components and local assets |
 | [Engineering notes](notes.html) | React performance, pricing design and C systems notes |
 | [Résumé PDF](Asset/Eric_Obuka_Resume.pdf) | Downloadable résumé |
 | [404 page](404.html) | Styled fallback page |
@@ -144,7 +163,7 @@ No npm install or build step is required to view the site.
 ├── notes.html                 # Engineering notes
 ├── resume.html                # Printable résumé source
 ├── components.js              # Shared navbar, contact and footer
-├── scripts.js                 # Theme, navigation, optional typewriter and forms
+├── scripts.js                 # Theme, navigation, mobile-menu access and forms
 ├── style.css                  # Base styles
 ├── enhancements.css           # Detail-page and polish styles
 ├── og-image.svg / .png        # Social preview artwork
@@ -203,6 +222,6 @@ For GitHub Pages: **Settings → Pages → Deploy from a branch → `main` / `ro
 
 <div align="center">
 
-Built with clarity, performance and ownership in mind.
+Static HTML/CSS/JS, no build step. Case studies: index.html → case-studies.html.
 
 </div>

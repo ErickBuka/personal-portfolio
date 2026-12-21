@@ -31,7 +31,7 @@ const Components = {
       <nav id="navbar">
         <div class="nav-inner">
           <a href="${home ? '#hero' : 'index.html'}" class="nav-logo">
-            <img src="Asset/logo.png" alt="EO" class="nav-logo-img" style="height: 38px; width: auto; object-fit: contain;">
+            <img src="Asset/logo.png" alt="" class="nav-logo-img" style="height: 38px; width: auto; object-fit: contain;">
             Eric Obuka
           </a>
 
@@ -49,7 +49,7 @@ const Components = {
               <a href="${home ? '#contact' : 'index.html#contact'}" class="nav-cta nav-mobile-hide">Hire Me</a>
             </div>
 
-            <button id="hamburger" class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+            <button id="hamburger" class="hamburger" aria-label="Toggle navigation" aria-controls="mobile-menu" aria-expanded="false">
               <span></span>
               <span></span>
               <span></span>
@@ -77,7 +77,7 @@ const Components = {
         <div class="container">
           <div class="contact-inner">
             <div >
-              <div class="section-label">04 — Contact</div>
+              <div class="section-label">Contact</div>
               <h2 class="section-title">Let's build <span>together</span></h2>
               <p class="section-subtitle">
                 Open to remote Full-Stack Software Engineer and Product Engineer roles — currently available for new work.
@@ -154,7 +154,7 @@ const Components = {
       <footer class="footer">
         <div class="container footer-inner">
           <div class="footer-logo">
-            <img src="Asset/logo.png" alt="EO" style="height: 20px; width: auto; margin-right: 8px;">
+            <img src="Asset/logo.png" alt="" style="height: 20px; width: auto; margin-right: 8px;">
             Eric Obuka
           </div>
 

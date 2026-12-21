@@ -20,7 +20,7 @@
     <header class="case-hero">
       <div class="container">
         <a href="case-studies.html" class="btn btn-outline btn--sm">← Back to case studies</a>
-        <div class="section-label" style="margin-top:32px;">Case study 01 / 03</div>
+        <div class="section-label" style="margin-top:32px;">Case study</div>
         <h1 class="section-title">Kijani Shades <span>Commerce Platform</span></h1>
         <p class="section-subtitle">
           Sole developer and technical owner of a production platform for a custom shade solutions business — from configurator and pricing to secure APIs, releases and ongoing maintenance.
@@ -45,12 +45,12 @@
       <div class="case-meta">
         <div><span>Role</span><strong>Sole Developer &amp; Technical Owner</strong></div>
         <div><span>Timeline</span><strong>2024 – Present</strong></div>
-        <div><span>Stack</span><div class="stack-badges" aria-label="Technology stack"><img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&amp;logo=react&amp;logoColor=black" alt="React 19" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&amp;logo=nodedotjs&amp;logoColor=white" alt="Node.js Express" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&amp;logo=firebase&amp;logoColor=black" alt="Firebase Firestore" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions CI/CD" loading="lazy" decoding="async">
-                <img src="https://img.shields.io/badge/Cloudflare-CDN-F38020?style=flat-square&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare CDN" loading="lazy" decoding="async"></div></div>
+        <div><span>Stack</span><div class="stack-badges" role="group" aria-label="Technology stack"><img src="Asset/badges/react-19.svg" alt="React 19" loading="lazy" decoding="async">
+                <img src="Asset/badges/typescript.svg" alt="TypeScript" loading="lazy" decoding="async">
+                <img src="Asset/badges/node-express.svg" alt="Node.js Express" loading="lazy" decoding="async">
+                <img src="Asset/badges/firebase-firestore.svg" alt="Firebase Firestore" loading="lazy" decoding="async">
+                <img src="Asset/badges/github-actions.svg" alt="GitHub Actions CI/CD" loading="lazy" decoding="async">
+                <img src="Asset/badges/cloudflare-cdn.svg" alt="Cloudflare CDN" loading="lazy" decoding="async"></div></div>
         <div><span>Scope</span><strong>Configurator, pricing, quoting, CMS, secure APIs, SEO, analytics, maintenance</strong></div>
       </div>
 
@@ -63,7 +63,7 @@
       </nav>
 
       <section class="case-section" id="challenge">
-        <h3>01 — The problem</h3>
+        <h3>The problem</h3>
         <p>
           Kijani Shades sells configurable shade solutions. Pricing depended on material, size and structural
           options, but those rules lived in people's heads and manual quote steps. The site needed to explain
@@ -73,7 +73,7 @@
       </section>
 
       <section class="case-section">
-        <h3>02 — Constraints</h3>
+        <h3>Constraints</h3>
         <ul>
           <li>Keep existing URLs and search equity intact while improving rendering and structure.</li>
           <li>Quote totals must be derived from server-side rules, never trusted from the browser.</li>
@@ -84,7 +84,7 @@
       </section>
 
       <section class="case-section">
-        <h3>03 — Before / after</h3>
+        <h3>Before / after</h3>
         <p>
           The original WordPress site was replaced by a modular React and TypeScript application. The
           images below are captures of the old build and the current production build.
@@ -106,7 +106,7 @@
       </section>
 
       <section class="case-section" id="implementation">
-        <h3>04 — What I built</h3>
+        <h3>What I built</h3>
         <p>
           I built a modular React 19 and TypeScript frontend with a Tailwind design system. Public routes are
           prerendered for crawlers. A shared pricing engine powers both the interactive configurator and the
@@ -136,7 +136,7 @@
       </section>
 
       <section class="case-section" id="decisions">
-        <h3>05 — Decisions &amp; trade-offs</h3>
+        <h3>Decisions &amp; trade-offs</h3>
         <ul>
           <li><strong>One shared pricing engine.</strong> Duplicating rules across UI and admin would guarantee drift; a single TypeScript module keeps quotes consistent.</li>
           <li><strong>Server-side validation and security at the boundary.</strong> CSRF protection, secure cookies, rate limiting and authenticated admin routes cost a little setup but prevent entire classes of abuse and bad data.</li>
@@ -147,7 +147,7 @@
       </section>
 
       <section class="case-section" id="outcome">
-        <h3>06 — Result</h3>
+        <h3>Result</h3>
         <div class="case-results">
           <div><strong>245</strong><span>passing automated tests</span></div>
           <div><strong>66</strong><span>URLs audited for SEO &amp; analytics</span></div>
@@ -163,7 +163,7 @@
       </section>
 
       <section class="case-section">
-        <h3>07 — What I'd change</h3>
+        <h3>What I'd change</h3>
         <p>
           I'd add load testing around the pricing engine, formalize a disaster-recovery runbook, and attach
           agreed business metrics to the release dashboard. The technical foundations are in place; the next

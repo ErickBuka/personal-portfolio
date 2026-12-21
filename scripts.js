@@ -38,16 +38,26 @@ function initNavigation() {
   }, { passive: true });
 
   if (hamburger && mobileMenu) {
-    const toggleMenu = (open) => {
+    const toggleMenu = (open, returnFocus = false) => {
       const isOpen = open !== undefined ? open : !mobileMenu.classList.contains('open');
       mobileMenu.classList.toggle('open', isOpen);
       hamburger.classList.toggle('open', isOpen);
       hamburger.setAttribute('aria-expanded', String(isOpen));
       document.body.style.overflow = isOpen ? 'hidden' : '';
+
+      if (isOpen) {
+        const firstLink = mobileMenu.querySelector('a');
+        if (firstLink) firstLink.focus();
+      } else if (returnFocus) {
+        hamburger.focus();
+      }
     };
 
     hamburger.addEventListener('click', () => toggleMenu());
-    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => toggleMenu(false)));
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => toggleMenu(false, true)));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) toggleMenu(false, true);
+    });
   }
 
   document.addEventListener('click', (e) => {
@@ -61,35 +71,6 @@ function initNavigation() {
       if (!utils.isMobile()) history.replaceState(null, '', anchor.getAttribute('href'));
     }
   });
-}
-
-// ── HERO EFFECTS ──────────────────────────────────────────────────────────
-function initHeroEffects() {
-  const hero = document.getElementById('hero');
-  const typewriterEl = document.getElementById('typewriter');
-  if (!hero || !typewriterEl || utils.reducedMotion()) return;
-
-  if (typewriterEl) {
-    typewriterEl.textContent = '';
-    const phrases = [
-      'Full-Stack Engineer', 'Product Owner', 'React & TypeScript',
-      'Secure APIs', 'CI/CD & Performance'
-    ];
-
-    let pIdx = 0, cIdx = 0, deleting = false;
-    const type = () => {
-      const phrase = phrases[pIdx];
-      cIdx = deleting ? cIdx - 1 : cIdx + 1;
-      typewriterEl.textContent = phrase.slice(0, cIdx);
-
-      let delay = deleting ? 40 : 80;
-      if (!deleting && cIdx === phrase.length) { deleting = true; delay = 1600; }
-      else if (deleting && cIdx === 0) { deleting = false; pIdx = (pIdx + 1) % phrases.length; delay = 400; }
-      setTimeout(type, delay);
-    };
-    type();
-  }
-
 }
 
 // ── FORMS ─────────────────────────────────────────────────────────────────
@@ -123,11 +104,21 @@ function initForms() {
 // ── THEME ─────────────────────────────────────────────────────────────────
 function initTheme() {
   const btn = document.getElementById('theme-toggle');
-  const current = localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  let storedTheme = null;
+  try {
+    storedTheme = localStorage.getItem('theme');
+  } catch (_) {
+    // Storage can be unavailable in restricted contexts; fall back to system preference.
+  }
+  const current = storedTheme || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
 
   const apply = (theme) => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
+    try {
+      localStorage.setItem('theme', theme);
+    } catch (_) {
+      // Theme still applies for this page view.
+    }
   };
 
   apply(current);
@@ -150,7 +141,6 @@ function initInteractions() {
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initNavigation();
-  initHeroEffects();
   initForms();
   initInteractions();
 });

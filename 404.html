@@ -3,34 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>404 | Connection Lost - Eric Obuka</title>
+  <title>404 | Page Not Found — Eric Obuka</title>
   <link rel="icon" href="Asset/logo.png" type="image/png">
   <link rel="stylesheet" href="Asset/phosphor/style.css">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="enhancements.css">
 
 </head>
-<body>
+<body data-page="404">
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="error-wrapper">
     <div class="hero-bg"></div>
-    
-    <div class="error-container">
-      <div class="error-code">404</div>
-      <h1 class="error-title">Signal Interrupted: Resource Not Located</h1>
-      
-      <div class="terminal-window">
-        <div class="terminal-line"><span>$</span> init diagnostics --deep</div>
-        <div class="terminal-line">[FETCHING] requested_uri... </div>
-        <div class="terminal-line">[ERROR] 404: RESOURCE_NOT_FOUND</div>
-        <div class="terminal-line">[SYSTEM] Connection timeout in segment 0x08.</div>
-        <div class="terminal-line"><span>$</span> redirect --force main_branch</div>
-      </div>
 
-      <a href="index.html" class="btn btn-gradient">
-        <i class="ph ph-house-line" aria-hidden="true"></i>
-        Return to Control Center
-      </a>
-    </div>
+    <main id="main-content" class="error-container">
+      <div class="error-code">404</div>
+      <h1 class="error-title">Page not found</h1>
+      <p>That page doesn't exist or has moved.</p>
+
+      <div class="hero-actions">
+        <a href="index.html" class="btn btn-gradient">
+          <i class="ph ph-house-line" aria-hidden="true"></i> Go to homepage
+        </a>
+        <a href="case-studies.html" class="btn btn-outline">Browse case studies</a>
+      </div>
+    </main>
   </div>
 
   <!-- Footer Placeholder (DRY) -->

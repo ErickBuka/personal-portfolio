@@ -75,7 +75,11 @@ Notes:
 3. **Architectural Portfolio** - personal architectural portfolio website.
    - Live: https://architectural-portfolio-erick-obuka.vercel.app/
    - Repo: https://github.com/ErickBuka/architectural-portfolio
-   - Stack: TypeScript, responsive UI, Vercel.
+   - Stack: React, TypeScript, Firebase, Vercel Functions, Resend, responsive UI.
+4. **Developer Portfolio** - this static portfolio and its case studies.
+   - Live: https://erickbuka.github.io/personal-portfolio/
+   - Repo: https://github.com/ErickBuka/personal-portfolio
+   - Stack: static HTML, CSS, vanilla JavaScript, GitHub Pages; local fonts and icons.
 
 Do not add other projects to the homepage grid unless requested.
 
@@ -88,10 +92,11 @@ Do not add other projects to the homepage grid unless requested.
 | `case-study-kijani-shades.html` | Main Kijani Shades case study (before/after + architecture + decisions) |
 | `case-study-kijani-shades-shop.html` | Kijani Shades Shop storefront case study |
 | `case-study-architectural-portfolio.html` | Architectural Portfolio case study |
+| `case-study-portfolio.html` | Developer Portfolio case study (static architecture and maintenance) |
 | `notes.html` | Engineering notes (React performance, pricing engine, C `printf`) |
 | `404.html` | Styled not-found page |
 | `components.js` | Injects navbar, contact section, footer; owns nav/footer/contact links |
-| `scripts.js` | Theme toggle, nav, optional typewriter, form mailto handler, back-to-top |
+| `scripts.js` | Theme toggle, nav, mobile-menu focus handling, form mailto handler, back-to-top |
 | `style.css` | Base/global styles |
 | `enhancements.css` | Detail-page and component-polish styles (case studies, notes, project visuals) |
 | `resume.html` | Printable résumé source |
@@ -125,6 +130,8 @@ Do not add other projects to the homepage grid unless requested.
 - Phosphor icons are a vendored local font: every page using them must load
   `Asset/phosphor/style.css` (pinned to `@phosphor-icons/web@2.1.2`). Do not override
   `.ph` font-family; verify local CSS and font requests in browser Network.
+- Project stack badges are vendored under `Asset/badges/`. Do not point page markup at
+  `img.shields.io`; keep descriptive `alt` text and add new badges locally when a stack changes.
 - Do not hide page content behind reveal-on-scroll JavaScript. A failed script or optional API
   must not hide the portfolio. Omit vanity metrics and decorative repeated labels/numbering.
 - Kijani Shop live URL may be "Coming Soon" - that's expected; keep the repo link.

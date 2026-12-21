@@ -38,24 +38,24 @@ Full-stack software engineer with a background in architecture and technical ope
 
 **Technical Operations & Systems Manager – Instarect LTD, Nairobi**
 *2020–2024*
-* Automated internal data workflows and validation rules, cutting turnaround time by 30%.
-* Built systematic verification processes that reduced errors by 40% and removed operational bottlenecks.
-* Mentored 8+ team members on technical standards, software tools and best practices.
+* Automated internal data workflows and validation rules for technical operations.
+* Built verification processes that removed recurring error sources.
+* Mentored team members on technical standards and tooling.
 
 **Technical Operations Manager – Astra Design Build LTD, Nairobi**
 *2018–2020*
-* Led the digitization of internal operations, improving team efficiency by 35%.
-* Implemented data quality controls and reporting that improved compliance to 100%.
-* Managed inventory and cost-control databases, reducing costs by 15% through data-driven decisions.
+* Led the digitization of internal operations.
+* Implemented data quality controls and reporting.
+* Managed inventory and cost-control databases.
 
 **Site Engineering & Quality Assurance Lead – Wood Product, Nairobi**
 *2018*
 * Coordinated vendor data and inventory logistics to keep production on schedule.
-* Implemented operational tracking and compliance checks with zero safety incidents.
+* Implemented operational tracking and compliance checks.
 
 **Engineering Data Specialist – Belfast Technical Services, Kisumu**
 *2016–2017*
-* Developed verification routines and QA processes that reduced data errors by 25%.
+* Developed verification routines and QA processes.
 * Coordinated technical data across teams and enforced quality standards.
 
 # **EDUCATION & TECHNICAL TRAINING**

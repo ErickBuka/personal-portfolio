@@ -85,16 +85,19 @@ the same change.
 
 ## Selected projects (current)
 
-Only these three projects should appear as portfolio projects unless the user asks:
+Only these four projects should appear as portfolio projects unless the user asks:
 
 1. **Kijani Shades** - main case study (production commerce platform; React/TS/Node/
    Express/Firebase). Live: `https://kijanishades.co.ke`. Repo: `ErickBuka/kijaniShadesWeb`.
 2. **Kijani Shades Shop** - WordPress/WooCommerce storefront subdomain (custom child
    theme + catalog/pricing plugin). Live: `https://shop.kijanishades.co.ke`. Repo:
    `ErickBuka/Kijani_Shades_Shop`.
-3. **Architectural Portfolio** - personal architectural portfolio website (TypeScript,
-   Vercel). Live: `https://architectural-portfolio-erick-obuka.vercel.app/`. Repo:
+3. **Architectural Portfolio** - personal architectural portfolio website (React,
+   TypeScript, Firebase, Vercel Functions, Resend). Live:
+   `https://architectural-portfolio-erick-obuka.vercel.app/`. Repo:
    `ErickBuka/architectural-portfolio`.
+4. **Developer Portfolio** - this static portfolio and its case studies. Live:
+   `https://erickbuka.github.io/personal-portfolio/`. Repo: `ErickBuka/personal-portfolio`.
 
 Do not re-add PropTrack/printf/devops-lab cards to the homepage project grid unless
 requested. The C `printf` note may remain in `notes.html` as an engineering note.

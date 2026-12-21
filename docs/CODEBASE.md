@@ -11,9 +11,9 @@ site, not an app framework project.
 - Static portfolio: `HTML + CSS + vanilla JS`, deployed on GitHub Pages.
 - No build step, no bundler, no server runtime.
 - Shared UI (navbar, contact section, footer) is injected at runtime by `components.js`.
-- Page behavior (theme, nav, optional typewriter, mailto form, back-to-top)
+- Page behavior (theme, nav, mobile-menu focus handling, mailto form, back-to-top)
   lives in `scripts.js`.
-- The homepage project grid is intentionally limited to **3 selected projects**.
+- The homepage project grid is intentionally limited to **4 selected projects**.
 - Kijani Shades is the **main case study**; do not overpopulate the site with repeated
   Kijani variants beyond the selected Kijani platform + Kijani Shop storefront.
 
@@ -26,6 +26,7 @@ personal-portfolio/
   case-study-kijani-shades.html            # Kijani Shades main case study
   case-study-kijani-shades-shop.html       # Kijani Shades Shop case study
   case-study-architectural-portfolio.html   # Architectural Portfolio case study
+  case-study-portfolio.html                 # Developer Portfolio case study
   notes.html                # Engineering notes
   404.html                  # Not-found page
   resume.html               # Printable résumé source (HTML)
@@ -49,6 +50,7 @@ personal-portfolio/
     Screenshot 2026-03-23 164033 printf.png          # C printf screenshot (notes/README)
     logo.png, eric_avatar.png, fonts/ ...
     phosphor/               # Local Phosphor regular icon font + CSS (v2.1.2, MIT)
+    badges/                 # Locally vendored Shields.io SVGs used on project cards
   og-image.svg              # Social image source
   og-image.png              # Generated social image used by meta tags
   robots.txt                # Crawler rules
@@ -83,7 +85,6 @@ home links anchor-based on the homepage.
 - `initTheme()` - applies stored/system theme (`data-theme` on `<html>`).
 - `initNavigation()` - scroll state, active section link, hamburger/mobile menu,
   smooth in-page anchor scrolling.
-- `initHeroEffects()` - optional typewriter phrases (home only); static role text remains visible without animation.
 - `initForms()` - mailto-based contact form handler; shows a small status message.
 - `initInteractions()` - back-to-top button.
 
@@ -105,7 +106,7 @@ home links anchor-based on the homepage.
 - Keep headings, project details and contact content visible if JavaScript or optional external services fail. Animation may enhance content but must not gate it.
 - Every page using Phosphor icons must load the vendored local stylesheet `Asset/phosphor/style.css` (pinned to `@phosphor-icons/web@2.1.2`). Shared injected markup still needs the page stylesheet. Never override `.ph` font-family; verify local CSS/font requests and at least one visible icon.
 - Decorative icons use `aria-hidden="true"`. Icon-only links and controls need accessible names independent of the icon font.
-- For project stack logos, follow the README Shields.io badge pattern. Keep badges to the project's defining technologies and give each image a descriptive `alt`; its name must remain available if the remote badge service fails.
+- For project stack logos, follow the README Shields.io badge pattern but vendor the SVGs under `Asset/badges/` for page markup. Keep badges to the project's defining technologies and give each image a descriptive `alt`; stack names must stay visible without an external service.
 
 ## 5. Content sources of truth
 
@@ -136,7 +137,7 @@ Do **not** claim unverified business lift numbers.
 
 ### Add/update a selected project
 
-1. Confirm the project belongs in the 3-project selection (ask if unclear).
+1. Confirm the project belongs in the 4-project selection (ask if unclear).
 2. Update the homepage project grid in `index.html`.
 3. Update `README.md` selected-projects section.
 4. Add/update image in `Asset/` (descriptive name, optimized).

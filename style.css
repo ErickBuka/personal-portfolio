@@ -108,6 +108,11 @@
   
   
   --clr-grad-pri: linear-gradient(110deg, #4AFAB9 0%, #4777FF 100%);
+  --clr-grad-soft: linear-gradient(110deg, var(--clr-pri), var(--clr-pri-dk));
+  --clr-accent: var(--clr-pri);
+  --clr-accent-lt: var(--clr-pri-lt);
+  --clr-accent-dk: var(--clr-pri-dk);
+  --clr-accent-glow: var(--clr-pri-glow);
   
   
   
@@ -516,7 +521,7 @@ img[loading="lazy"].loading {
 
 /* ── ACCESSIBILITY: Section label in light mode ──────────────────────── */
 [data-theme="light"] .section-label {
-  color: #059669;
+  color: #047857;
   
    /* dark emerald, legible on white */;
 }
@@ -524,7 +529,7 @@ img[loading="lazy"].loading {
 
 
 [data-theme="light"] .section-title span {
-  color: #059669;
+  color: #047857;
 }
 
 
@@ -627,6 +632,18 @@ html {
   
   
   font-size: 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
 
 body {
@@ -1732,7 +1749,7 @@ HERO
   background: var(--clr-accent);
   
   
-  animation: pulse-dot 2s ease-in-out infinite;
+  animation: none;
 }
 
 @keyframes pulse-dot   {
@@ -1998,7 +2015,7 @@ HERO
   border: 2px dashed rgba(16, 185, 129, 0.2);
   
   
-  animation: spin 12s linear infinite;
+  animation: none;
 }
 
 .avatar-ring::after {
@@ -3898,7 +3915,7 @@ RESPONSIVE
   background: var(--clr-pri);
   
   
-  animation: pulse-dot 2s ease-in-out infinite;
+  animation: none;
 }
 
 @keyframes pulse-dot   {
@@ -3971,7 +3988,7 @@ RESPONSIVE
   text-shadow: 0 0 20px var(--clr-pri-glow);
   
   
-  animation: glitch 3s infinite;
+  animation: none;
 }
 
 @keyframes glitch   {
