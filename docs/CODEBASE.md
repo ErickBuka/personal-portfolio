@@ -47,6 +47,7 @@ personal-portfolio/
     Architectural_Portfolio_homepage.png  # Architectural portfolio screenshot
     Screenshot 2026-03-23 164033 printf.png          # C printf screenshot (notes/README)
     logo.png, eric_avatar.png, fonts/ ...
+    phosphor/               # Local Phosphor regular icon font + CSS (v2.1.2, MIT)
   og-image.svg              # Social image source
   og-image.png              # Generated social image used by meta tags
   robots.txt                # Crawler rules
@@ -63,7 +64,7 @@ personal-portfolio/
 Each page is a plain HTML document that loads:
 
 - `style.css` and `enhancements.css` (or base styles as needed)
-- Pinned Phosphor regular icon stylesheet from jsDelivr (on every page using icons)
+- Local Phosphor regular icon stylesheet in `Asset/phosphor/` (on every page using icons)
 - Google fonts / local fonts as configured
 - `components.js` and `scripts.js` at the end of body
 
@@ -100,7 +101,7 @@ home links anchor-based on the homepage.
 - Explain projects with concrete workflows, constraints and engineering decisions, not stack keywords alone.
 - Use evidence-backed metrics only. Omit vanity counts; date and source changing metrics that materially help assess the work.
 - Keep headings, project details and contact content visible if JavaScript or optional external services fail. Animation may enhance content but must not gate it.
-- Every page using Phosphor icons must load the pinned regular stylesheet: `https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css`. Shared injected markup still needs the page stylesheet. Never override `.ph` font-family; verify CSS/font requests and at least one visible icon.
+- Every page using Phosphor icons must load the vendored local stylesheet `Asset/phosphor/style.css` (pinned to `@phosphor-icons/web@2.1.2`). Shared injected markup still needs the page stylesheet. Never override `.ph` font-family; verify local CSS/font requests and at least one visible icon.
 - Decorative icons use `aria-hidden="true"`. Icon-only links and controls need accessible names independent of the icon font.
 - For project stack logos, follow the README Shields.io badge pattern. Keep badges to the project's defining technologies and give each image a descriptive `alt`; its name must remain available if the remote badge service fails.
 
@@ -195,7 +196,7 @@ npx http-server -p 8000 -o
 
 Manual:
 - Homepage, case study, notes, 404 load.
-- Every page that uses icons loads the pinned Phosphor stylesheet; browser Network shows the stylesheet and font succeed and icons render.
+- Every page that uses icons loads `Asset/phosphor/style.css`; browser Network shows local CSS/font requests succeed and icons render.
 - Shared nav/footer/contact injected.
 - No broken images.
 - No horizontal scroll at 360px.

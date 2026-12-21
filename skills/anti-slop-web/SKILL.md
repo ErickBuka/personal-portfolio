@@ -9,7 +9,7 @@ Read the repository `AGENTS.md`, `docs/WORKING.md`, and (for architecture or cas
 
 ## Review rules
 
-- Trace each behavior from authored HTML through `components.js`, `scripts.js`, and the relevant CSS. Shared markup does not share external stylesheets: every page rendering Phosphor icons must load the pinned regular stylesheet `https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css`.
+- Trace each behavior from authored HTML through `components.js`, `scripts.js`, and the relevant CSS. Shared markup does not share stylesheets: every page rendering Phosphor icons must load the vendored local stylesheet `Asset/phosphor/style.css` (pinned to `@phosphor-icons/web@2.1.2`).
 - Do not override `.ph` font-family. Confirm the stylesheet and icon font load and visually inspect a rendered icon. Decorative icons use `aria-hidden="true"`; icon-only links have accessible names.
 - Keep core content visible without JavaScript, optional APIs or animation observers. Progressive effects may enhance content but cannot gate it.
 - Describe each project through a concrete user workflow, technical decision or constraint. Remove generic filler, repeated template labels, arbitrary badge grids and stack-only prose.
