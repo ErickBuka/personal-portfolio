@@ -1939,7 +1939,9 @@ HERO
   padding: 36px;
   
   
-  min-height: 260px;
+  min-height: 420px;
+
+  aspect-ratio: 4 / 5;
 
   display: grid;
 
@@ -4706,7 +4708,7 @@ RESPONSIVE
   width: 100%;
   
   
-    max-width: none;
+    max-width: 420px;
   
   
     margin-inline: auto;
