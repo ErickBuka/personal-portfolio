@@ -37,7 +37,7 @@ personal-portfolio/
   enhancements.css          # Case-study/notes/project-card polish styles
   README.md                 # Public GitHub repo landing page
   AGENTS.md                 # Agent entry point
-  .agents/skills/           # Versioned review skills (quality, anti-slop, a11y, simplify, content)
+  .agents/skills/           # Versioned review skills (quality, anti-slop, a11y, simplify, content, voice)
   docs/
     WORKING.md              # Fast operating card
     CODEBASE.md             # This file

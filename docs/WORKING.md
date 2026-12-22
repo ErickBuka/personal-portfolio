@@ -8,6 +8,7 @@ only when you need the full map or a change recipe.
 
 Update this card in the same change when a fact below becomes false.
 
+For word-by-word candidate-facing prose, use [`.agents/skills/portfolio-voice/SKILL.md`](../.agents/skills/portfolio-voice/SKILL.md).
 For the final portfolio anti-slop / hiring-readiness pass, use [`.agents/skills/anti-slop-web/SKILL.md`](../.agents/skills/anti-slop-web/SKILL.md).
 
 ## 1. Commands (copy/paste)
