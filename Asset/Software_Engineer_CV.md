@@ -28,7 +28,7 @@ Full-stack software engineer with a background in architecture and technical ope
 # **PROFESSIONAL EXPERIENCE**
 
 **Full-Stack Software Engineer & Technical Owner – Kijani Shades, Nairobi**
-*2024–Present*
+*2025–Present*
 * Sole developer and technical owner of a production commerce platform for a custom shade solutions business, built with React 19, TypeScript, Node.js, Express 5, Tailwind CSS, Firebase and Firestore.
 * Built an interactive product configurator and a shared pricing engine supporting multiple materials, specifications and structural options.
 * Engineered secure REST APIs and lead workflows with validation, authentication, CSRF protection, secure cookies, rate limiting and notification failover.
@@ -36,11 +36,11 @@ Full-stack software engineer with a background in architecture and technical ope
 * Built search-optimized rendering and analytics infrastructure across 66 audited URLs, including structured data, canonical routing, sitemaps, prerendering, GA4 and Search Console.
 * Own quoting, lead capture, CMS, administration, deployment, maintenance and technical documentation.
 
-**Technical Operations & Systems Manager – Instarect LTD, Nairobi**
-*2020–2024*
-* Automated internal data workflows and validation rules for technical operations.
-* Built verification processes that removed recurring error sources.
-* Mentored team members on technical standards and tooling.
+**Architectural Designer – Instarect LTD, Nairobi**
+*2020–2025*
+* Designed tensile architecture projects.
+* Handled project delivery and management.
+* Volunteered to help improve the company WordPress website's UI/UX, applying architectural visual design skills.
 
 **Technical Operations Manager – Astra Design Build LTD, Nairobi**
 *2018–2020*
