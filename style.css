@@ -165,83 +165,6 @@
   --glass-blur: 12px;
 }
 
-
-
-
-
-
-/* Light Mode Overrides */
-[data-theme="light"] {
-  /* High-contrast Semantic Tokens for Light Mode */
-  --clr-pri: var(--clr-emerald-dk);
-  
-  
-  --clr-pri-lt: var(--clr-emerald);
-  
-  
-  --clr-pri-glow: rgba(5, 150, 105, 0.1);
-  
-  
-  
-  --clr-bg: #f8fafc;
-  
-  
-  --clr-bg-2: #ffffff;
-  
-  
-  --clr-bg-card: #ffffff;
-  
-  
-  --clr-border: rgba(0, 0, 0, 0.1);
-  
-  
-  --clr-border-em: var(--clr-pri-glow);
-  
-  
-  
-  --clr-txt-1: #0f172a;
-  
-  
-  --clr-txt-2: #334155;
-  
-  
-  --clr-txt-3: #64748b;
-  
-  
-  
-  --shadow-card: 0 10px 40px rgba(0, 0, 0, 0.06);
-  
-  
-  --shadow-glow: 0 0 40px var(--clr-pri-glow);
-  
-  
-  --clr-nav-bg-scrolled: rgba(248, 250, 252, 0.85);
-  
-  
-  --clr-bg-hover: rgba(0, 0, 0, 0.05);
-  
-  
-
-  --glass-bg: rgba(255, 255, 255, 0.6);
-  
-  
-  --glass-border: rgba(0, 0, 0, 0.05);
-}
-
-
-
-
-
-[data-theme="light"] body::before {
-  opacity: 0.15;
-}
-
-[data-theme="light"] .hero-bg {
-  /* light mode: preserve background photos, use a lighter overlay */
-  background-image: linear-gradient(to right, rgba(248, 250, 252, 0.82) 30%, rgba(241, 245, 249, 0.70) 100%),
-                    var(--hero-img, linear-gradient(135deg, #f8fafc 0%, #eefcf4 50%, #f1f5f9 100%));
-}
-
 /* ============================================================
    UTILITY CLASSES (For inline style migration)
 ============================================================ */
@@ -480,139 +403,6 @@ img[loading="lazy"].loading {
   
   
   color: #38bdf8;
-}
-
-
-
-[data-theme="light"] .hero-bg--software {
-  background-image: linear-gradient(to right, rgba(248, 250, 252, 0.84) 30%, rgba(241, 245, 249, 0.68) 100%),
-                    url('Asset/gaming-desktop-setup.jpg');
-  
-  
-  background-size: cover;
-  
-  
-  background-position: center;
-}
-
-[data-theme="light"] .hero-bg::before {
-  background-image:
-    linear-gradient(rgba(16, 185, 129, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(16, 185, 129, 0.06) 1px, transparent 1px);
-}
-
-
-
-
-
-
-
-/* ── ACCESSIBILITY: Section Watermarks ───────────────────────────────── */
-[data-theme="light"] .section-watermark {
-  color: rgba(30, 64, 175, 0.04);
-}
-
-[data-theme="light"] .timeline-desc,
-[data-theme="light"] .project-desc {
-  color: #334155;
-  
-   /* 6.2:1 on white */;
-}
-
-/* ── ACCESSIBILITY: Section label in light mode ──────────────────────── */
-[data-theme="light"] .section-label {
-  color: #047857;
-  
-   /* dark emerald, legible on white */;
-}
-
-
-
-[data-theme="light"] .section-title span {
-  color: #047857;
-}
-
-
-
-/* Light mode overrides for Hero Title Block */
-[data-theme="light"] .hero-title-block {
-  background: rgba(248, 250, 252, 0.95);
-  
-  
-  border-top-color: rgba(37, 99, 235, 0.2);
-}
-
-[data-theme="light"] .title-block-cell {
-  border-right-color: rgba(37, 99, 235, 0.1);
-}
-
-[data-theme="light"] .title-block-label {
-  color: #475569;
-  
-   /* Boosted for accessibility */;
-}
-
-[data-theme="light"] .section-watermark {
-  color: rgba(37, 99, 235, 0.04);
-  
-   /* Faint but detectable in light mode */;
-}
-
-[data-theme="light"] .title-block-value {
-  color: #1e40af;
-}
-
-/* Light mode overrides for Separators */
-
-
-
-
-
-
-
-
-
-
-[data-theme="light"] .project-badge {
-  background: rgba(37, 99, 235, 0.08);
-  
-  
-  border-color: rgba(37, 99, 235, 0.25);
-  
-  
-  color: #1e40af;
-  
-   /* Dark blue for legibility */;
-}
-
-[data-theme="light"] .project-badge--past {
-  background: rgba(71, 85, 105, 0.07);
-  
-  
-  border-color: rgba(71, 85, 105, 0.2);
-  
-  
-  color: #334155;
-}
-
-[data-theme="light"] .project-badge--current {
-  background: rgba(5, 150, 105, 0.08);
-  
-  
-  border-color: rgba(5, 150, 105, 0.25);
-  
-  
-  color: #065f46;
-}
-
-[data-theme="light"] .project-badge--type {
-  background: rgba(124, 58, 237, 0.07);
-  
-  
-  border-color: rgba(124, 58, 237, 0.25);
-  
-  
-  color: #5b21b6;
 }
 
 
@@ -1100,31 +890,6 @@ UTILITY
   background: rgba(16, 185, 129, 0.05);
 }
 
-[data-theme="light"] .btn-glass {
-  background: rgba(255, 255, 255, 0.45);
-  
-  
-  border-color: rgba(0, 0, 0, 0.08);
-  
-  
-  color: var(--clr-txt-1);
-  
-  
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-}
-
-[data-theme="light"] .btn-glass:hover {
-  background: rgba(255, 255, 255, 0.65);
-  
-  
-  border-color: var(--clr-pri);
-  
-  
-  box-shadow: 
-    0 8px 25px rgba(0, 0, 0, 0.08),
-    0 0 15px var(--clr-pri-glow);
-}
-
 .resume-btn {
   border: 1.5px solid var(--clr-pri) !important;
   
@@ -1397,73 +1162,11 @@ NAVIGATION
   box-shadow: 0 0 20px var(--clr-pri-glow);
 }
 
-[data-theme="light"] .nav-cta {
-  background: var(--clr-pri);
-  
-  
-  color: #ffffff;
-  
-  
-  box-shadow: 0 4px 15px var(--clr-pri-glow);
-}
-
 .nav-cta:hover {
   transform: translateY(-1px);
   
   
   box-shadow: 0 4px 24px var(--clr-pri-glow);
-}
-
-/* Theme Toggle Button */
-.theme-toggle {
-  display: flex;
-  
-  
-  align-items: center;
-  
-  
-  justify-content: center;
-  
-  
-  width: 40px;
-  
-  
-  height: 40px;
-  
-  
-  border-radius: var(--radius-md);
-  
-  
-  border: 1px solid var(--clr-border);
-  
-  
-  color: var(--clr-txt-2);
-  
-  
-  transition: var(--transition);
-  
-  
-  font-size: 1.1rem;
-}
-
-.theme-toggle:hover {
-  border-color: var(--clr-pri);
-  
-  
-  color: var(--clr-pri);
-  
-  
-  background: var(--clr-pri-glow);
-}
-
-[data-theme="light"] .ph-moon {
-  display: none;
-}
-[data-theme="dark"] .ph-sun {
-  display: none;
-}
-html:not([data-theme]) .ph-sun {
-  display: none;
 }
 
 
@@ -1551,17 +1254,6 @@ html:not([data-theme]) .ph-sun {
   
   
   gap: 4px;
-}
-
-[data-theme="light"] .mobile-menu {
-  background: rgba(255, 255, 255, 0.98);
-  
-  
-  border-bottom-color: rgba(0, 0, 0, 0.1);
-}
-
-[data-theme="light"] .mobile-menu .nav-link {
-  color: #0f172a;
 }
 
 .mobile-menu.open {
@@ -3588,27 +3280,6 @@ RESPONSIVE
   border-color: rgba(96, 165, 250, 0.35);
 }
 
-/* Light mode overrides for new hero card elements */
-[data-theme="light"] .hero-card-role {
-  background: rgba(37, 99, 235, 0.05);
-  
-  
-  border-color: rgba(37, 99, 235, 0.15);
-  
-  
-  color: var(--clr-txt-2);
-}
-
-[data-theme="light"] .hero-tool-tag {
-  background: rgba(37, 99, 235, 0.06);
-  
-  
-  border-color: rgba(37, 99, 235, 0.18);
-  
-  
-  color: #2563eb;
-}
-
 
 
 
@@ -4446,61 +4117,10 @@ RESPONSIVE
   box-shadow: 0 8px 30px var(--clr-pri-glow);
 }
 
-[data-theme="light"] #back-to-top {
-  color: #fff;
-}
-
 .contact-form input:focus + i,
 .contact-form textarea:focus + i,
 .input-wrap:focus-within i {
   color: var(--clr-accent);
-}
-
-/* Light mode overrides for contact section accessibility */
-[data-theme="light"] .contact-form {
-  background: #ffffff;
-  
-  
-  border-color: rgba(0, 0, 0, 0.1);
-}
-
-[data-theme="light"] .contact-form input,
-[data-theme="light"] .contact-form textarea {
-  background: #f8fafc;
-  
-  
-  border-color: rgba(0, 0, 0, 0.15);
-  
-  
-  color: #0f172a;
-}
-
-[data-theme="light"] .contact-form input:focus,
-[data-theme="light"] .contact-form textarea:focus {
-  background: #ffffff;
-  
-  
-  border-color: #3b82f6;
-}
-
-[data-theme="light"] .minimal-contact-btn {
-  background: #ffffff;
-  
-  
-  border-color: rgba(0, 0, 0, 0.1);
-  
-  
-  color: #334155;
-}
-
-[data-theme="light"] .minimal-contact-btn:hover {
-  background: #3b82f6;
-  
-  
-  color: #ffffff;
-  
-  
-  border-color: #3b82f6;
 }
 
 .form-status {

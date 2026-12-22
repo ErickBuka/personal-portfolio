@@ -91,7 +91,7 @@ Review Vercel preview and hosted checks before merging. Verify Firebase rules, t
 - Live address https://erickbuka.github.io/personal-portfolio/
 - Read `Personal-portfolio-website-main/AGENTS.md`, `docs/WORKING.md` and `docs/CODEBASE.md`.
 - `index.html` is the homepage, `case-studies.html` indexes case studies, and `case-study-*.html` contain the details. `resume.html` is the printable résumé source.
-- `components.js` injects shared navigation, contact and footer. `scripts.js` handles navigation, theme and interactions. `style.css` supplies base styles and `enhancements.css` styles detail pages. `form-validation.js` is currently unused by pages.
+- `components.js` injects shared navigation, contact and footer. `scripts.js` handles navigation and interactions. `style.css` supplies base styles and `enhancements.css` styles detail pages. `form-validation.js` is currently unused by pages.
 - There is no build step. Use relative internal links for the GitHub Pages project path. Keep project claims and contact details consistent across pages, README and résumé.
 
 ```powershell

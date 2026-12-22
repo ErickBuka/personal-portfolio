@@ -41,11 +41,6 @@ const Components = {
 
           <div class="nav-right">
             <div class="nav-actions">
-              <button id="theme-toggle" class="theme-toggle" aria-label="Toggle visual theme">
-                <i class="ph ph-sun" aria-hidden="true"></i>
-                <i class="ph ph-moon" aria-hidden="true"></i>
-              </button>
-
               <a href="${home ? '#contact' : 'index.html#contact'}" class="nav-cta nav-mobile-hide">Hire Me</a>
             </div>
 

@@ -11,7 +11,7 @@ site, not an app framework project.
 - Static portfolio: `HTML + CSS + vanilla JS`, deployed on GitHub Pages.
 - No build step, no bundler, no server runtime.
 - Shared UI (navbar, contact section, footer) is injected at runtime by `components.js`.
-- Page behavior (theme, nav, mobile-menu focus handling, mailto form, back-to-top)
+- Page behavior (nav, mobile-menu focus handling, mailto form, back-to-top)
   lives in `scripts.js`.
 - The homepage project grid is intentionally limited to **4 selected projects**.
 - Kijani Shades is the **main case study**; do not overpopulate the site with repeated
@@ -82,7 +82,6 @@ home links anchor-based on the homepage.
 
 ### Runtime behavior (`scripts.js`)
 
-- `initTheme()` - applies stored/system theme (`data-theme` on `<html>`).
 - `initNavigation()` - scroll state, active section link, hamburger/mobile menu,
   smooth in-page anchor scrolling.
 - `initForms()` - mailto-based contact form handler; shows a small status message.

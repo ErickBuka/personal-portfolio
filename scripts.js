@@ -9,7 +9,6 @@ const CONTACT_EMAIL = 'Erickobuka@gmail.com';
 
 // ── UTILITIES ─────────────────────────────────────────────────────────────
 const utils = {
-  getTheme: () => document.documentElement.getAttribute('data-theme') || 'dark',
   isMobile: () => window.matchMedia('(max-width: 992px)').matches,
   reducedMotion: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 };
@@ -101,30 +100,6 @@ function initForms() {
   });
 }
 
-// ── THEME ─────────────────────────────────────────────────────────────────
-function initTheme() {
-  const btn = document.getElementById('theme-toggle');
-  let storedTheme = null;
-  try {
-    storedTheme = localStorage.getItem('theme');
-  } catch (_) {
-    // Storage can be unavailable in restricted contexts; fall back to system preference.
-  }
-  const current = storedTheme || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
-
-  const apply = (theme) => {
-    document.documentElement.setAttribute('data-theme', theme);
-    try {
-      localStorage.setItem('theme', theme);
-    } catch (_) {
-      // Theme still applies for this page view.
-    }
-  };
-
-  apply(current);
-  if (btn) btn.addEventListener('click', () => apply(utils.getTheme() === 'dark' ? 'light' : 'dark'));
-}
-
 // ── INTERACTIVE ELEMENTS ──────────────────────────────────────────────────
 function initInteractions() {
   const bttBtn = document.createElement('button');
@@ -139,7 +114,6 @@ function initInteractions() {
 
 // ── INITIALIZATION ────────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', () => {
-  initTheme();
   initNavigation();
   initForms();
   initInteractions();

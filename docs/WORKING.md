@@ -96,7 +96,7 @@ Do not add other projects to the homepage grid unless requested.
 | `notes.html` | Engineering notes (React performance, pricing engine, C `printf`) |
 | `404.html` | Styled not-found page |
 | `components.js` | Injects navbar, contact section, footer; owns nav/footer/contact links |
-| `scripts.js` | Theme toggle, nav, mobile-menu focus handling, form mailto handler, back-to-top |
+| `scripts.js` | Nav, mobile-menu focus handling, form mailto handler, back-to-top |
 | `style.css` | Base/global styles |
 | `enhancements.css` | Detail-page and component-polish styles (case studies, notes, project visuals) |
 | `resume.html` | Printable résumé source |
