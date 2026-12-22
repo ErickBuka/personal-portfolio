@@ -4014,40 +4014,38 @@ RESPONSIVE
 /* Contact CTA Layout Fix */
 .contact-cta-row {
   display: flex;
-  
-  
-  flex-direction: column;
-  
-  
-  gap: 24px;
-  
-  
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
   margin-top: 32px;
 }
 
 .contact-social-icons {
   display: flex;
-  
-  
-  gap: 16px;
+  gap: 12px;
 }
 
-@media (min-width: 992px)   {
+@media (max-width: 430px) {
   .contact-cta-row {
-  flex-direction: row;
-  
-  
-    align-items: center;
-  
-  
-    justify-content: flex-start;
-}
-  
+    gap: 10px;
+    flex-wrap: nowrap;
+  }
+
+  .contact-social-icons {
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .minimal-contact-btn {
+    width: 42px;
+    height: 42px;
+  }
+
   .resume-btn {
-  margin-left: 48px;
-  
-   /* Extra space from last social icon */;
-}
+    padding: 8px 10px !important;
+    font-size: 0.8rem !important;
+    white-space: nowrap;
+  }
 }
 
 /* Back to Top Button */
@@ -4359,7 +4357,7 @@ RESPONSIVE
   .about-gallery img:first-child {
     grid-column: 1 / -1;
 
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 4 / 5;
   }
 }
 
