@@ -124,8 +124,10 @@ Do not add other projects to the homepage grid unless requested.
   mailto behavior. Do not wire both handlers to the same form.
 - Jest config (`jest.config.js`) references `tests/setup.js` and `tests/` that do not
   exist. Treat as dormant unless a real test task is requested.
-- `Asset/` contains legacy/unused images (e.g. old screenshots, `gaming-desktop-setup.jpg`).
-  Don't delete blindly; confirm unused before removing.
+- Only the four variable TTFs in `style.css` are loaded; font `static/` directories
+  and unused image sources are removed. `gaming-desktop-setup.jpg` is still used by
+  `.hero-bg--software` via `--hero-img`. Don't delete assets blindly; confirm unused
+  before removing.
 - GitHub Pages serves from repo root on `main`. Root-absolute links like `/foo` break on
   project pages; use relative links.
 - Phosphor icons are a vendored local font: every page using them must load

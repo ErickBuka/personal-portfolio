@@ -27,6 +27,7 @@ personal-portfolio/
   case-study-kijani-shades-shop.html       # Kijani Shades Shop case study
   case-study-architectural-portfolio.html   # Architectural Portfolio case study
   case-study-portfolio.html                 # Developer Portfolio case study
+  case-study-kijani-crm.html                # In-progress Kijani CRM placeholder
   notes.html                # Engineering notes
   404.html                  # Not-found page
   resume.html               # Printable résumé source (HTML)
@@ -48,7 +49,8 @@ personal-portfolio/
     Screenshot 2026-03-23 160509 kijani shades.png  # Old WordPress/before screenshot
     Architectural_Portfolio_homepage.png  # Architectural portfolio screenshot
     Screenshot 2026-03-23 164033 printf.png          # C printf screenshot (notes/README)
-    logo.png, eric_avatar.png, IMG_0341.JPG, IMG_1568.jpg, IMG_1569.jpg, fonts/ ...
+    logo.png, IMG_0341.JPG, IMG_1568.jpg, IMG_1569.jpg, IMG_1568.png,
+    about-1568.webp, fonts/ (variable TTFs + licenses only) ...
     phosphor/               # Local Phosphor regular icon font + CSS (v2.1.2, MIT)
     badges/                 # Locally vendored Shields.io SVGs used on project cards
   og-image.svg              # Social image source
