@@ -8,7 +8,7 @@ For every sentence, write down:
 
 - Source: file / line / owner quote that backs it.
 - Proof a hiring manager can open: live URL, repo, case study, CV line, test count, screenshot.
-- Job it does: identity, past, present, future, contribution, constraint, decision or proof.
+- Why it is there: identity, past, present, future, contribution, constraint, decision or proof.
 
 If a sentence has no source or no job, delete it. If it needs a personal fact that
 is not written down, ask Eric.
@@ -26,32 +26,24 @@ Delete or replace:
 Also delete fake `min read` counters, decorative `01 / 02 / 03` labels, vanity
 counters, fake testimonials, awards, logos and invented percentages.
 
-## Voice examples
+## No canned sentences
 
-- Weak: "Passionate full-stack developer crafting seamless digital experiences."
-- Better: "I build and own production web systems. At Kijani Shades I am the sole
-  developer and technical owner: configurator, shared pricing engine, quoting
-  workflows, CMS, secure APIs, CI/CD and ongoing maintenance."
-
-- Weak: "My journey from architecture to tech ignited a love for problem-solving."
-- Better: "Before software, I worked in architecture and technical operations.
-  That background shapes how I handle briefs, constraints and quality reviews."
-
-- Weak: "I am excited to leverage cutting-edge tools to drive innovation."
-- Better: ask Eric what he actually wants to work on next; do not guess.
+Do not keep sample prose in this skill. Draft from the target file and the claim
+ledger, then apply the sentence-level test above. Reusing the site's existing
+sentences or example phrasing repeats claims the page already makes.
 
 ## Owner question prompts
 
 Use these verbatim when the evidence is silent:
 
-- "What should a hiring manager understand about why you moved from architecture
-  and technical operations into software?"
-- "Which decision in the Kijani Shades platform are you most proud of, and what
-  constraint forced it?"
+- "Why did you move from architecture and technical operations into software?
+  Answer in your own words."
+- "Which Kijani Shades decision would you defend in a code review? What constraint
+  led to it?"
 - "What kind of product or team do you want to work on next? Name the real thing,
   not a slogan."
-- "Which working habit or principle do you want to be known for? Give me one
-  example from your own work."
+- "Which working habit shows up in your own commits, reviews or deployment notes?
+  Give one example."
 - "Is this claim accurate in your own words? Please rewrite it if it sounds like
   someone else wrote it."
 

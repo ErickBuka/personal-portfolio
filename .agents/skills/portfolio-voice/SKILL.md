@@ -29,9 +29,8 @@ before drafting. Check `git status` and preserve unrelated work.
     Architectural Portfolio and this static portfolio; the four selected projects
     only.
   - **Future:** only what Eric has said. Never guess where he wants to go.
-- "What makes him tick" comes from owner words or visible working habits in the
-  evidence (production ownership, correct pricing rules, validated workflows,
-  maintainable systems, proof over polish). If it is not documented, ask.
+- "What makes him tick" comes only from Eric's own words. If he has not said it,
+  ask and stop; do not infer values from the work.
 
 ## Evidence rule
 
